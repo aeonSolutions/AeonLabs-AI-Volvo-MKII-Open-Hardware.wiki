@@ -6,6 +6,7 @@ The Speeduino project (see its Github repository [here](https://github.com/noisy
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu.jpg">
+   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_ecu_hardware_electronics.jpg">
 </p>
 
 
