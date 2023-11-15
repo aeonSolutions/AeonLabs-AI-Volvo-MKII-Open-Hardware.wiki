@@ -1,7 +1,7 @@
 [Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  ECU
 
 <div align="right">
- <a href="https://translate.google.com/?sl=pt&tl=en&text=https%3A%2F%2Fgithub.com%2FaeonSolutions%2FAeonLabs-AI-Volvo-MKII-Open-Hardware%2Fwiki&op=websites">Change language</a>
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>
 </div>
 
 # ECU
