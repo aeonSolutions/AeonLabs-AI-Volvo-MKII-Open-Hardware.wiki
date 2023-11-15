@@ -8,3 +8,22 @@ The Speeduino project (see its Github repository [here](https://github.com/noisy
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu.jpg">
 </p>
+
+
+## Speeduino
+**Documentation** <br>
+The Speeduino online manual can be found at: https://wiki.speeduino.com
+
+**Where to Buy** <br>
+[Pre-made Speeduino units/boards are available from a number of official resellers](https://speeduino.com/home/where-to-buy)
+
+These resellers all contribute a portion of sales back to the project to allow for continued development to take place and we encourage sales through them whenever possible. 
+ 
+Of course, being open source, you are free to use the design files provided here to create your own hardware! 
+
+**Support** <br>
+In addition the manual referenced above, Speeduino has a large and very vibrant community of people to help out with your setup or any questions you might add. 
+
+* [Discord](https://discord.gg/YWCEexaNDe)
+* [Speeduino Forum](https://speeduino.com/forum) 
+* [Facebook](https://www.facebook.com/groups/191918764521976/)
