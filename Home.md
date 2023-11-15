@@ -55,11 +55,11 @@ The first milestone has the main objective to do a direct replacement of all pro
 
 **2nd Milestone** <br>
 In second milestone i'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
-- Add an LCD screen to the center console running Android Auto with software customizations
+- Add an [LCD screen to the center console]() running Android Auto with software customizations
 
 **3rd Milestone** <br>
 In the third milestone I'll be replacing the factory instrument cluster dashboard unit and replace it with a custom made LCD screen for some cool 3D graphics rending , in particular:
-- add an LCD screen to the instrument cluster running some cool 3D graphics rendering
+- add an [LCD screen to the instrument cluster]() running some cool 3D graphics rendering
 - make it compatible for autonomous driving modules
 
 **4th Milestone** <br>
