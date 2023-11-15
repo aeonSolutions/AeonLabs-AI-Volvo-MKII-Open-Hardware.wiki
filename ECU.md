@@ -9,7 +9,7 @@ To design the open hardware electronics ECU I'll be using what is already availa
     Factory Original ECU from Volvo
 </p>
 
-To run the main electronics and engine management I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processors running at 240MHz. 
+To run the main electronics and engine management I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processors running at 240MHz with 512Kb RAM and of 16MB PSRAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics it self for safety concerns. Instead, the hardware include an optional chip for wireless connectivity that needs to be enabled first, for instance, by a mechanic, to enable wireless communications directly with the ECU. 
 
 ## Speeduino
 The new way of doing engine management, as it is possible to read on the speeduino website, was born out of a desire to create a completely open, super low cost programmable engine management system without any of the proprietary secrets getting in your way. It has been in development since 2013 and updates to both hardware and the firmware capabilities are made regularly. The Speeduino [community](https://speeduino.com/home/) provide support, advice and contributions to help grow the projects success no matter what your goals. <br>
