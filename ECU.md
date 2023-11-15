@@ -1,5 +1,9 @@
 [Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  ECU
 
+<div align="right">
+ <a href="https://translate.google.com/?sl=pt&tl=en&text=https%3A%2F%2Fgithub.com%2FaeonSolutions%2FAeonLabs-AI-Volvo-MKII-Open-Hardware%2Fwiki&op=websites">Change language</a>
+</div>
+
 # ECU
 To design the open hardware electronics ECU I'll be using what is already available on the open communities in particular the Speeduino project (see its GitHub repository [here](https://github.com/noisymime/speeduino/)). Their open hardware ECU solution is a flexible, fully featured Engine Management Systems (EMS aka ECU) based on the low cost and open source Arduino platform. It provides the hardware, firmware and software components that make up an engine management system, all provided under open licenses. With over 1000 installations, Speeduino has matured into a product that meets the needs of the hobbyist and enthusiast community without driving prices to the levels of traditional aftermarket ECUs.
 
