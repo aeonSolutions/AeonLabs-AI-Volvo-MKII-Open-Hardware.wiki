@@ -62,7 +62,7 @@ In the fourth milestone I'll be adding Autonoous driving capabilities ...
    <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/VOLVO%20XC60%20XC90%20FRONT%20COLLISION%20WARNING%20CAMERA%2032209885.jpg" height="200">
 </p>
 
-- Direct compatible with [Comma.ai](http://www.comma.ai) autonomous driving solution (open hw & sw)
+- [Autonomous Driving with openpilot]() from [Comma.ai](http://www.comma.ai) (open hw & sw)
 
 <p align="center">
    <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Comma.ai-3X-front-shop-1680x1260.jpg" height="200">
