@@ -11,3 +11,5 @@
 <p align="center">
    <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/VOLVO%20XC60%20XC90%20FRONT%20COLLISION%20WARNING%20CAMERA%2032209885.jpg" height="200">
 </p>
+
+&nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment.  
