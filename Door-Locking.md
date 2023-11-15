@@ -7,7 +7,7 @@ Last update 15-11-2023
 
 # Door Locking
 
-(...)
+&nbsp; To run the door locking electronics and engine management I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 512Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. Instead, the hardware include an extra chip for wireless connectivity with a key fob or a mobile app on a smartphone. <br>
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_master_door_lock.jpg">
