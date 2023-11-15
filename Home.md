@@ -35,15 +35,15 @@ Since this is an open hardware project, the main selection of choice for the ope
 
 **What hardware electronics will be conceptualized , prototyped and tested** <br>
 **1st Milestone** <br>
-The first milestrone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions i'll be prototyping, namely: 
-- The ECU, in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known Speedduino.
-- The ETM throtle control
-- The instrument cluster on the dashboard
-- The Air Quality Control module
-- The Car Media Audio
-- The Door locking for each door plus the trunk
-- The control electronics for the front headlights , i'll b adding a "cargo load" sensor to automaticaly adjust the headlight beam angle
-- The control electronics for the back headlights
+The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions I'll be prototyping, namely: 
+- The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known Speedduino.
+- The [ETM]() throttle control
+- The [Instrument cluster]() on the dashboard
+- The [Air Quality Control module]()
+- The [Car Media Audio]()
+- The [Door locking]() for each door plus the trunk
+- The [Control electronics for the front headlights]() , I'll b adding a "cargo load" sensor to automatically adjust the headlight beam angle
+- The [Control electronics for the back headlights]()
 
 **2nd Milestone** <br>
 In second milestone i'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
