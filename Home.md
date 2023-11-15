@@ -37,13 +37,13 @@ Since this is an open hardware project, the main selection of choice for the ope
 **1st Milestone** <br>
 The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions I'll be prototyping, namely: 
 - The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known Speedduino.
-- The [ETM]() throttle control
+- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control
 - The [Instrument cluster]() on the dashboard
-- The [Air Quality Control module]()
-- The [Car Media Audio]()
-- The [Door locking]() for each door plus the trunk
-- The [Control electronics for the front headlights]() , I'll b adding a "cargo load" sensor to automatically adjust the headlight beam angle
-- The [Control electronics for the back headlights]()
+- The [Air Quality Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Quality-Control-Module)
+- The [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
+- The [Door locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking) for each door plus the trunk
+- The [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll b adding a "cargo load" sensor to automatically adjust the headlight beam angle
+- The [Control electronics for the back headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-headlights)
 
 **2nd Milestone** <br>
 In second milestone i'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
