@@ -6,3 +6,10 @@ Last change 15-11-2023
 </div>
 
 # Electronic Stability Control
+
+Electronic Stability Control (ESC) helps the driver to avoid skidding and improves the car's traction. The driver display shows this symbol when the system is engaged. Braking from the system may be heard as a pulsing sound, and the car may accelerate more slowly than expected when applying the throttle.
+
+<p align="center">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_steering_angle.jpg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_yaw_sensor.jpg">
+</p>
