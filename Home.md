@@ -33,7 +33,7 @@ Since this is an open hardware project, the main selection of choice for the ope
 
 <br>
 
-**What hardware electronics will be conceptualized , prototyped and tested** <br>
+## What hardware electronics will be conceptualized , prototyped and tested 
 **1st Milestone** <br>
 The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions I'll be prototyping, namely: 
 - The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known Speedduino.
