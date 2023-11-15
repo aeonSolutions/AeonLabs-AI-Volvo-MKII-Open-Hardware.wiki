@@ -10,3 +10,5 @@
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_car_audio.jpg">
 </p>
+
+There's a really interesting OEM radio selling online, made or the S60, V70 and XC70 from 2000 to 2004 with android auto. Check it out [here]( https://s.click.aliexpress.com/e/_DebSy83).
