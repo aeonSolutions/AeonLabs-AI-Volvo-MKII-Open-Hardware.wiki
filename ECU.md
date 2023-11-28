@@ -20,13 +20,13 @@ Last update 15-11-2023
 
 <br>
 
-## microRusEFI
+## microRusEFI ECU Project
 [rusEFI](https://github.com/rusefi/rusefi) is a small & cheap engine management system board designed for fully sequential 1, 2, 3 and 4 cylinder applications.
 
 
 <br>
 
-## PROTEUS ECU
+## PROTEUS ECU Project
 [Proteus](https://github.com/mck1117/proteus) is a high-featured board compatible with [rusEFI](https://github.com/rusefi/rusefi) firmware.
 
 <br>
