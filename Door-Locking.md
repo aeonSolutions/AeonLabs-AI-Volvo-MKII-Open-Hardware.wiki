@@ -20,13 +20,14 @@ Last update 29-11-2023
 
 <br>
 
-**OEM connectors** <br>
-Since all wiring connectors are proprietary of volvo, is impossible to buy one one connector to solder and do pcb assembly.  Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing volvo enclousure housing for a particular electronics. <br>  
+**OEM Connectors** <br>
+&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly.  Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
 For this hardware electronics I've selected the [AMP - TE CONNECTIVITY 827050-1](https://be.farnell.com/en-BE/amp-te-connectivity/827050-1/automotive-conn-r-a-hdr-25pos/dp/3394413) right angle pcb connector ...
 
 <br>
 
-**OEM open hardware electronics** <br>
+**OEM Open Hardware Electronics** <br>
+&nbsp; 
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-2001-door_locking_electronics_pcb.jpg">
