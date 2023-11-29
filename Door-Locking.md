@@ -17,4 +17,7 @@ Last update 15-11-2023
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment. <br>
 &nbsp; Another key open hardware characteristic is on how the door looking system is connected to all other systems in a vehicle. To mitigate theft by key fob cloning the door locking system runs on a separate power line, with its own rechargeable battery, and independent from all other systems. In everyday usage, nothing changes when a driver wants to open their vehicle, using a simple key fob or a more sophisticated mobile app on their smartphone. What changes is the maximum wireless range a car key can have to turn the engine on, that is reduce to a maximum of 10cm of wireless range, well inside the interior of a vehicle and physical dimensions.    
 
+**OEM connectors**
+I've selected the [AMP - TE CONNECTIVITY 827050-1](https://be.farnell.com/en-BE/amp-te-connectivity/827050-1/automotive-conn-r-a-hdr-25pos/dp/3394413) right angle pcb connector 
+
 
