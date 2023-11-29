@@ -11,6 +11,7 @@ Last update 15-11-2023
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_master_door_lock.jpg">
+   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-2001-door_locking_electronics.jpg">
 </p>
 
 **Safety against theft** <br>
