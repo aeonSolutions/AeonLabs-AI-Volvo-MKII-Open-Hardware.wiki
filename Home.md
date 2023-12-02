@@ -95,6 +95,11 @@ In the fourth milestone I'll be adding Autonomous driving capabilities ...
 ## What one additionally needs
 - [USB to UART/USB TTL firmware burner for 5V and 3.3V MCUs ](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/DIY-Maker/README.md)
 - [Upgradable ESP32 MCU](https://github.com/aeonSolutions/AeonLabs-Upgradable-MCU-ESP32)
+
+
+## Firmware programming
+The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
+There an implementation for Arduino by Heiko Krupp on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](https://github.com/coryjfowler) [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib).
   
 <br />
 <br />
