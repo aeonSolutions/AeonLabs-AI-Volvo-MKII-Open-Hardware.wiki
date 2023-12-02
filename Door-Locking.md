@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 29-11-2023
+Last update 02-12-2023
 </div>
 
 # Door Locking
@@ -31,4 +31,12 @@ For this hardware electronics I've selected the [AMP - TE CONNECTIVITY 827050-1]
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-2001-door_locking_electronics_pcb.jpg">
+</p>
+
+**Selection of connectors and enclosure** <br>
+I've selected an OEM connector for this open door locking electronics being designed and prototyped. This connector is sold on AliExpress [here]().
+
+<p align="center">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
 </p>
