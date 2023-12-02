@@ -116,3 +116,5 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 ## Useful utilities
 - [Voltage drop online calculator](https://www.calculator.net/voltage-drop-calculator.html)
 - [AWG copper wire gauge Table](https://www.powerstream.com/Wire_Size.htm)
+- [Electronic Wiring Diagram (EWD) of Volvo Car Corporation](https://qclt.com/html/volvo_ewd_us_eng/)
+- [Electric & electronic connectors for Vehicles](https://www.yqwakan.com) 
