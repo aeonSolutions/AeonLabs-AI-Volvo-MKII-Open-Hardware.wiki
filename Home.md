@@ -99,7 +99,7 @@ In the fourth milestone I'll be adding Autonomous driving capabilities ...
 
 ## Firmware programming
 The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
-There an implementation for Arduino by Heiko Krupp on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](https://github.com/coryjfowler) [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib).
+There's an implementation for Arduino by Heiko Krupp on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](https://github.com/coryjfowler) [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib).
   
 <br />
 <br />
