@@ -14,8 +14,9 @@ Last update: 02-12-2023
 
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment.  
 
-**Selection of connectors and enclosure** <br>
-I've selected an OEM connector for this open Instruments Cluster being designed and prototyped. This connector is sold on AliExpress [here]().
+**OEM Connectors** <br>
+&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
+I've selected an OEM connector for this open climate control electronics being designed and prototyped. This connector is sold on AliExpress [here]().
 
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
