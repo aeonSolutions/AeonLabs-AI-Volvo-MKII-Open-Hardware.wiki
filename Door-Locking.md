@@ -29,6 +29,8 @@ I've selected an OEM connector for this open door locking electronics being desi
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
 </p>
 
+For power delivery and power operations I've selected the 5557 wire terminal. This connector is sold on AliExpress [here](https://s.click.aliexpress.com/e/_DDwKSJN).
+
 <br>
 
 **OEM Open Hardware Electronics** <br>
