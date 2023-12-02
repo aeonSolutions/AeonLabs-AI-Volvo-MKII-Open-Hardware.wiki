@@ -19,8 +19,9 @@ Last update: 02-12-2023
 **OEM Radio Units on sale** <br>
 There's a really interesting OEM radio selling online, made or the S60, V70 and XC70 from 2000 to 2004 with android auto. Check it out [here]( https://s.click.aliexpress.com/e/_DebSy83).
 
-**Selection of connectors and enclosure** <br>
-I've selected an OEM connector for this open car media being designed and prototyped. This connector is sold on AliExpress [here]().
+**OEM Connectors** <br>
+&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
+I've selected an OEM connector for this open car media electronics being designed and prototyped. This connector is sold on AliExpress [here]().
 
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
