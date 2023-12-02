@@ -102,8 +102,8 @@ In the fourth milestone I'll be adding Autonomous driving capabilities ...
 
 ## Firmware programming
 The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
-There's an implementation for Arduino by Heiko Krupp on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](https://github.com/coryjfowler), and [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib) a fork form [
-Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515).
+There's an implementation for Arduino by Heiko Krupp (from Germany) on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](c), and [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib). Cory has "a strong passion for electronics that wonders the spectrum from complicated FPGA designs down to blinky LED stuff". This is a fork form [
+Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515). Loogan Labs is located in Shenzhen and "provides open source hardware | MCU | CAN Bus dev board | electronic modules | PCS (product customization service)".
   
 <br />
 <br />
