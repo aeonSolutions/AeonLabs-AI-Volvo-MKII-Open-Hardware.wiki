@@ -21,8 +21,13 @@ Last update 02-12-2023
 <br>
 
 **OEM Connectors** <br>
-&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly.  Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
-For this hardware electronics I've selected the [AMP - TE CONNECTIVITY 827050-1](https://be.farnell.com/en-BE/amp-te-connectivity/827050-1/automotive-conn-r-a-hdr-25pos/dp/3394413) right angle pcb connector ...
+&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
+I've selected an OEM connector for this open door locking electronics being designed and prototyped. This connector is sold on AliExpress [here]().
+
+<p align="center">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
+</p>
 
 <br>
 
@@ -31,12 +36,4 @@ For this hardware electronics I've selected the [AMP - TE CONNECTIVITY 827050-1]
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-2001-door_locking_electronics_pcb.jpg">
-</p>
-
-**Selection of connectors and enclosure** <br>
-I've selected an OEM connector for this open door locking electronics being designed and prototyped. This connector is sold on AliExpress [here]().
-
-<p align="center">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
 </p>
