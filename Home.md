@@ -37,7 +37,7 @@ Design and prototype OEM hardware electronics capable to the same operation and 
 Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and i'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
 
 ## Open Hardware design considerations
-Since this automotive solutions is based on open hardware electronics there are some design considerations to make to make the electronics safer when driving and also simple & easy to troubleshoot, debug and repair.  
+Since these "open automotive" solutions are based on "open hardware" electronics there are some design considerations to make the electronics safer when driving and also simple & easy to troubleshoot, debug and repair. When deploying open solutions one of the major requirements to have is redundancy. This means in case of failure of an electronic components there's a 2nd one ready to take over the one malfunctioning. 
 
 <br>
 
