@@ -23,5 +23,12 @@ I've selected an OEM connector for this open climate control electronics being d
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
 </p>
 
+**Open Hardware Electronics**
+
+<p align="center">
+  <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_climate_control_unit_pcb.png">
+</p>
+
+
 **PCB components**
 - [ALPS rotary encoder c11e15244g1](https://s.click.aliexpress.com/e/_DlEaDVL)
