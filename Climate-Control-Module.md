@@ -27,7 +27,7 @@ I've selected an OEM connector for this open climate control electronics being d
 
 <br>
 
-**Open Hardware Electronics**
+**Open Hardware Electronics** <br>
 The KiCad footprint for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).
 
 <p align="center">
