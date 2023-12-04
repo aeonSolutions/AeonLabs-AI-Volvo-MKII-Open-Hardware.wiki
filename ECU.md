@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 28-11-2023
+Last update 04-12-2023
 </div>
 
 # ECU
@@ -23,6 +23,13 @@ I've selected an OEM aluminum enclosure for the open ECU being designed and prot
 
 <p align="center">
    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png">
+</p>
+
+**Open Hardware Electronics** <br>
+The KiCad footprint for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).
+
+<p align="center">
+  <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png">
 </p>
 
 <br>
