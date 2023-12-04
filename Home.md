@@ -26,26 +26,27 @@ Last update 02-12-2023
 # Open Hardware Electronics for Volvo MKII platform
 
 What's planned for 2024.... <br>
-The electrical system and electronics for all Volvo's with the common chassis MKII, period 1998 to 2005, using the existing wiring on those cars (backward compatible) and replacing all electronics with open hardware I will design and prototype. To achieve this task I will be using donor car electronics and electrical wiring I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
+&nbsp; The electrical system and electronics for all Volvo's with the common chassis MKII, period 1998 to 2005, using the existing wiring on those cars (backward compatible) and replacing all electronics with open hardware I will design and prototype. To achieve this task I will be using donor car electronics and electrical wiring I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
 
 **The problem** <br>
-Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle.
+&nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle.
 
 **The Ideia** <br>
-Design and prototype OEM hardware electronics capable to the same operation and functionality, however instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
+&nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality, however instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
 
-Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and i'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
+&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and i'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
 
 ## Open Hardware design considerations
-Since these "open automotive" solutions are based on "open hardware" electronics there are some design considerations to make the electronics safer when driving and also simple & easy to troubleshoot, debug and repair. When deploying open solutions one of the major requirements to have is redundancy. This means in case of failure of a particular electronic component there's a 2nd (or more) one ready to take over the one malfunctioning. Depending on safety requirements, this type of redundancy can be implemented in the same hardware electronics installed in a particular location in a vehicle, or can be in a separate hardware electronics installed on a different location in a vehicle.  
+&nbsp; Since these "open automotive" solutions are based on "open hardware" electronics there are some design considerations to make the electronics safer when driving and also simple & easy to troubleshoot, debug and repair. When deploying open solutions one of the major requirements to have is redundancy. This means in case of failure of a particular electronic component there's a 2nd (or more) one ready to take over the one malfunctioning. Depending on safety requirements, this type of redundancy can be implemented in the same hardware electronics installed in a particular location in a vehicle, or can be in a separate hardware electronics installed on a different location in a vehicle.  
+&nbsp; Another hardware design consideration, is on having a separate microcontroller dedicated exclusively to CAN communication among devices installed in a vehicle and able to communicate directly to the device main microcontroller. By having a separate microcontroller in a control module is minimizing the possibility of malfunction of the controller in the event of unauthorized intrusion "hacking" of the CAN bus network.   
 
 <br>
 
 ## What hardware electronics will be conceptualized , prototyped and tested 
-The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
+&nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
 
 **1st Milestone** <br>
-The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions I'll be prototyping, namely: 
+&nbsp; The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them by open hardware solutions I'll be prototyping, namely: 
 - The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/).
 - The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control
 - The [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
@@ -59,16 +60,16 @@ The first milestone has the main objective to do a direct replacement of all pro
 - The [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
 
 **2nd Milestone** <br>
-In second milestone i'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
+&nbsp; In second milestone i'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
 - Add an [LCD screen to the center console]() running Android Auto with software customizations
 
 **3rd Milestone** <br>
-In the third milestone I'll be replacing the factory instrument cluster dashboard unit and replace it with a custom made LCD screen for some cool 3D graphics rending , in particular:
+&nbsp; In the third milestone I'll be replacing the factory instrument cluster dashboard unit and replace it with a custom made LCD screen for some cool 3D graphics rending , in particular:
 - add an [LCD screen to the instrument cluster]() running some cool 3D graphics rendering
 - make it compatible for autonomous driving modules
 
 **4th Milestone** <br>
-In the fourth milestone I'll be adding Autonomous driving capabilities ...
+&nbsp; In the fourth milestone I'll be adding Autonomous driving capabilities ...
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
 
