@@ -33,8 +33,8 @@ For power delivery and power operations I've selected the 5557 wire terminal. Th
 
 <br>
 
-**OEM Open Hardware Electronics** <br>
-&nbsp; 
+**Open Hardware Electronics** <br>
+The KiCad footprint for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).
 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-2001-door_locking_electronics_pcb.jpg">
