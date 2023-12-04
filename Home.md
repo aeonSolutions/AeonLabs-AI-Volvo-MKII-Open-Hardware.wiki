@@ -34,13 +34,16 @@ What's planned for 2024.... <br>
 **The Ideia** <br>
 &nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality, however instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
 
-&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and i'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
+&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
 
 ## Open Hardware design considerations
 &nbsp; Since these "open automotive" solutions are based on "open hardware" electronics there are some design considerations to make the electronics safer when driving and also make it simple & easy to troubleshoot, debug and repair. When deploying open solutions, one of the major requirements to have, is redundancy. This means in case of failure of a particular electronic component there's a 2nd one (or more) ready to take over the one malfunctioning. Depending on safety requirements, this type of redundancy can be implemented in the same hardware electronics installed in a particular location in a vehicle (see [hardware electronics of a Tesla car](https://www.eetimes.com/a-tesla-model-3-tear-down-after-a-hardware-retrofit/7/)), or can be in a separate hardware electronics installed on a different location in a vehicle.  
 &nbsp; Another hardware design consideration is on having a separate microcontroller dedicated exclusively to CAN communication among devices installed in a vehicle and able to communicate directly to the control module's main microcontroller. By having a separate microcontroller one is minimizing the possibility of malfunction of the controller in the event of unauthorized intrusion "hacking" of the CAN bus network.   
 
-<br>
+## Firmware programming
+The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
+There's an implementation for Arduino by Heiko Krupp (from Germany) on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](c), and [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib). Cory has "a strong passion for electronics that wonders the spectrum from complicated FPGA designs down to blinky LED stuff". This is a fork form [
+Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515). Loogan Labs is located in Shenzhen and "provides open source hardware | MCU | CAN Bus dev board | electronic modules | PCS (product customization service)".
 
 ## What hardware electronics will be conceptualized , prototyped and tested 
 &nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
@@ -74,7 +77,6 @@ What's planned for 2024.... <br>
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
 
 <br>
-<br>
 
 ## Compatibility
 
@@ -94,19 +96,10 @@ What's planned for 2024.... <br>
  </a>
 </p>
 
-<br>
-
 ## What one additionally needs
 - [USB to UART/USB TTL firmware burner for 5V and 3.3V MCUs ](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/DIY-Maker/README.md)
 - [Upgradable ESP32 MCU](https://github.com/aeonSolutions/AeonLabs-Upgradable-MCU-ESP32)
-
-
-## Firmware programming
-The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
-There's an implementation for Arduino by Heiko Krupp (from Germany) on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](c), and [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib). Cory has "a strong passion for electronics that wonders the spectrum from complicated FPGA designs down to blinky LED stuff". This is a fork form [
-Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515). Loogan Labs is located in Shenzhen and "provides open source hardware | MCU | CAN Bus dev board | electronic modules | PCS (product customization service)".
   
-<br />
 <br />
 
 **Get a Notification on every PCB update**
