@@ -82,6 +82,9 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 
 <br>
 
+## Send me your old hardware
+**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+
 ## Compatibility
 
 <p align="center">
