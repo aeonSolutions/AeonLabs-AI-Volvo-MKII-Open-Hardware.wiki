@@ -35,6 +35,15 @@ Current state of pcb design for the OPEN ECU
 
 <br>
 
+<p align="center">
+   This OPEN ECU is being partially sponsored by <br>
+    <a href="https://www.seeedstudio.com/fusion.html">
+       <img height="25" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/seedstudio_logo.png">
+    </a>
+</p>
+
+<br>
+
 ## microRusEFI ECU Project
 [rusEFI](https://github.com/rusefi/rusefi) is a small & cheap engine management system board designed for fully sequential 1, 2, 3 and 4 cylinder applications.
 
