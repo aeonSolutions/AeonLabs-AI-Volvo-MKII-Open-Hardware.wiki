@@ -19,8 +19,7 @@ Last update: 09-12-2023
 I've selected an OEM connector for this open instruments cluster electronics being designed and prototyped. This connector is sold on AliExpress [here](https://s.click.aliexpress.com/e/_DdkxigN).
 
 <p align="center">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-16S-D3C1.png">
 </p>
 
 **Open Hardware Electronics** <br>
