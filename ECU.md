@@ -13,7 +13,7 @@ Last update 11-12-2023
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu.jpg">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_ecu_hardware_electronics.jpg"> <br>
-    Factory Original ECU from Volvo
+    Figure 1 - Factory Original ECU from Volvo
 </p>
 
 &nbsp; To run the main electronics and engine management I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM and of 4MB PSRAM. This microcontroller serves the purpose of CAN communications with other hardware electronics in a vehicle and relays validated data to the main microcontroller. It has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. Instead, the hardware include an optional chip for wireless connectivity that needs to be enabled first, for instance, by a mechanic, to enable wireless communications directly with the ECU. <br>
@@ -24,7 +24,8 @@ Last update 11-12-2023
 &nbsp; I've selected an OEM aluminum enclosure for the open ECU being designed and prototyped. This OEM ECU housing is sold on AliExpress [here](https://s.click.aliexpress.com/e/_Dm1NoOL) and it has a plug connector with 90 pins that should be more than enough for this project. There's also an [ECU housing in aluminum with 121 pin](https://s.click.aliexpress.com/e/_DBkcqgV), one that uses a PCB Mount Header [reference 1241434-1](https://www.te.com/usa-en/product-1241434-1.html). <br>
 
 <p align="center">
-   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png">
+   <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png"> <br>
+Figure 2 - Aluminium Enclosure for the ECU hardware electronics
 </p>
 
 ## Open Hardware Electronics
@@ -32,13 +33,13 @@ Last update 11-12-2023
 
 <p align="center">
   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
-Current state of pcb design for the OPEN ECU 
+Figure 3 - Current state of pcb design for the OPEN ECU 
 </p>
 
 <br>
 
 <p align="center">
-   This OPEN ECU is being partially sponsored by <br>
+<sub> This OPEN ECU is being partially sponsored by  </sup> <br>
     <a href="https://www.te.com/usa-en/product-1241434-1.html">
        <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/TE_Connectivity_logo.png">
     </a>
