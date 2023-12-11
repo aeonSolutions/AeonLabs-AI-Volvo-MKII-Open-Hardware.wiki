@@ -31,7 +31,7 @@ Last update 11-12-2023
 &nbsp; **The KiCad Project files for the very first revision of this open hardware electronics is now available!** Find it on the folder "[KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU)". This is a non-working and not tested hardware electronics and is intended only for those curious to see the design working happening. If you're not into KiCad, the circuit schematics in a PDF format can be found on the folder "[OPEN ECU Circuit Schematic](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/OPEN%20ECU%20Circuit%20Schematic)". The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).
 
 <p align="center">
-  <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
+  <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
 Current state of pcb design for the OPEN ECU 
 </p>
 
@@ -40,10 +40,10 @@ Current state of pcb design for the OPEN ECU
 <p align="center">
    This OPEN ECU is being partially sponsored by <br>
     <a href="https://www.te.com/usa-en/product-1241434-1.html">
-       <img height="75" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/TE_Connectivity_logo.png">
+       <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/TE_Connectivity_logo.png">
     </a>
     <a href="https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/k-series-arm-cortex-m4/k6x-ethernet/kinetis-k64-120-mhz-256-kb-sram-microcontrollers-mcus-based-on-arm-cortex-m4-core:K64_120">
-       <img height="75" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nxp_corp_logo.png">
+       <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nxp_corp_logo.png">
     </a>
 
 </p>
