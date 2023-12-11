@@ -74,8 +74,6 @@ The Speeduino online manual can be found at: https://wiki.speeduino.com
 
 These resellers all contribute a portion of sales back to the project to allow for continued development to take place and we encourage sales through them whenever possible. 
  
-Of course, being open source, you are free to use the design files provided here to create your own hardware! 
-
 **Support** <br>
 In addition the manual referenced above, Speeduino has a large and very vibrant community of people to help out with your setup or any questions you might add. 
 
