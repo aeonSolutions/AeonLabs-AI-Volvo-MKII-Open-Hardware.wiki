@@ -50,18 +50,20 @@ Current state of pcb design for the OPEN ECU
 
 <br>
 
-## microRusEFI ECU Project
+## ECUs by other Makers
+
+### microRusEFI ECU Project
 [rusEFI](https://github.com/rusefi/rusefi) is a small & cheap engine management system board designed for fully sequential 1, 2, 3 and 4 cylinder applications.
 
 
 <br>
 
-## PROTEUS ECU Project
+### PROTEUS ECU Project
 [Proteus](https://github.com/mck1117/proteus) is a high-featured board compatible with [rusEFI](https://github.com/rusefi/rusefi) firmware.
 
 <br>
 
-## The Speeduino project
+### The Speeduino project
 &nbsp; The new way of doing engine management, as it is possible to read on the speeduino website, was born out of a desire to create a completely open, super low cost programmable engine management system without any of the proprietary secrets getting in your way. It has been in development since 2013 and updates to both hardware and the firmware capabilities are made regularly. The Speeduino [community](https://speeduino.com/home/) provide support, advice and contributions to help grow the projects success no matter what your goals. <br>
 
 **Documentation** <br>
