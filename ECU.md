@@ -20,14 +20,14 @@ Last update 11-12-2023
 &nbsp; The main MCU, the [MK64FX512VMD12](https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/k-series-arm-cortex-m4/k6x-ethernet/kinetis-k64-120-mhz-256-kb-sram-microcontrollers-mcus-based-on-arm-cortex-m4-core:K64_120) from NXP, is a Kinetis® K64 MCU,  Based on Arm® Cortex®-M4 Core, running at 120 MHz and it has 256KB of SRAM (also found on the [Teensy 3.5](https://www.pjrc.com/store/teensy35.html)). This is the main MCU that is responsible to do real-time engine management of a vehicle. The first hardware revision will be made to fit engines with up to 8 cylinders with an option to run dual fuel such as LPG, each with its own engine map configuration. <br>
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment.   
 
-**Selection of connectors and enclosure** <br>
+## Selection of Connectors and Enclosure
 &nbsp; I've selected an OEM aluminum enclosure for the open ECU being designed and prototyped. This OEM ECU housing is sold on AliExpress [here](https://s.click.aliexpress.com/e/_Dm1NoOL) and it has a plug connector with 90 pins that should be more than enough for this project. There's also an [ECU housing in aluminum with 121 pin](https://s.click.aliexpress.com/e/_DBkcqgV), one that uses a PCB Mount Header [reference 1241434-1](https://www.te.com/usa-en/product-1241434-1.html). <br>
 
 <p align="center">
    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png">
 </p>
 
-**Open Hardware Electronics** <br>
+## Open Hardware Electronics
 &nbsp; **The KiCad Project files for the very first revision of this open hardware electronics is now available!** Find it on the folder "[KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU)". This is a non-working and not tested hardware electronics and is intended only for those curious to see the design working happening. If you're not into KiCad, the circuit schematics in a PDF format can be found on the folder "[OPEN ECU Circuit Schematic](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/OPEN%20ECU%20Circuit%20Schematic)". The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).
 
 <p align="center">
