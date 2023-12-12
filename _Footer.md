@@ -13,8 +13,6 @@ Bug reports and pull requests are welcome on any of AeonLabs repositories. This 
   - [Your Contributions Matter](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Your-Contributions-Matter)
   - [Contributor Code of Conduct](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/Contributor-Code-of-Conduct)
 
-<br>
-
 ## Coding standards
 
 Please make sure tests pass before committing, and add new tests for new additions.
@@ -22,7 +20,6 @@ Please make sure tests pass before committing, and add new tests for new additio
 - Licensing 
   - [AeonLabs Solutions for Open Hardware & Source Development](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/wiki/AeonLabs-Solutions-for-Open-Hardware-&-Source-Development)
 
-<br>
 <br>
 
 ## Author
