@@ -20,7 +20,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 04-12-2023
+Last update 12-12-2023
 </div>
 
 # Open Hardware Electronics for Volvo MKII platform
@@ -43,11 +43,12 @@ What's planned for 2024.... <br>
 ## Firmware programming
 The open hardware I'll be prototyping will use the ISO 15765-2 ISO-TP protocol. <br> 
 There's an implementation for Arduino by Heiko Krupp (from Germany) on [this GitHub repository](https://github.com/altelch/iso-tp). Heiko's implementation required the MCP_CAN_lib from [Cory](c), and [available on this repository here](https://github.com/coryjfowler/MCP_CAN_lib). Cory has "a strong passion for electronics that wonders the spectrum from complicated FPGA designs down to blinky LED stuff". This is a fork form [
-Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515). Loogan Labs is located in Shenzhen and "provides open source hardware | MCU | CAN Bus dev board | electronic modules | PCS (product customization service)". 
+Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduino_CAN_BUS_MCP2515](https://github.com/Longan-Labs/Arduino_CAN_BUS_MCP2515). Loogan Labs is located in Shenzhen and "provides open source hardware | MCU | CAN Bus dev board | electronic modules | PCS (product customization service)". [Magnus Thomé](https://github.com/MagnusThome) has a really useful ESP32 CAN project, [the RejsaCAN](https://github.com/MagnusThome/RejsaCAN-ESP32) a 3x5 centimeter small ESP32 or ESP32-S3 based board aimed at car use that he put together for his own use. The board has an onboard CAN interface and can be powered directly from the car (5-15V). It also includes the option to auto shutdown so not to drain the car battery. Finally [CL2 at University of Waterloo](https://github.com/CL2-UWaterloo) has really useful ROS libraries for autonomous driving.
 
 **Useful libraries**
 - [Implementing Software Timers](https://gist.github.com/rsms/3883774) a gist by [Rasmus](https://gist.github.com/rsms)
 - [ESP32TimerInterrupt Library](https://github.com/khoih-prog/ESP32TimerInterrupt) by [Khoi Hoang](https://github.com/khoih-prog)
+- [RejsaCAN-ESP32](https://github.com/MagnusThome/RejsaCAN-ESP32)
 
 ## What hardware electronics will be conceptualized , prototyped and tested 
 &nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
