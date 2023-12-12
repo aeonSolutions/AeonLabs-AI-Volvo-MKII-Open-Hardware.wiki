@@ -27,7 +27,7 @@ To run the main electronics and engine management I'll be using [EspressIF Syste
 <br>
 
 - Authentication & Security:
-  - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique experimental data exchange
+  - SOIC-8 ATSHA204A SHA-256 high-security hardware authentication IC for secure and unique data exchange among CAN BUS devices
 
 <br>
 
