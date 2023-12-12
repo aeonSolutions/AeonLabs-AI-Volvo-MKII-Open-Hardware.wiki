@@ -13,7 +13,7 @@ Last update 12-12-2023
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu.jpg">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_ecu_hardware_electronics.jpg"> <br>
-    Figure 1 - Factory Original ECU from Volvo
+    <sup>Figure 1 - Factory Original ECU from Volvo</sup>
 </p>
 
 &nbsp; To run the main electronics and engine management I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM and of 4MB PSRAM. This microcontroller serves the purpose of CAN communications with other hardware electronics in a vehicle and relays validated data to the main microcontroller. It has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. Instead, the hardware include an optional chip for wireless connectivity that needs to be enabled first, for instance, by a mechanic, to enable wireless communications directly with the ECU. <br>
@@ -25,7 +25,7 @@ Last update 12-12-2023
 
 <p align="center">
    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png"> <br>
-Figure 2 - Aluminium Enclosure for the ECU hardware electronics
+<sup>Figure 2 - Aluminium Enclosure for the ECU hardware electronics</sup>
 </p>
 
 ## Open Hardware Electronics
@@ -33,7 +33,7 @@ Figure 2 - Aluminium Enclosure for the ECU hardware electronics
 
 <p align="center">
   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
-Figure 3 - Current state of pcb design for the OPEN ECU 
+<sup>Figure 3 - Current state of pcb design for the OPEN ECU </sup>
 </p>
 
 <br>
