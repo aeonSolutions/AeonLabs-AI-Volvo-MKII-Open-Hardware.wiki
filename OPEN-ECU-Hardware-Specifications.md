@@ -36,7 +36,7 @@ To run the main electronics and engine management I'll be using [EspressIF Syste
 
 <br>
 
-- Onboard sensors:
+- Onboard sensors used mainly for secure CAN BUS data communications
   - BMP280 Atmospheric Pressure Sensor
   - ENS160 TrueVOC sensor;
   - DFN-8 AHT20; temperature sensor with a precision of 0.1 C;
