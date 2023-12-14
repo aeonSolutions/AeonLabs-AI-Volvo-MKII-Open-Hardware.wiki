@@ -49,6 +49,38 @@ Last update 14-12-2023
 
 </p>
 
+<br />
+
+###  Read all about my open hardware projects on ...
+<p align="center">
+   <a href="https://www.instructables.com/member/mtpsilva/instructables/">
+      <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/instructables_logo.png" height="50">
+   </a>
+
+   <a href="https://www.hackster.io/mtpsilva">
+      <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/hackster_io.png" height="50">
+   </a>
+    <a href="https://medium.com/@mtpsilva">
+      <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/medium.jpg" height="50">
+   </a>
+
+   <a href="https://hackaday.io/projects/hacker/1255305">
+      <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/hackday_logo.png" height="50">
+   </a>
+ </p>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
+
+<br>
 <br>
 
 ## ECUs by other Makers
