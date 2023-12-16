@@ -22,7 +22,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 12-12-2023
+Last update 16-12-2023
 </div>
 
 <div align="justify">
@@ -84,6 +84,8 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 &nbsp; In the fourth milestone I'll be adding Autonomous driving capabilities ...
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
+
+<br>
 
 **FAQ - Frequently Asked Questions** <br>
 Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequent asked questions.
