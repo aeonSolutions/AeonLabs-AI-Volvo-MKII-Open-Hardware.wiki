@@ -85,6 +85,9 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
 
+**FAQ - Frequently Asked Questions** <br>
+Read here the answers to the most frequent asked questions.
+
 <br>
 
 ## Send me your old Hardware
