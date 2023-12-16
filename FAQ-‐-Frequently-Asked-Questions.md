@@ -12,5 +12,5 @@ That's the main advantage of an open solutions over closed 🔒 , with IP protec
 
 <br>
 
-Have a question to ask and in need of an answer?
+**Have a question to ask and in need of an answer?** <br>
 You can do it here on GitHub, on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) , on Twitter and on LinkedIn on any of my publications about this open project. 
