@@ -88,6 +88,9 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 **FAQ - Frequently Asked Questions** <br>
 Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequent asked questions.
 
+**Have a question to ask and in need of an answer?** <br>
+You can do it here on GitHub, on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) , on Twitter and on LinkedIn on any of my publications about this open project. 
+
 <br>
 
 ## Send me your old Hardware
