@@ -10,8 +10,7 @@ You are all correct 💯 except in one key assumption. That this open ECU is int
 **[even with the same functionality programmed in, would that still need to be proven to be the case in order for insurers to accept that position? Also how could you prove it is the same, just playing devils advocate on how the insurers will view this. In a world run on rules and regulations. You would likely have more of a chance of them accepting it if the hardware was fixed rather than open to modification once installed, and you had the hardware and code proven to offer a verbatim level of performance v the original part, also let’s not forget reliability playing a part.](https://www.linkedin.com/feed/update/urn:li:activity:7139314828803833856?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7139314828803833856%2C7141530345446809600%29&replyUrn=urn%3Ali%3Acomment%3A%28activity%3A7139314828803833856%2C7141550637845999616%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287141530345446809600%2Curn%3Ali%3Aactivity%3A7139314828803833856%29&dashReplyUrn=urn%3Ali%3Afsd_comment%3A%287141550637845999616%2Curn%3Ali%3Aactivity%3A7139314828803833856%29)** by [Paul de Luca](https://www.linkedin.com/in/pauldeluca1/) <br>
 That's the main advantage of an open solutions over closed 🔒 , with IP protection devices, on this case the device is an open ECU. And since the hardware electronics and also the firmware source code is openly availability on GitHub, it can be used and viewed not only by insurers but also it can be viewed , and used, by the authorities on they daily work patrolling the roads ... In the end, safer driving conditions and safer policing. 
 
-** ** by []() <br>
+<br>
 
-** ** by []() <br>
-
-** ** by []() <br>
+Have a question to ask and in need of an answer?
+You can do it here on GitHub, on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) , on Twitter and on LinkedIn on any of my publications about this open project. 
