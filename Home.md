@@ -86,7 +86,7 @@ Longan Labs](https://github.com/Longan-Labs) available on the repository [Arduin
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
 
 **FAQ - Frequently Asked Questions** <br>
-Read here the answers to the most frequent asked questions.
+Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequent asked questions.
 
 <br>
 
