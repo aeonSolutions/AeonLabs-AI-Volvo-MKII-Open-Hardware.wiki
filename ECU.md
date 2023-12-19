@@ -87,6 +87,10 @@ Last update 18-12-2023
 
 ## ECUs by other Makers
 
+### SCG-ECU 2.0
+The SCG-ECU 2.0 is Standalone ECU for Speeduino and RusEFI, tested on a M112 Mercedes V6 engine (watch it [here](https://www.youtube.com/watch?v=3s2p-b_rBg0)). The GitHub repository for this open ECU can be found here: https://github.com/dvjcodec/SCG-ECU-2.0-STM32F407-8x8.
+
+
 ### microRusEFI ECU Project
 [rusEFI](https://github.com/rusefi/rusefi) is a small & cheap engine management system board designed for fully sequential 1, 2, 3 and 4 cylinder applications.
 
