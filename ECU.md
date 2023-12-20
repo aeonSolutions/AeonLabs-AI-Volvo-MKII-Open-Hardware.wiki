@@ -85,6 +85,10 @@ Last update 19-12-2023
 <br>
 <br>
 
+## Other ECU related projects
+- [Wideband Lambda Controller with Bosch CJ125 and LSU 4.9](https://github.com/oelprinz-org/BL49SP)
+- [Controlduino](https://controlduino.com/lambda-shield-01s00v00/)
+
 ## ECUs by other Makers
 
 ### SCG-ECU 2.0
