@@ -91,6 +91,13 @@ Last update 19-12-2023
 
 ## ECUs by other Makers
 
+### blitzBOX
+ultra-low-cost and mini-sized ECU for speeduino firmware (Rev0.1.9 45 x 58 mm). It has integrated Wideband Lambda Controller with Bosch CJ125 and LSU 4.9
+4-Layer highly integrated design - hand soldering possible but only recommended to people with really experienced soldering skills. Hardware is optimized for assembly by professional assembly manufacturer. Supports 4 cylinder full sequential. The GitHub repository for this open ECU can be found here: https://github.com/oelprinz-org/BlitzboxBL49sp
+
+### Gewitterbox
+low-cost and small-sized ECU for speeduino firmware (Rev0.0.3 80 x 94 mm). It has integrated Wideband Lambda Controller with Bosch CJ125 and LSU 4.9 4-Layer highly integrated design - hand soldering possible but only recommended to people with really experienced soldering skills. Hardware is optimized for assembly by professional assembly manufacturer supports 8 cylinder full sequential. The GitHub repository for this open ECU can be found here: https://github.com/oelprinz-org/Gewitterbox
+
 ### SCG-ECU 2.0
 The SCG-ECU 2.0 is Standalone ECU for Speeduino and RusEFI, tested on a M112 Mercedes V6 engine (watch it [here](https://www.youtube.com/watch?v=3s2p-b_rBg0)). The GitHub repository for this open ECU can be found here: https://github.com/dvjcodec/SCG-ECU-2.0-STM32F407-8x8.
 
