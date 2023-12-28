@@ -138,4 +138,7 @@ You can do it here on GitHub, on the [discussions page](https://github.com/aeonS
 - [Electronic Wiring Diagram (EWD) of Volvo Car Corporation](https://qclt.com/html/volvo_ewd_us_eng/)
 - [Electric & electronic connectors for Vehicles](https://www.yqwakan.com) 
 
+## Automotive Components Stores
+- [YUEQING HAIDIE ELECTRIC CO.,LTD](https://www.yqwakan.com)
+
 </div>
