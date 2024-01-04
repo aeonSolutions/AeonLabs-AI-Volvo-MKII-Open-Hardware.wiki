@@ -8,7 +8,10 @@ Last update 20-12-2023
 </div>
 
 # ECU
-**status: waiting for components** <br>
+**status:** <br>
+The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the kicad project files and greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Thank you 🙏.
+
+#
 
 &nbsp; To design the open hardware electronics ECU I'll be using what is already available on the open communities in particular the Speeduino project (see its GitHub repository [here](https://github.com/noisymime/speeduino/)). Their open hardware ECU solution is a flexible, fully featured Engine Management Systems (EMS aka ECU) based on the low cost and open source Arduino platform. It provides the hardware, firmware and software components that make up an engine management system, all provided under open licenses. With over 1000 installations, Speeduino has matured into a product that meets the needs of the hobbyist and enthusiast community without driving prices to the levels of traditional aftermarket ECUs.
 
