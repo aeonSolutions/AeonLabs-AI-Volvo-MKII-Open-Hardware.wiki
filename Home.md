@@ -28,6 +28,11 @@ Last update 28-12-2023
 <div align="justify">
 
 # Open Hardware Electronics for Volvo MKII platform
+**Status:** <br>
+&nbsp; The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the kicad project files and greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo MK2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo mk2". 
+Thank you 🙏.
+
+#
 
 What's planned for 2024.... <br>
 &nbsp; The electrical system and electronics for all Volvo's with the common chassis MKII, period 1998 to 2005, using the existing wiring on those cars (backward compatible) and replacing all electronics with open hardware I will design and prototype. To achieve this task I will be using donor car electronics and electrical wiring I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
