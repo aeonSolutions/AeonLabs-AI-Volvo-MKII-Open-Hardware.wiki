@@ -9,7 +9,7 @@ Last update 20-12-2023
 
 # ECU
 **status:** <br>
-&nbsp; The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the kicad project files and greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo MK2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo mk2". 
+&nbsp; The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the kicad project files are greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo MK2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo mk2". 
 Thank you 🙏.
 
 #
