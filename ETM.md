@@ -2,10 +2,17 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last change 15-11-2023
+Last change 6-1-2024
 </div>
 
 # ETM
+**Status:** <br>
+I'm planning designing the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
+Anyone, living in Europe, and available to donate an ETM  throttle body send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
+Thank you 🙏🏻.
+
+#
+
 &nbsp; To run the Engine throttle control unit (ETM), I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. <br>
 
 <p align="center">
