@@ -22,7 +22,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 28-12-2023
+Last update 6-1-2024
 </div>
 
 <div align="justify">
@@ -30,7 +30,10 @@ Last update 28-12-2023
 # Open Hardware Electronics for Volvo P2 platform
 **Status:** <br>
 &nbsp; The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the KiCad project files are greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo P2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
-Thank you 🙏.
+Thank you 🙏. <br>
+
+In the next few weeks i'll be designing in KiCad:
+- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
 
 #
 
@@ -68,7 +71,7 @@ All open hardware electronics made available here use [Vendor ID Programming](ht
 &nbsp; The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them with open hardware solutions I'll be prototyping, namely: 
 - The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Austrians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/).
 - An [ECU Diagnostics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device) , programming and Tunning Tablet device
-- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control
+- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
 - The [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
 - The [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - The [Instrument cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster) on the dashboard
