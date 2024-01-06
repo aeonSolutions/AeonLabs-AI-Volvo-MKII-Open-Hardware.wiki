@@ -63,7 +63,7 @@ Thank you 🙏.
       <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/instructables_logo.png" height="50">
    </a>
 
-   <a href="https://www.hackster.io/mtpsilva">
+   <a href="https://www.hackster.io/mtpsilva/open-ecu-an-open-electronic-control-module-for-vehicles-b1c646">
       <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/hackster_io.png" height="50">
    </a>
     <a href="https://medium.com/@mtpsilva">
