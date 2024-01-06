@@ -7,7 +7,7 @@ Last change 6-1-2024
 
 # ETM
 **Status:** <br>
-I'm planning designing the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
+I'm planning to design the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
 Anyone, living in Europe, and available to donate an ETM  throttle body send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
 Thank you 🙏🏻.
 
