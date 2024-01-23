@@ -63,6 +63,10 @@ All open hardware electronics made available here use [Vendor ID Programming](ht
 - [Implementing Software Timers](https://gist.github.com/rsms/3883774) a gist by [Rasmus](https://gist.github.com/rsms)
 - [ESP32TimerInterrupt Library](https://github.com/khoih-prog/ESP32TimerInterrupt) by [Khoi Hoang](https://github.com/khoih-prog)
 - [RejsaCAN-ESP32](https://github.com/MagnusThome/RejsaCAN-ESP32)
+- [esp-serial-flasher](https://github.com/espressif/esp-serial-flasher) by [EspressIF](https://github.com/espressif)
+- [FlashBox - Esp32 serial flasher](https://github.com/Machiel80/esp32-serial-flasher) by [View Machiel80's full-sized avatar
+Machiel80](https://github.com/Machiel80)
+- [espidf serial communication](https://github.com/antusystem/espidf_serial_communication) by [antusystem](https://github.com/antusystem)
 
 ## What hardware electronics will be conceptualized , prototyped and tested 
 &nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
