@@ -81,6 +81,10 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 **Inlet Air Temperature (IAT) sensor** <br>
 
 **Fuel Pump Sensor** <br>
+A failed or malfunctioning fuel level sender can cause the gas gauge in your Volvo S60 to be inaccurate or read empty or E despite the fuel level.
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_fuel_sensor.jpg">
+</p>
 
 **Coolant Temperature sensor** <br>
 If your engine coolant temperature sensor has failed, you may notice one of several symptoms: your temperature gauge doesn’t move, your engine overheats without warning, your radiator fans don’t switch on, or they don’t switch off. 
