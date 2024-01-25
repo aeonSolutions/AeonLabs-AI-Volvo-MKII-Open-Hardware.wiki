@@ -78,12 +78,14 @@ If the mass air flow sensor or MAF meter in your Volvo S60 is failing, you’ll 
 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_maf_sensor.png">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_maf_sensor_pinout.png">
 </p>
 
 
 - [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
 
 **Manifold Absolute Pressure (MAP) Sensor** <br>
+This is a +5V, 3 wire sensor. 
 A failed Manifold Absolute Pressure Sensor will often have no noticeable symptoms beyond a check engine light, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_map_sensor.png">
