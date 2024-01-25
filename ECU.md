@@ -76,15 +76,21 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 **Mass Air Flow (MAF) Sensor** <br>
 
 - [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
+
 **MAP sensor** <br>
+**Inlet Air Temperature (IAT) sensor** <br>
 
 **Fuel Pump Sensor** <br>
 
 **Coolant Temperature sensor** <br>
+If your engine coolant temperature sensor has failed, you may notice one of several symptoms: your temperature gauge doesn’t move, your engine overheats without warning, your radiator fans don’t switch on, or they don’t switch off. 
+
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-coolant-temperature-sensor.jpg">
+</p>
 
 **Throttle Position Sensor (TPS)** <br>
 
-**Inlet Air Temperature (IAT) sensor** <br>
 
 **Clutch Starter Safety Switch. Position Sensor** <br>
 This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
