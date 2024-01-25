@@ -98,6 +98,7 @@ A failed or malfunctioning fuel level sender can cause the gas gauge in your Vol
 </p>
 
 **Coolant Temperature sensor** <br>
+This is a +5V, 2-wire sensor. 
 If your engine coolant temperature sensor has failed, you may notice one of several symptoms: your temperature gauge doesn’t move, your engine overheats without warning, your radiator fans don’t switch on, or they don’t switch off. 
 
 <p align="center">
@@ -112,6 +113,7 @@ If your engine coolant temperature sensor has failed, you may notice one of seve
 </p>
 
 **Clutch Starter Safety Switch. Position Sensor** <br>
+This is a +5V, 2-wire sensor. 
 This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
 
 <p align="center">
@@ -119,7 +121,7 @@ This +5V sensor is used to measure linear or rotary displacement in various appl
 </p>
 
 **Knock Ignition Sensor (KIS)** <br>
-The knock sensor is a +5V piezoelectric unit, where the concussion of ignition induces a voltage that steadily increases as the crank gets closer to firing at TDC (=bad). The ECU reads this and adjusts the timing. A failed Knock Sensor will often have no noticeable symptoms beyond a check engine light or engine ping or knock, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
+The knock sensor is a +5V 2-wire piezoelectric unit, where the concussion of ignition induces a voltage that steadily increases as the crank gets closer to firing at TDC (=bad). The ECU reads this and adjusts the timing. A failed Knock Sensor will often have no noticeable symptoms beyond a check engine light or engine ping or knock, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/knock_ignition_sensor.png">
 </p>
