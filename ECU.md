@@ -85,7 +85,12 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 
 **Inlet Air Temperature (IAT) sensor** <br>
 
-**Clutch sensor** <br>
+**Clutch Starter Safety Switch. Position Sensor** <br>
+This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
+
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/clutch_sensor.png">
+</p>
 
 **Knock Ignition Sensor (KIS)** <br>
 The knock sensor is a +5V piezoelectric unit, where the concussion of ignition induces a voltage that steadily increases as the crank gets closer to firing at TDC (=bad). The ECU reads this and adjusts the timing. A failed Knock Sensor will often have no noticeable symptoms beyond a check engine light or engine ping or knock, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
