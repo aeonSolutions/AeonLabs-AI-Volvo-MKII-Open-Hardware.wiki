@@ -104,6 +104,10 @@ If your engine coolant temperature sensor has failed, you may notice one of seve
 
 **Throttle Position Sensor (TPS)** <br>
 
+<p align="center">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-etm.jpg">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png">
+</p>
 
 **Clutch Starter Safety Switch. Position Sensor** <br>
 This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
