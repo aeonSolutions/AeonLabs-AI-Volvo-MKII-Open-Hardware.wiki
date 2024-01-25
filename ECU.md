@@ -77,8 +77,13 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 
 - [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
 
-**MAP sensor** <br>
 **Inlet Air Temperature (IAT) sensor** <br>
+
+**Manifold Absolute Pressure (MAP) Sensor** <br>
+A failed Manifold Absolute Pressure Sensor will often have no noticeable symptoms beyond a check engine light, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_map_sensor.png">
+</p>
 
 **Fuel Pump Sensor** <br>
 A failed or malfunctioning fuel level sender can cause the gas gauge in your Volvo S60 to be inaccurate or read empty or E despite the fuel level.
