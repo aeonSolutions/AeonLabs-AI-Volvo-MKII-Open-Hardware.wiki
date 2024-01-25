@@ -73,11 +73,15 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 
 </p>
 
-**Mass Air Flow (MAF) Sensor** <br>
+**Mass Air Flow (MAF) Sensor** & **Inlet Air Temperature (IAT) sensor** <br>
+If the mass air flow sensor or MAF meter in your Volvo S60 is failing, you’ll notice in addition to the check engine light that your engine may crank and not start, or that the engine speed surges at idle.
+
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_maf_sensor.png">
+</p>
+
 
 - [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
-
-**Inlet Air Temperature (IAT) sensor** <br>
 
 **Manifold Absolute Pressure (MAP) Sensor** <br>
 A failed Manifold Absolute Pressure Sensor will often have no noticeable symptoms beyond a check engine light, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
