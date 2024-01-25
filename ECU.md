@@ -75,6 +75,7 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 
 **Mass Air Flow (MAF) Sensor** <br>
 
+- [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
 **MAP sensor** <br>
 
 **Fuel Pump Sensor** <br>
