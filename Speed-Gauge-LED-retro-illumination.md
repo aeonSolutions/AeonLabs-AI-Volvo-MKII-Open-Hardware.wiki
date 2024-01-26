@@ -14,4 +14,7 @@ This is a PCB made to fit the Speed gauge in the instruments cluster to replace 
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/speed_rpm_gauge_led.png">
 </p>
 
+### Pre Sale now available
+to order and buy all 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you .
+
 <br>
