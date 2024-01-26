@@ -17,7 +17,7 @@ This is a PCB made to fit the fuel gauge in the instruments cluster to replace t
 ### Pre Sale now available
 to order and buy all 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you .
 
-To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DC09V8t) ). These LEDs are a direct fit and replacement of the original Volvo light bulbs. 
+To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DC09V8t) ). These LEDs are a direct fit and replacement of the original Volvo light bulbs. For detailed instructions on how to do the LED retrofitting and also technical expertise send me a message on WhatsApp +32 471 632 520. Thank you .
 
 <p align="center">
   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/instrument_cluster_replacement_led.png">
