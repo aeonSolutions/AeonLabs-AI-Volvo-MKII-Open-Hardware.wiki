@@ -15,6 +15,6 @@ This is a PCB made to fit the Speed gauge in the instruments cluster to replace 
 </p>
 
 ### Pre Sale now available
-to order and buy all 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you .
+to order and buy all PCBs for the 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you .
 
 <br>
