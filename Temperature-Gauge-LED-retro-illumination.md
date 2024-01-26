@@ -14,4 +14,7 @@ This is a PCB made to fit the temperature gauge in the instruments cluster to re
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/temp_gauge_led.png">
 </p>
 
+### Pre Sale now available
+to order and buy all 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you .
+
 <br>
