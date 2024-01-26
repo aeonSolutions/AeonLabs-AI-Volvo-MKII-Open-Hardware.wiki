@@ -97,7 +97,7 @@ Machiel80](https://github.com/Machiel80)
 On this milestone I'll be focusing on making solutions simple and easy to install and repair. It will include real-time remote diagnostics and repair planning assistance with detailed analysis of critical fault codes, and suggest a nearby shop for a possible repair.    
 
 **2nd Milestone** <br>
-&nbsp; In second milestone I'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
+&nbsp; In the second milestone I'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
 - Add an [LCD screen to the center console]() running Android Auto with software customizations
 
 **3rd Milestone** <br>
