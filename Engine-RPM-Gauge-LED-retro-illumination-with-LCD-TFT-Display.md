@@ -11,7 +11,8 @@ This is a PCB made to fit the Engine RPM gauge in the instruments cluster to rep
 
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/fuel_gauge_led_pcb.png">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Gauge%20LED%20retro%20illumination%20with%20LCD%20TFT%20Display_back.png">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Gauge%20LED%20retro%20illumination%20with%20LCD%20TFT%20Display_front.png">
 </p>
 
 <br>
