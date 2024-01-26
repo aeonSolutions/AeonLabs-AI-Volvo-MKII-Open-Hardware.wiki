@@ -7,7 +7,7 @@ Last change 26-01-2024
 
 <br>
 
-This is a PCB made to fit the temperature gauge in the instruments cluster to replace the traditional filament bulb by LED retro illumination. It is compatible with Volvo S60, S80, V70 and Xc90 from 1998 to 2005.
+This is a PCB made to fit the temperature gauge in the instruments cluster to replace the traditional filament bulb by LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and Xc90 from 1998 to 2005.
 
 
 <p align="center">
