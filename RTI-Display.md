@@ -7,7 +7,9 @@ Last change 29-01-2024
 
 # RTI Display
 
+**[RTI: Installing a new display](https://www.youtube.com/watch?v=-PKmED54RNs) by [dvdouden](https://www.youtube.com/@dvdouden) (6.5 Inch AT065TN14 LCD Display Screen Digitizer Touch Screen)**
 
-  - [RTI: Installing a new display](https://www.youtube.com/watch?v=-PKmED54RNs) by [dvdouden](https://www.youtube.com/@dvdouden) (6.5 Inch AT065TN14 LCD Display Screen Digitizer Touch Screen)
-- [Volvo RTVI System](https://github.com/LRYMND/volvo-rtvi)
-- [React-Carplay](https://github.com/rhysmorgan134/react-carplay)
+**[Volvo RTVI System](https://github.com/LRYMND/volvo-rtvi)** by [Louis Raymond](https://github.com/LRYMND)
+This is a react web-app to run natively on a RaspberryPi. It's providing a fully functioning Carplay/AndroidAuto integration as well as an interface for canbus and linbus. The app is intended for Volvo P-chassis with a T5 engine (C30, V50, V70 II). However, the canbus codes can be easily adjusted with an exposed settings file in order to change the data.
+
+**[React-Carplay](https://github.com/rhysmorgan134/react-carplay)** by []()
