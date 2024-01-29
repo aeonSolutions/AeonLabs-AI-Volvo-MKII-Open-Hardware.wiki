@@ -68,7 +68,7 @@ All open hardware electronics made available here use [Vendor ID Programming](ht
 Machiel80](https://github.com/Machiel80)
 - [espidf serial communication](https://github.com/antusystem/espidf_serial_communication) by [antusystem](https://github.com/antusystem)
 
-To see a list of other Volvo related open projects [click here]().
+To see a list of other Volvo related open projects [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Other-Open-Volvo-Projects).
 
 ## What hardware electronics will be conceptualized , prototyped and tested 
 &nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
