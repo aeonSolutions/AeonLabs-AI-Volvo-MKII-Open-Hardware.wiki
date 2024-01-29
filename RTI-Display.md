@@ -12,4 +12,5 @@ Last change 29-01-2024
 **[Volvo RTVI System](https://github.com/LRYMND/volvo-rtvi)** by [Louis Raymond](https://github.com/LRYMND)
 This is a react web-app to run natively on a RaspberryPi. It's providing a fully functioning Carplay/AndroidAuto integration as well as an interface for canbus and linbus. The app is intended for Volvo P-chassis with a T5 engine (C30, V50, V70 II). However, the canbus codes can be easily adjusted with an exposed settings file in order to change the data.
 
-**[React-Carplay](https://github.com/rhysmorgan134/react-carplay)** by []()
+**[React-Carplay](https://github.com/rhysmorgan134/react-carplay)** by [rhysmorgan134](https://github.com/rhysmorgan134)
+This is a react based carplay application, that utilised the Carlinkit dongle to provide raspberry pi (and others) compatible carplay application.
