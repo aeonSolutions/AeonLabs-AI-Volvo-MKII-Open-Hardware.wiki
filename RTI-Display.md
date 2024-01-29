@@ -6,6 +6,11 @@ Last change 29-01-2024
 </div>
 
 # RTI Display
+(soon)
+
+<br>
+
+### RTI Display (other projects)
 
 **[RTI: Installing a new display](https://www.youtube.com/watch?v=-PKmED54RNs) by [dvdouden](https://www.youtube.com/@dvdouden) (6.5 Inch AT065TN14 LCD Display Screen Digitizer Touch Screen)**
 
