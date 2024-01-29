@@ -9,7 +9,7 @@ Last update 29-1-2024
 
 # OPEN ECU
 **status:** <br>
-&nbsp; The current work-in-progress for revision 02-2024 is already available in the [KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU) folder. This is an early development and therefore is not functional or working. Any comments and suggestions  for improvements on the current release of the kicad project files are greatly appreciated and welcoming. <br>
+&nbsp; The current work-in-progress for revision 03-2024 is already available in the [KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU) folder. This is an early development and therefore is not functional or working. Any comments and suggestions  for improvements on the current release of the kiCad project files are greatly appreciated and welcoming. <br>
 If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo MK2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
 Thank you 🙏.
 
