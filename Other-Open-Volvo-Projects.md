@@ -10,7 +10,8 @@ Last change 29-01-2024
 **[Volve]()** by [Luuk Esselbrugge](https://github.com/LuukEsselbrugge) <br>
 Volvo CAN BUS extender based on ESP32. This code is experimental and contains experimental functionality in the "data and command" serial commands. For example getting speed, rpm or sending car unlock commands might not function as intended on your Volvo right now.
 
-**[Volvo-CAN-Gauge](https://github.com/evy0311/Volvo-CAN-Gauge)** by []() <br>
+**[Volvo-CAN-Gauge](https://github.com/evy0311/Volvo-CAN-Gauge)** by [Evan Horsley](https://github.com/evy0311) <br>
+Reverse engineering the Volvo VIDA protocol to gather diagnostic information not available via OBD2 on Volvo cars. Modified by evy0311 and started by Alfaa123.
 
 **[Volvo-CAN-Gauge](https://github.com/Alfaa123/Volvo-CAN-Gauge)** by [Alexander Elder](https://github.com/Alfaa123) <br>
 Reverse engineering the Volvo VIDA protocol to gather diagnostic information not available via OBD2 on Volvo cars.
@@ -26,7 +27,8 @@ An adaptation of SardineCAN: The code-base for this is in github.com/hackingvolv
 **[Volvo-VIDA](https://github.com/Tigo2000/Volvo-VIDA)** by [Tigo](https://github.com/Tigo2000/Volvo-VIDA) <br>
 Reverse engineering Volvo VIDA for retrieving information from the CAN-bus. With the files in this repository, a lot of information buried deep inside VIDA can be easily exported. It's also possible to read Diagnostic Trouble Codes (DTCs)!
 
-**[SardineCAN-Arduino](https://github.com/hackingvolvo/SardineCAN-Arduino)SardineCAN-Arduino** by [Olaf](https://github.com/hackingvolvo) <br>
+**[SardineCAN-Arduino](https://github.com/hackingvolvo/SardineCAN-Arduino)** by [Olaf](https://github.com/hackingvolvo) <br>
 This is Sardine CAN, an open source J2534 device, which makes it possible to connect various diagnostic programs (eg. VIDA from Volvo) to your car.
 
 **[SardineCAN-Win32](https://github.com/hackingvolvo/SardineCAN-Win32)** by [Olaf](https://github.com/hackingvolvo) <br>
+This is Sardine CAN, an open source J2534 device, which makes it possible to connect various diagnostic programs (eg. VIDA from Volvo) to your car.
