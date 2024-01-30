@@ -15,7 +15,9 @@ This is a PCB made to fit the Engine RPM gauge in the instruments cluster to rep
 </p>
 
 ### Pre Sale now available
-The gauge dials are being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's dashboard dials. To order and buy all 4 gauges for the instruments cluster send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
+The gauge dials are being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's dashboard dials. Don't forget to view the LED add-on for the [rear back doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors)).  
+
+To order and buy send me a message on WhatsApp +32 471 632 520 and include LED color you want for your car. Thank you 🙏.
 
 To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DC09V8t) ). These LEDs are a direct fit and replacement of the original Volvo light bulbs. For detailed instructions on how to do the LED retrofitting and also technical assistance send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
 
