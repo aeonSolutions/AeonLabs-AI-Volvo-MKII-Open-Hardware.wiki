@@ -91,7 +91,7 @@ A failed Manifold Absolute Pressure Sensor will often have no noticeable symptom
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_map_sensor.png">
 </p>
 
-**Fuel Pump Sensor** <br>
+**Fuel Level Sensor** <br>
 A failed or malfunctioning fuel level sender can cause the gas gauge in your Volvo S60 to be inaccurate or read empty or E despite the fuel level.
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_fuel_sensor.jpg">
@@ -144,6 +144,7 @@ Pinout (from left to right:
 </p>
 
 ## Engine Valves 
+**Fuel Pump** <br>
 
 **Idle Valve** <br>
 
