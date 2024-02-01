@@ -75,12 +75,12 @@ To see a list of other Volvo related open projects [click here](https://github.c
 
 **1st Milestone** <br>
 &nbsp; The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them with open hardware solutions I'll be prototyping, namely: 
-- ✓ [next: fabrication] The [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/).
-- An [ECU Diagnostics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device) , programming and Tunning Tablet device
-- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
-- The [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
-- The [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
-- ✓ [next fabrication] The [Instrument cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster) on the dashboard
+- ✓ [next: fabrication] [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/).
+- [ECU Diagnostics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device) , programming and Tunning Tablet device
+- [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
+- [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
+- [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
+- ✓ [next fabrication] [Instrument cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster) on the dashboard
   - LED retro illumination Mod
     -  ✓ [Fuel Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
     -  ✓ [Temperature Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
@@ -89,15 +89,15 @@ To see a list of other Volvo related open projects [click here](https://github.c
   - LED retro illumination with LCD TFT Color Display
     - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
     - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
-- The [Climate Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Climate-Control-Module)
-- The [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
-- The [Steering wheel controls]()
-- The [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
-- The [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
--  ✓ [next fabrication] The [Door locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking) for each door plus the trunk
+- [Climate Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Climate-Control-Module)
+- [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
+- [Steering wheel controls]()
+- [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
+- [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
+-  ✓ [next fabrication] [Door locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking) for each door plus the trunk
     -  ✓ [LED retro illumination Mod (back doors)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors))
-- The [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
-- The [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
+- [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
+- [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
 
 On this milestone I'll be focusing on making solutions simple and easy to install and repair. It will include real-time remote diagnostics and repair planning assistance with detailed analysis of critical fault codes, and suggest a nearby shop for a possible repair.    
 
