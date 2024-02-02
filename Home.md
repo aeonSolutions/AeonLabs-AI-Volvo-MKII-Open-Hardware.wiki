@@ -28,25 +28,16 @@ Last update 2-2-2024
 <div align="justify">
 
 # Open Hardware Electronics for Volvo P2 platform
-**Status:** <br>
-&nbsp; The open ECU project will resume in February. For now, any comments and suggestions  for improvements on the current release of the KiCad project files are greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo P2 hás to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
-Thank you 🙏. <br>
-
-In the next few weeks i'll be designing in KiCad:
-- The [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
-
-#
-
-What's planned for 2024.... <br>
-&nbsp; The electrical system and electronics for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009, using the existing wiring on those cars (backward compatible) and replacing all electronics with open hardware I will design and prototype. To achieve this task I will be using donor car electronics and electrical wiring I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
 
 **The problem** <br>
 &nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle.
 
 **The Ideia** <br>
-&nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality, however instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
+&nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009, using the existing wiring on those cars (backward compatible). Instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
 
-&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw
+&nbsp; To achieve this task I will be using donor car electronics and electrical wiring I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
+
+&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw <br>
 
 ## Open Hardware Design Considerations
 &nbsp; Since these "open automotive" solutions are based on "open hardware" electronics there are some design considerations to make the electronics safer when driving and also make it simple & easy to troubleshoot, debug and repair. When deploying open solutions, one of the major requirements to have, is redundancy. This means in case of failure of a particular electronic component there's a 2nd one (or more) ready to take over the one malfunctioning. Depending on safety requirements, this type of redundancy can be implemented in the same hardware electronics installed in a particular location in a vehicle (see [hardware electronics of a Tesla car](https://www.eetimes.com/a-tesla-model-3-tear-down-after-a-hardware-retrofit/7/)), or can be in a separate hardware electronics installed on a different location in a vehicle.  
@@ -89,6 +80,9 @@ To see a list of other Volvo related open projects [click here](https://github.c
 &nbsp; In the fourth milestone I'll be adding Autonomous driving capabilities ...
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
+
+Any comments and suggestions  for improvements on the current release of the KiCad project files are greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo P2 has to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
+Thank you 🙏.
 
 <br> 
 
