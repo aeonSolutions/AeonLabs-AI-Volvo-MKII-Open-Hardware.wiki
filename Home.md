@@ -95,7 +95,7 @@ To see a list of other Volvo related open projects [click here](https://github.c
 ### Electronic Control Module (ECM)
 <sup>Next: fabrication</sup>
 
-- ✓ [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving an engine carbon emissions.
+- ✓ [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
 - [ECU Diagnostics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device), Android APP for programming and Tunning using a 10" tablet
 - [ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) throttle control module
 
