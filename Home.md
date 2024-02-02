@@ -39,8 +39,8 @@ Last update 2-2-2024
 
 <div align="center">
 
-***"still.... even if it is not easily possible ...it will definitely going to be AWESOME running a car <br> that will meet the latest EURO emissions except on the pink slip"***
-
+***"still.... even if it is not easily possible ...it will definitely going to be AWESOME running a car <br> that will meet the latest EURO emissions except on the pink slip"*** <br>
+<sup> Discord Server of Speeduino 02-02-2024 </sup>
 </div>
 
 &nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw <br>
