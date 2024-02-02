@@ -79,7 +79,9 @@ To see a list of other Volvo related open projects [click here](https://github.c
 **4th Milestone** <br>
 &nbsp; In the fourth milestone I'll be adding Autonomous driving capabilities ...
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
-- [Autonomous Driving with openpilot](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot) from [Comma.ai](http://www.comma.ai) (open hw & sw)
+- [Autonomous Driving](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot)
+  - [OpenPilot](https://github.com/commaai/openpilot) by [Comma.ai](http://www.comma.ai)
+  - [FlowPilot](https://github.com/flowdriveai/flowpilot) by [flowdrive.ai](https://github.com/flowdriveai)
 
 Any comments and suggestions  for improvements on the current release of the KiCad project files are greatly appreciated and welcoming. If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. <br> &nbsp; Alternatively, one can donate all wiring, all electronics including door locks, instruments cluster, climate control, radio , mirrors, ... etc..., relay boxes and fuse boxes as well as all sensors a Volvo P2 has to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
 Thank you 🙏.
