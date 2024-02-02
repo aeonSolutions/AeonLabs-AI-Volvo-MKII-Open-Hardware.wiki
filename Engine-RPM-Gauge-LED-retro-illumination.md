@@ -22,7 +22,15 @@ To order and buy send me a message on WhatsApp +32 471 632 520 and include LED c
 To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DC09V8t) ). These LEDs are a direct fit and replacement of the original Volvo light bulbs. For detailed instructions on how to do the LED retrofitting and also technical assistance send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
 
 <p align="center">
-  <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/instrument_cluster_replacement_led.png">
+  <img height="100px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/instrument_cluster_replacement_led.png">
+</p>
+
+<br>
+
+<p align="center">
+<img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_instruments_cluster_with_led.jpg">
+<br>
+My instruments cluster I use for testing retrofitted with LED.
 </p>
 
 <br>
