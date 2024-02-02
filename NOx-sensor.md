@@ -32,7 +32,6 @@ solution:
   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nox_Sensor_pinout_5pin.jpeg">
 </p>
 
-
 (3) Turn the ignition key in the ON position, without starting the engine, use the AS-202 automotive circuit tester to measure the voltage between the sensor pair wiring harness end pin “e” and pin “d” (see Figure 1 and 2 for pin definition), The target value is 16V ~ 36V, if it is not within the range, please check the sensor power supply circuit and battery voltage.
 
 (4) Turn the ignition key in the OFF position, measure the resistance between pin “b” and pin “c” of the wiring harness end of the NOx sensor pair, and the target value is about 60Ω. If there is any abnormality, it can be determined that the sensor pair wiring harness is faulty.
@@ -45,7 +44,9 @@ solution:
 
 (8) Turn the ignition key in the OFF position, measure the resistance between pin 3 and pin 4 of the sensor end, the target value is 26.xn--6k-fcc ~ 29.xn--4k-fcc, if it is not within the range, please replace the sensor.
 
-P2200
+<br>
+
+**P2200** <br>
 Fault phenomenon: NOx sensor power supply status: NOX sensor power supply is not in the normal range.
 
 solution:
@@ -54,32 +55,42 @@ solution:
 
 (2)Turn the ignition key in the OFF position, unplug the NOx sensor connector, and conduct a visual inspection. If the sensor pins are bent or there is water or moisture in the sensor terminal connector, replace the sensor. Same solution as U1307.
 
-P2201
+<br>
+
+**P2201** <br>
 
 Fault phenomenon: NOx sensor oxygen signal status: NOx sensor oxygen signal failure.
 
 Solution:
 If the fault code U1307 does not appear when this fault code occurs, the NOx sensor can be replaced directly. If the fault code U1307 occurs at the same time, refer to the processing method of the fault code U1307. If there is no problem after checking (1) to (8) of U1307, replace the sensor.
 
-P2204
+<br>
+
+**P2204** <br>
 
 Fault phenomenon: NOx sensor signal status: NOx sensor concentration signal failure.
 
 Solution: If the fault code U1307 does not appear when this fault code occurs, the NOx sensor can be replaced directly. If the fault code U1307 occurs at the same time, refer to the processing method of the fault code U1307. If there is no problem after checking (1) to (8) of U1307, replace the sensor.
 
-P2209
+<br>
+
+**P2209** <br>
 
 Fault phenomenon: NOx sensor operating temperature Status: NOx sensor does not reach the operating temperature.
 
 Solution: If the fault code U1307 does not appear when this fault code occurs, the NOx sensor can be replaced directly. If the fault code U1307 occurs at the same time, refer to the processing method of the fault code U1307. If there is no problem after checking (1) to (8) of U1307, replace the sensor.
 
-P1D21
+<br>
+
+**P1D21** <br>
 
 Symptom: NOx sensor removed
 
 Solution: Check whether the sensor probe is installed in place, and check whether the wiring harness of the sensor itself is damaged.
 
-P0050
+<br>
+
+**P0050** <br>
 
 Symptom: NOx sensor CAN signal reception timed out
 
@@ -106,7 +117,9 @@ Solution:
 
 (8）Turn the ignition key in the OFF position, measure the resistance between pin 3 and pin 4 of the sensor end, the target value is 26.xn--6k-fcc ~ 29.xn--4k-fcc, if it is not within the range, please replace the sensor.
 
-P017E
+<br>
+
+**P017E** <br>
 
 Fault phenomenon: The power supply voltage of NOx sensor is too high
 
@@ -116,55 +129,73 @@ Solution:
 
 (2)Turn the ignition key in the OFF position, unplug the NOx sensor connector, and conduct a visual inspection. If the sensor pin is bent or there is water in the sensor terminal connector, replace the sensor. Same as P0050 solution (2).
 
-P018C
+<br>
+
+**P018C** <br>
 
 Symptom: NOx sensor preparation timed out
 
 Solution: replace the NOx sensor
 
-P018D
+<br>
+
+**P018D** <br>
 
 Fault phenomenon: The measured value of the NOx sensor is too high
 
 Solution: replace the NOx sensor
 
-P018E
+<br>
+
+**P018E** <br>
 
 Fault phenomenon: The measured value of the NOx sensor is too low
 
 Solution: replace the NOx sensor
 
-P018F
+<br>
+
+**P018F** <br>
 
 Fault phenomenon: The internal circuit of the NOx sensor is open
 
 Solution: replace the NOx sensor
 
-P0190
+<br>
+
+**P0190** <br>
 
 Fault phenomenon: short circuit in the internal circuit of the NOx sensor
 
 Solution: replace the NOx sensor
 
-P01FC
+<br>
+
+**P01FC** <br>
 
 Fault phenomenon: wrong value detected
 
 Solution: Check whether the sensor probe is installed in place, and check the wiring harness of the sensor for damage.
 
-P01FD
+<br>
+
+**P01FD** <br>
 
 Fault phenomenon: wrong value detected
 
 Solution: Check whether the sensor probe is installed in place, and check the wiring harness of the sensor for damage.
 
-P01FE
+<br>
+
+**P01FE** <br>
 
 Fault phenomenon: wrong value detected
 
 Solution: Check whether the sensor probe is installed in place, and check the wiring harness of the sensor for damage.
 
-P01FF
+<br>
+
+**P01FF** <br>
 
 Fault phenomenon: wrong value detected
 
@@ -176,25 +207,30 @@ Note:
 
 <p align="center">
   <img height="350px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nox_senosr_pinout_5-pin_sch.jpeg">
+<br>
+Figure 1. NOx sensor pin definition
 </p>
 
-（Figure 1. NOx sensor pin definition）
+
 
 <p align="center">
   <img height="350px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nox_senosr_plug_pinout_5-pin_sch.jpeg">
+<br>
+Figure 2. Schematic diagram of NOx sensor pair wiring harness end pins
 </p>
 
 
-Figure 2. Schematic diagram of NOx sensor pair wiring harness end pins
 
 ### 2. Topology diagram of NOx sensor
 CAN communication is used between the NOX sensor and the ECU, and the CAN network topology diagram of the vehicle communication is shown in Figure 3. The meter and the engine ECU are two terminals of the CAN bus, each with a 120Ω resistor inside, and the NOX sensor is hung on the bus without a terminal resistor.
 
 <p align="center">
   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nox_can_sch.png">
+<br>
+Figure 3. Vehicle communication CAN network topology
 </p>
 
-Figure 3. Vehicle communication CAN network topology
+
 
 ### 3. Various parameters of the NOx sensor
 - Working voltage: (16~36)V
