@@ -43,3 +43,11 @@ PCBs made to fit each gauge in the instruments cluster for LED retro illuminatio
 ### LED retro illumination with LCD TFT Color Display
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
  - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
+
+<br>
+
+#### Other useful projects
+**[Arduino OLED Animations](https://github.com/upiir/arduino_oled_animations)** by [Upir](https://github.com/upiir) <br>
+
+**[image2cpp](https://javl.github.io/image2cpp/)** by [Jasper van Loenen](https://github.com/javl)<br>
+image2cpp is a simple tool to change images into byte arrays (or arrays back into an images) for use with (monochrome) displays such as OLEDs on your Arduino or Raspberry Pi.
