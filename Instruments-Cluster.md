@@ -32,8 +32,6 @@ The KiCad footprint for this open hardware electronics can be found [here](https
 ### LED retro Illumination 
 PCBs made to fit each gauge in the instruments cluster for LED retro illumination.
 
-<br>
-
   - [Fuel Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
   - [Temperature Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
   - [Engine RPM Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
@@ -44,7 +42,7 @@ PCBs made to fit each gauge in the instruments cluster for LED retro illuminatio
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
  - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
 
-<br>
+#
 
 #### Other useful projects
 **[Arduino OLED Animations](https://github.com/upiir/arduino_oled_animations)** by [Upir](https://github.com/upiir) <br>
