@@ -53,7 +53,7 @@ To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!)
 To replace the factory Volvo Instruments Cluster with the OPEN Instruments Cluster you will need:
 - The OPEN Instruments Cluster Hardware electronics (soon!)
 
-To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) 
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) . Alternatively on [Swedespeed.com](https://www.swedespeed.com/threads/r-design-retro-fit-gauges.405561/). 
 
 ### LED retro illumination with LCD TFT Color Display
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
