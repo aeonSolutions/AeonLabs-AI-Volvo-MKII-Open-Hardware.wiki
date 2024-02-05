@@ -34,10 +34,11 @@ The KiCad footprint for this open hardware electronics can be found [here](https
 # How to Retrofit an R Style Instruments Cluster
 To retrofit an R Style Instruments Cluster with the blue dial gauges you will need:
 - 4x R-style blue gauge dials 
-- 4x M3 Standoff Spacers with 12mm height sold on AliExpress ([see here](https://s.click.aliexpress.com/e/_DBrLK9B))
-- The 4x LED retro Illumination add-ons below 
+- 4x M3 Standoff Spacers with 12mm height sold on AliExpress ([see here](https://s.click.aliexpress.com/e/_DBrLK9B)) (models up to 2004)
+- The 4x LED retro Illumination add-ons below  (models up to 2004)
 
 ### LED retro Illumination 
+<sup>  (models up to 2004) </sup> <br>
 PCBs made to fit each gauge in the instruments cluster for LED retro illumination.
 
   - [Fuel Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
