@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 03-02-2024
+Last change 05-02-2024
 </div>
 
 # Instruments Cluster
@@ -29,6 +29,14 @@ The KiCad footprint for this open hardware electronics can be found [here](https
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_instruments_cluster_pcb.png">
 </p>
 
+<br>
+
+# How to Retrofit an R Style Instruments Cluster
+To retrofit an R Style Instruments Cluster with the blue dial gauges you will need:
+- 4x R-style blue gauge dials 
+- 4x M3 Standoff Spacers with 12mm height sold on AliExpress ([see here](https://s.click.aliexpress.com/e/_DBrLK9B))
+- The 4x LED retro Illumination add-ons below 
+
 ### LED retro Illumination 
 PCBs made to fit each gauge in the instruments cluster for LED retro illumination.
 
@@ -37,10 +45,20 @@ PCBs made to fit each gauge in the instruments cluster for LED retro illuminatio
   - [Engine RPM Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
   - [Speed Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
 
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) 
+
+<br>
+
+# How to Retrofit the OPEN Instruments Cluster
+To replace the factory Volvo Instruments Cluster with the OPEN Instruments Cluster you will need:
+- The OPEN Instruments Cluster Hardware electronics (soon!)
+
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) 
 
 ### LED retro illumination with LCD TFT Color Display
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
  - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
+
 
 #
 
