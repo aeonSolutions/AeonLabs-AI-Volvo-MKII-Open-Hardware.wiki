@@ -46,7 +46,7 @@ PCBs made to fit each gauge in the instruments cluster for LED retro illuminatio
   - [Engine RPM Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
   - [Speed Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
 
-To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) 
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). Alternatively on [Swedespeed.com](https://www.swedespeed.com/threads/r-design-retro-fit-gauges.405561/) for models from 2005 and above.  
 
 <br>
 
@@ -54,7 +54,7 @@ To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!)
 To replace the factory Volvo Instruments Cluster with the OPEN Instruments Cluster you will need:
 - The OPEN Instruments Cluster Hardware electronics (soon!)
 
-To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) . Alternatively on [Swedespeed.com](https://www.swedespeed.com/threads/r-design-retro-fit-gauges.405561/) for models from 2005 and above. 
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) . 
 
 ### LED retro illumination with LCD TFT Color Display
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
