@@ -26,6 +26,8 @@ Thank you 🙏🏻.
 <br />
 
 ## Bosch ETM
+[Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
+
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/bosch_etm_pcb_removal.jpg">
    <br> <sup>hardware electronics removed from the plastic enclosure</sup>
