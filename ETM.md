@@ -33,6 +33,8 @@ Thank you 🙏🏻.
    <br> <sup>hardware electronics removed from the plastic enclosure</sup>
 </p>
 
+https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png
+ 
 ###  Read all about my open hardware projects on ...
 <p align="center">
    <a href="https://www.instructables.com/member/mtpsilva/instructables/">
