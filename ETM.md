@@ -33,7 +33,12 @@ Thank you 🙏🏻.
    <br> <sup>hardware electronics removed from the plastic enclosure</sup>
 </p>
 
-https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png
+### Open Hardware Electronics
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
+   <br> <sup>open hardware electronics for the Bosch ETM</sup>
+</p>
+
  
 ###  Read all about my open hardware projects on ...
 <p align="center">
