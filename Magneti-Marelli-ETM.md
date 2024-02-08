@@ -25,6 +25,10 @@ Thank you 🙏🏻.
 
 <br />
 
+- Electronic Throttle control module (ETM)
+  - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
+  - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
+
 ## Magneti Marelli ETM
 (soon!)
 
