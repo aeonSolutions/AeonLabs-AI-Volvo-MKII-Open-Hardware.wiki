@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 29-01-2024
+Last change 08-02-2024
 </div>
 
 # Other Open Volvo Projects
@@ -32,3 +32,5 @@ This is Sardine CAN, an open source J2534 device, which makes it possible to con
 
 **[SardineCAN-Win32](https://github.com/hackingvolvo/SardineCAN-Win32)** by [Olaf](https://github.com/hackingvolvo) <br>
 This is Sardine CAN, an open source J2534 device, which makes it possible to connect various diagnostic programs (eg. VIDA from Volvo) to your car.
+
+**[OpenEFI-Tuner](https://github.com/Churrosoft/OpenEFI-Tuner)** by [Churrosoft](https://github.com/Churrosoft)
