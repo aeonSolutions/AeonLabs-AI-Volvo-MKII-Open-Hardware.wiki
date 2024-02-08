@@ -9,7 +9,7 @@ Last change 8-02-2024
 **Status:** <br>
 I'm planning to design the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
 Anyone, living in Europe, and available to donate an ETM  throttle body send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
-Thank you 🙏🏻.
+Now I have one for testing thank you 🙏🏻.
 
 #
 
@@ -34,7 +34,7 @@ Thank you 🙏🏻.
 </p>
 
 ### Open Hardware Electronics (OHE)
-This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has the simplest electronics and it uses 2 hall sensors that output an PWM analog +5V DC signal. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others. Before running requires programming from the PROG connector to match sensor specifications of the vehicle where is going to be installed. You can find more info about the programing device [here]() (soon!).
+This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has the simplest electronics and it uses 2 hall sensors that output an PWM analog +5V DC signal. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others. Before running requires programming from the PROG connector to match sensor specifications of the vehicle where is going to be installed. You can find more info about the programing device [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer) (soon!).
   
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
