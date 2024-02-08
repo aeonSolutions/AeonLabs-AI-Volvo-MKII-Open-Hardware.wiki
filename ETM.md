@@ -33,11 +33,22 @@ Thank you 🙏🏻.
    <br> <sup>hardware electronics removed from the plastic enclosure</sup>
 </p>
 
-### Open Hardware Electronics
+### Open Hardware Electronics (OHE)
+This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has the simplest electronics and it uses 2 hall sensors that output an PWM analog +5V DC signal. Before running requires programming from the PROG connector to match sensor specifications of the vehicle where is going to be installed. 
+  
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
    <br> <sup>open hardware electronics for the Bosch ETM</sup>
 </p>
+
+### OHE with CAN connectivity
+This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has more complex electronics with CAN BUS connectivity. It uses 2 hall sensors that output an PWM analog +5V DC signal and it can be programmed using the CANBUS to match sensor specifications of the vehicle where is going to be installed. 
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_can_pcb.png">
+   <br> <sup>open hardware electronics for the Bosch ETM</sup>
+</p>
+
 
  
 ###  Read all about my open hardware projects on ...
