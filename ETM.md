@@ -5,10 +5,11 @@
 Last change 8-02-2024
 </div>
 
-# ETM
+# Bosch ETM
+[Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
 **Status:** <br>
 I'm planning to design the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
-Anyone, living in Europe, and available to donate an ETM  throttle body send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
+Anyone, living in Europe, and available to ~~donate an ETM  throttle body~~ send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
 Now I have one for testing thank you 🙏🏻.
 
 #
@@ -16,7 +17,6 @@ Now I have one for testing thank you 🙏🏻.
 &nbsp; To run the Engine throttle control unit (ETM), I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. <br>
 
 <p align="center">
-   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-etm.jpg">
    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png"> <br>
 <sup> To the left a Magneti Marelli ETM . To the right a Bosch ETM </sup>
 </p>
@@ -25,13 +25,14 @@ Now I have one for testing thank you 🙏🏻.
 
 <br />
 
-## Bosch ETM
-[Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
-
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/bosch_etm_pcb_removal.jpg">
    <br> <sup>hardware electronics removed from the plastic enclosure</sup>
 </p>
+
+- Electronic Throttle control module (ETM)
+  - [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
+  - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 ### Open Hardware Electronics (OHE)
 This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has the simplest electronics and it uses 2 hall sensors that output an PWM analog +5V DC signal. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others. Before running requires programming from the PROG connector to match sensor specifications of the vehicle where is going to be installed. You can find more info about the programing device [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer) (soon!).
