@@ -42,6 +42,15 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
    <br> <sup>open hardware electronics for the Bosch ETM</sup>
 </p>
 
+
+#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_red.png) Status: The OHE is now for fabrication.
+  
+  <p align="center">
+<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+</p>
+
+<br>
+
 ### OHE with CAN connectivity
 This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has more complex electronics with CAN BUS connectivity. It uses 2 hall sensors that output an PWM analog +5V DC signal and it can be programmed using the CANBUS to match sensor specifications of the vehicle where is going to be installed. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others.
 
@@ -50,7 +59,13 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
    <br> <sup>open hardware electronics for the Bosch ETM</sup>
 </p>
 
+#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_red.png) Status: The OHE with CAN connectivity is now for fabrication.
+  
+  <p align="center">
+<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+</p>
 
+<br>
  
 ###  Read all about my open hardware projects on ...
 <p align="center">
