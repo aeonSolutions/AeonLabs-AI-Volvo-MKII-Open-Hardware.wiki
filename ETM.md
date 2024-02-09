@@ -7,8 +7,7 @@ Last change 8-02-2024
 
 # Bosch ETM
 [Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
-**Status:** <br>
-I'm planning to design the next open hardware electronics for Volvo P2 / MK2, the ETM throttle body, and made it a direct fit and replacement of the existing factory Volvo hardware and also a direct plug with speeduino ECUs. <br>
+
 Anyone, living in Europe, and available to ~~donate an ETM  throttle body~~ send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
 Now I have one for testing thank you 🙏🏻.
 
@@ -43,7 +42,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
 </p>
 
 
-#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_red.png) Status: The OHE is now for fabrication.
+#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png) Status: The OHE is now for fabrication.
   
   <p align="center">
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
@@ -59,7 +58,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
    <br> <sup>open hardware electronics for the Bosch ETM</sup>
 </p>
 
-#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_red.png) Status: The OHE with CAN connectivity is now for fabrication.
+#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png) Status: The OHE with CAN connectivity is now for fabrication.
   
   <p align="center">
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
