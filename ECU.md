@@ -62,6 +62,15 @@ Thank you 🙏.
 
 </p>
 
+
+#### ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_red.png) Status: The OPEN ECU is now for fabrication.
+  
+  <p align="center">
+<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
+</p>
+
+<br>
+
 ### Engine Sensors
 
 **Camshaft Position Sensor (CMP)** <br>
