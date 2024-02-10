@@ -77,8 +77,12 @@ To see a list of other Volvo related open projects [click here](https://github.c
 &nbsp; The first milestone has the main objective to do a direct replacement of all proprietary hardware electronics and replace them with open hardware solutions. I'll be focusing on making solutions simple and easy to install and repair. It will include real-time remote diagnostics and repair planning assistance with detailed analysis of critical fault codes, and suggest a nearby shop for a possible repair.    
 
 **2nd Milestone** <br>
-&nbsp; In the second milestone I'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
-- Add an [LCD screen to the center console]() running Android Auto with software customizations
+&nbsp; The Volvo S60 from 2001 and 2009 has the correct center console for a full LCD touch panel capable of running and managing the car in all similar to a Tesla EV. In the second milestone I'll be replacing the factory Air Quality control unit and also the Car Audio in the center console by a custom made LCD screen, in particular:
+- Add an [LCD screen to the center console]() to match the dimensions of the console capable of running Android Auto with software customizations
+
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_center_screen.jpg">
+</p>
 
 **3rd Milestone** <br>
 &nbsp; In the third milestone I'll be replacing the factory instrument cluster dashboard unit and replace it with a custom made LCD screen for some cool 3D graphics rending , in particular:
