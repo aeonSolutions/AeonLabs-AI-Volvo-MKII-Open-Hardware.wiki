@@ -48,6 +48,9 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
 </p>
 
+#### Pre Sale now available
+This PCB is being sold fully assembled and programmed, ready to be installed on the buyer's Volvo factory electronics and ETM. To order and buy send me a message on WhatsApp +32 471 632 520 and include the brand , model and year of your volvo. Thank you 🙏.
+
 <br>
 
 ### OHE with CAN connectivity
@@ -63,6 +66,9 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
   <p align="center">
 <img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/testing_phase_alpha.jpg" height="300">
 </p>
+
+#### Pre Sale now available
+This PCB is being sold fully assembled, ready to be installed on the buyer's Volvo ETM. Mind you this electronics is not compatible with the Volvo factory electronics. It is compatible with open hardware solutions such as speeduino, the open ECU available on this project and many other open ECUs. To order and buy send me a message on WhatsApp +32 471 632 520 and include the brand , model and year of your volvo. Thank you 🙏.
 
 <br>
  
