@@ -10,7 +10,7 @@ Last update 26-12-2023
 ## ECU diagnostics
 For first time installations of the OPEN ECU, I'll be designing and prototyping a add-on device that will connect to the ECU and will serve the purpose of identify bad or incorrect wiring before any attempt to start the engine. This way it will be possible to install the OPEN ECU, connect all sensors to it, except the injectors and with the Tablet connected to it via the USB-C port it will be possible the run an "installation wizard" for a quick initial configuration & setup. The main objective of this add-on device is to make the initial installation safe from damaging an engine, by verifying all wiring connections and sensor's signals.  
 
-- add-on device
-- Android Tablet APP
+- add-on device to identify bad or incorrect wiring
+- Android APP for programming and Tunning using a 10" tablet
 
 </div>
