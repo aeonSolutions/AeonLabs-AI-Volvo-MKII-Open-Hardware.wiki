@@ -8,7 +8,9 @@ Last update 26-12-2023
 <div align="justify">
 
 ## ECU diagnostics
+For first time installations of the OPEN ECU, I'll be designing and prototyping a add-on device that will connect to the ECU and will serve the purpose of identify bad or incorrect wiring before any attempt to start the engine. This way it will be possible to install the OPEN ECU, connect all sensors to it, except the injectors and with the Tablet connected to it via the USB-C port it will be possible the run an "installation wizard" for a quick initial configuration & setup. The main objective of this add-on device is to make the initial installation safe from damaging an engine, by verifying all wiring connections and sensor's signals.  
 
-I'll be using this diagnostics tools , sold on AliExpress [here](https://s.click.aliexpress.com/e/_Dlw3N9f) to design a customized hardware electronics for an ECU diagnostics , programming and tunning of open ECUs which will include Speeduino and many others. 
+- add-on device
+- Android Tablet APP
 
 </div>
