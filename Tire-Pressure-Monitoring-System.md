@@ -6,7 +6,7 @@ Last change 11-02-2024
 </div>
 
 # Tire Pressure Monitoring System (TPMS)
-The open hardware electronics being designed and prototyped will have the capability and will be compatible with common cheap Tire Pressure Monitoring Systems sold on common E commerce platforms such as Amazon, eBay, or any other, for instance, [this one here](https://s.click.aliexpress.com/e/_Dl49MVL) sold on AliExpress. This means to install a TPMS in a car, is needed the 4x tire pressure sensors and a simple & easy reconfiguration of the car's electronics to add the tire pressure information to the Instruments cluster, Infotainment systems and safety systems such as ABS.   
+The open hardware electronics being designed and prototyped will have the capability and will be compatible with common cheap Tire Pressure Monitoring Systems sold on common E commerce platforms such as Amazon, eBay, or any other, for instance, [this one here](https://s.click.aliexpress.com/e/_Dl49MVL) sold on AliExpress. This means to install a TPMS in a car, is needed the 4x tire pressure sensors and a simple & easy reconfiguration of the car's electronics to add the tire pressure information to the Instruments cluster, Infotainment systems and safety systems such as ABS and STC/ DSTC.   
 
 <p align="center">
   <img height="350" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/tire_pressure_sensot.jpeg"> <br>
