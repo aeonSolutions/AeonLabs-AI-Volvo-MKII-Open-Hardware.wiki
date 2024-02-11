@@ -119,6 +119,7 @@ Thank you 🙏.
 - ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
 - ⌛ [Steering wheel controls]()
+- ⌛ [Tire pressure Monitor & Flat tire detection]()
 
 ### Instruments Cluster
 <sup>Next: fabrication</sup>
