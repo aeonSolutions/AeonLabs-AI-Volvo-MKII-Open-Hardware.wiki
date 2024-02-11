@@ -6,6 +6,7 @@ Last change 11-02-2024
 </div>
 
 # Tire Pressure Monitoring System (TPMS)
+... The ones sold on Aliexpress, for instance, [here](https://s.click.aliexpress.com/e/_Dl49MVL).
 
 <p align="center">
   <img height="350" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/tire_pressure_sensot.jpeg"> <br>
