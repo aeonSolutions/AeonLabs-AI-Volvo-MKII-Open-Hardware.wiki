@@ -37,6 +37,7 @@ Last update 11-02-2024
 
 **Summary** <br>
 The overall objective for this open project aims extending the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further to just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
+- [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 - [Milestones to Achieve for the Open Hardware Electronics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Milestones-to-Achieve--for-the-Open-Hardware-Electronics)
 
 **Proof-of-Conccept** <br>
@@ -55,7 +56,6 @@ The overall objective for this open project aims extending the life of vehicles 
 Read more about ...
 - [Open Hardware Design Considerations](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Open-Hardware-Design-Considerations)
 - [Firmware Programming](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Firmware-Programming)
-- [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 
 ### Sponsors
 
