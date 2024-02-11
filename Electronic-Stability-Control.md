@@ -5,7 +5,7 @@
 Last change 24-01-2024
 </div>
 
-# Electronic Stability Control
+# Electronic Stability Control (ESC)
 
 Electronic Stability Control (ESC) helps the driver to avoid skidding and improves the car's traction. The driver display shows this symbol when the system is engaged. Braking from the system may be heard as a pulsing sound, and the car may accelerate more slowly than expected when applying the throttle.
 
@@ -16,3 +16,8 @@ Electronic Stability Control (ESC) helps the driver to avoid skidding and improv
 
 &nbsp; To run the main electronics for Electronic Stability Control I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processors running at 240MHz with 512Kb RAM and of 16MB PSRAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. <br>
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment.  More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)".
+
+#### ⌛ Status: not started
+If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate any Electronics from the ESC to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
+
+<br>
