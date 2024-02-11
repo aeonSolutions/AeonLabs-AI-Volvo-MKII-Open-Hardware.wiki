@@ -13,6 +13,9 @@ The open hardware electronics being designed and prototyped will have the capabi
 <sup> Source: https://www.wikihow.com/Where-Is-the-Tire-Pressure-Sensor-Located</sup>
 </p>
 
+#### ⌛ Status: not started
+If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate a TPMS to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
+
 <br>
 
 ### What are the Different Types of Tire Pressure Monitoring Systems <sup>1</sup>
