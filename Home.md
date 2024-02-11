@@ -59,6 +59,7 @@ Read more about ...
 **Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
 
 ## 🔸 Hardware electronics being conceptualized, prototyped and tested 
+<sup>legend at the bottom</sup>
 
 ### Engine Management System (EMS)
 <sup>Next: fabrication</sup>
