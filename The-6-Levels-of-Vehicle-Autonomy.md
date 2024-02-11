@@ -11,6 +11,10 @@ A self-driving car, also known as an autonomous car (AC), driverless car, or rob
 
 The perception system processes visual and audio data from outside and inside the car to create a local model of the vehicle, the road, traffic, traffic controls and other observable objects, and their relative motion. The [control system](https://en.wikipedia.org/wiki/Control_system) then takes actions to move the vehicle, considering the local model, road map, and driving regulations.[[7]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tro-7)[[8]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-8)[[9]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-9)[[10]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-:7-10)[[11]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-MBK-11)
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/6_levels_autonomous.jpeg">
+</p>
+
 ## Level 0 (No Driving Automation)
 <sup>source: https://www.synopsys.com </sup>
 
