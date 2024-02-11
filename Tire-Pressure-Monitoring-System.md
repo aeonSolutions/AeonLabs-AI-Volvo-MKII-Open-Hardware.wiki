@@ -7,8 +7,10 @@ Last change 11-02-2024
 
 # Tire Pressure Monitoring System (TPMS)
 
+<br>
 
 ### What are the Different Types of Tire Pressure Monitoring Systems <sup>1</sup>
+<sup><sup>1</sup> Source: https://www.goodyear.com</sup>
 
 There are three main types of tire pressure monitoring systems offered today:
 
@@ -17,5 +19,3 @@ There are three main types of tire pressure monitoring systems offered today:
 - Hybrid TPMS: Internal tire sensors work in conjunction with wheel speed sensors to help tell the driver (via a dashboard indicator) which tire is underinflated.
 
 <br>
-
-1 Source: https://www.goodyear.com
