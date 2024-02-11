@@ -82,10 +82,12 @@ Partial Sponsorships <br>
 ## 🔸 Send me your old Hardware
 **Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
 
+<br>
+
 ## 🔸 Hardware electronics being conceptualized, prototyped and tested 
 <sup>legend at the bottom</sup>
 
-The first milestone to achieve for this open hardware electronics is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
+The first milestone to achieve for this open hardware electronics project is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
 
 ### Engine Management System (EMS)
 <sup>Next: fabrication</sup>
