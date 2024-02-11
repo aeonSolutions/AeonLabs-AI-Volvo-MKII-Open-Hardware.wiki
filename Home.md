@@ -13,7 +13,6 @@
 **Visitors:** ![](https://views.whatilearened.today/views/github/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg)
 **Unique Visitors:** <a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a>
 <img height="20px" src="https://img.shields.io/github/last-commit/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware?style=for-the-badge">
-<img height="20px" src="https://badges.frapsoft.com/os/v1/open-source.svg?v=103">
 [![GitHub Forks](https://img.shields.io/github/forks/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?style=social&label=Fork&maxAge=2592000)](https://www.github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/fork)
 
 </p>
@@ -86,7 +85,7 @@ Partial Sponsorships <br>
 
 <br>
 
-## 🔸 Hardware electronics being conceptualized, prototyped and tested 
+## 🔸 Hardware electronics being conceptualized, prototyped and tested <img height="20px" src="https://badges.frapsoft.com/os/v1/open-source.svg?v=103">
 <sup>legend at the bottom</sup>
 
 The first milestone to achieve for this open hardware electronics project is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
