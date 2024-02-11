@@ -7,6 +7,11 @@ Last change 11-02-2024
 
 # Tire Pressure Monitoring System (TPMS)
 
+<p align="center">
+  <img height="350" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/tire_pressure_sensot.jpeg"> <br>
+<sup> Source: https://www.wikihow.com/Where-Is-the-Tire-Pressure-Sensor-Located</sup>
+</p>
+
 <br>
 
 ### What are the Different Types of Tire Pressure Monitoring Systems <sup>1</sup>
