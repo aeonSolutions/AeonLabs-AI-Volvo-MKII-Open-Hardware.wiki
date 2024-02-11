@@ -1,5 +1,10 @@
+ [Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >> The 6 Levels of Vehicle Autonomy
 
-# The 6 Levels of Vehicle Autonomy
+<div align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+Last change 24-01-2024
+</div>
+
 <sup>Source: Wikipedia</sup>
 
 A self-driving car, also known as an autonomous car (AC), driverless car, or robotic car (robo-car),[[1]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-:5-1)[[2]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-2)[[3]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-thrun2010toward-3) is a [car](https://en.wikipedia.org/wiki/Car) that is capable of driving without [human input](https://en.wikipedia.org/wiki/User_interface).[[4]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tits-4)[[5]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-5) Self-driving cars are responsible all driving activities including perceiving the environment, monitoring important systems, and controlling the vehicle, including navigating from origin to destination.[[6]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tvt-6)
