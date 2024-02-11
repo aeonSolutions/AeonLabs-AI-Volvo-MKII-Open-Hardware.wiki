@@ -65,7 +65,17 @@ Partial Sponsorships <br>
     </a>
 </p>
 
-[Click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sponsors), to view a list of all sponsors.
+[Click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sponsors), to view a list of all sponsors. Liked any of my PCB KiCad Designs? Help and Support my open work to all by becoming a GitHub sponsor.
+
+<p align="center">
+    <a href="">
+        <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/want_to_become_a_sponsor.png">
+    </a>
+    <a href="https://github.com/sponsors/aeonSolutions">
+        <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/become_a_github_sponsor.png">
+    </a>
+</p>
+
 <br>
 
 ## 🔸 Send me your old Hardware
