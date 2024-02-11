@@ -15,22 +15,22 @@ The perception system processes visual and audio data from outside and inside th
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/6_levels_autonomous.jpeg">
 </p>
 
-## Level 0 (No Driving Automation)
+## Level 0: No Driving Automation
 <sup>source: https://www.synopsys.com </sup>
 
 Most vehicles on the road today are Level 0: manually controlled. The human provides the "dynamic driving task" although there may be systems in place to help the driver. An example would be the emergency braking system―since it technically doesn’t "drive" the vehicle, it does not qualify as automation. 
 
-## Level 1 (Driver Assistance)
+## Level 1: Driver Assistance
 <sup>source: https://www.synopsys.com </sup>
 
 This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
 
-## Level 2 (Partial Driving Automation)
+## Level 2: Partial Driving Automation
 <sup>source: https://www.synopsys.com </sup>
 
 This means [advanced driver assistance systems](https://author.uat.ams.synopsys.com/content/synopsys/en-us/automotive/what-is-adas.html) or [ADAS](https://author.uat.ams.synopsys.com/content/synopsys/en-us/automotive/what-is-adas.html). The vehicle can control both steering and accelerating/decelerating. Here the automation falls short of self-driving because a human sits in the driver’s seat and can take control of the car at any time. Tesla Autopilot and Cadillac (General Motors) Super Cruise systems both qualify as Level 2.
 
-## Level 3 (Conditional Driving Automation)
+## Level 3: Conditional Driving Automation
 <sup>source: https://www.synopsys.com </sup>
 
 The jump from Level 2 to Level 3 is substantial from a technological perspective, but subtle if not negligible from a human perspective.
@@ -41,7 +41,7 @@ Almost two years ago, Audi (Volkswagen) announced that the next generation of th
 
 However, while Audi was developing their marvel of engineering, the regulatory process in the U.S. shifted from federal guidance to state-by-state mandates for autonomous vehicles. So for the time being, the A8L is [still classified as a Level 2](https://www.cnet.com/roadshow/news/2019-audi-a8-level-3-traffic-jam-pilot-self-driving-automation-not-for-us/) vehicle in the United States and will ship without key hardware and software required to achieve Level 3 functionality. In Europe, however, Audi will roll out the full Level 3 A8L with Traffic Jam Pilot (in Germany first). 
 
-## Level 4 (High Driving Automation)
+## Level 4: High Driving Automation
 <sup>source: https://www.synopsys.com </sup>
 
 The key difference between Level 3 and Level 4 automation is that Level 4 vehicles can intervene if things go wrong or there is a system failure. In this sense, these cars do not require human interaction in most circumstances. However, a human still has the option to manually override.
@@ -53,7 +53,7 @@ Alphabet's [Waymo](https://www.reuters.com/article/us-waymo-selfdriving-focus/wa
 Canadian automotive supplier [Magna](https://www.magna.com/insights/article/max4-magna-s-formula-for-winning-the-self-driving-car-race) has developed technology (MAX4) to enable Level 4 capabilities in both urban and highway environments. They are working with Lyft to supply high-tech kits that turn vehicles into self-driving cars.
 Just a few months ago, [Volvo and Baidu](https://www.autonews.com/article/20181101/MOBILITY/311019997/volvo-baidu-team-up-for-level-4-autonomous-evs-in-china) announced a strategic partnership to jointly develop Level 4 electric vehicles that will serve the robotaxi market in China.
 
-# Level 5 (Full Driving Automation)
+## Level 5: Full Driving Automation
 <sup>source: https://www.synopsys.com </sup>
 
 Level 5 vehicles do not require human attention―the “dynamic driving task” is eliminated. Level 5 cars won’t even have steering wheels or acceleration/braking pedals. They will be free from geofencing, able to go anywhere and do anything that an experienced human driver can do. Fully autonomous cars are undergoing testing in several pockets of the world, but none are yet available to the general public. 
