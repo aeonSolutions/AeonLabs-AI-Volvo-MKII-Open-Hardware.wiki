@@ -11,3 +11,9 @@ Last change 11-02-2024
 
 ## 🟢 Automotive Components Stores
 - [YUEQING HAIDIE ELECTRIC CO.,LTD](https://www.yqwakan.com)
+
+## 🟢 Useful utilities
+- [Voltage drop online calculator](https://www.calculator.net/voltage-drop-calculator.html)
+- [AWG copper wire gauge Table](https://www.powerstream.com/Wire_Size.htm)
+- [Electronic Wiring Diagram (EWD) of Volvo Car Corporation](https://qclt.com/html/volvo_ewd_us_eng/)
+- [Electric & electronic connectors for Vehicles](https://www.yqwakan.com) 
