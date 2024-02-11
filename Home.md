@@ -118,7 +118,6 @@ Thank you 🙏.
 - ⌛ [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
 - ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
-- ⌛ [Steering wheel controls]()
 - ⌛ [Tire pressure Monitor & Flat tire detection]()
 - ⌛ [Windshield rain sensor]()
 
@@ -145,6 +144,7 @@ Thank you 🙏.
 <sup> not started </sup>
 - ⌛ [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
 - ⌛ [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
+- ⌛ [Steering wheel controls]()
 
 ### Doors
 <sup>Next: fabrication</sup>
