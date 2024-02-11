@@ -85,6 +85,8 @@ Partial Sponsorships <br>
 ## 🔸 Hardware electronics being conceptualized, prototyped and tested 
 <sup>legend at the bottom</sup>
 
+The first milestone to achieve for this open hardware electronics is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
+
 ### Engine Management System (EMS)
 <sup>Next: fabrication</sup>
 
