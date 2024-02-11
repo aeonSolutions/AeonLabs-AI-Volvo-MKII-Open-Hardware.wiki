@@ -30,7 +30,7 @@ Last update 11-02-2024
 
 <div align="justify">
 
-# 🔸 Open Hardware Electronics for Volvo P2 platform
+# 🔸 Open Hardware Electronics for the Volvo P2 platform
 
 **The problem** <br>
 &nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle.
