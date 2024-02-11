@@ -5,15 +5,21 @@
 Last change 11-02-2024
 </div>
 
-<sup>Source: Wikipedia</sup>
-
 A self-driving car, also known as an autonomous car (AC), driverless car, or robotic car (robo-car),[[1]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-:5-1)[[2]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-2)[[3]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-thrun2010toward-3) is a [car](https://en.wikipedia.org/wiki/Car) that is capable of driving without [human input](https://en.wikipedia.org/wiki/User_interface).[[4]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tits-4)[[5]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-5) Self-driving cars are responsible all driving activities including perceiving the environment, monitoring important systems, and controlling the vehicle, including navigating from origin to destination.[[6]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tvt-6)
 
 The perception system processes visual and audio data from outside and inside the car to create a local model of the vehicle, the road, traffic, traffic controls and other observable objects, and their relative motion. The [control system](https://en.wikipedia.org/wiki/Control_system) then takes actions to move the vehicle, considering the local model, road map, and driving regulations.[[7]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-tro-7)[[8]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-8)[[9]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-9)[[10]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-:7-10)[[11]](https://en.wikipedia.org/wiki/Self-driving_car#cite_note-MBK-11)
 
+<sup>Source: Wikipedia</sup>
+
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/6_levels_autonomous.jpeg">
 </p>
+
+Since its initial launch in 2014, [SAE J3016™ Recommended Practice: Taxonomy and Definitions for Terms Related to Driving Automation Systems for On-Road Motor Vehicles](https://www.sae.org/standards/content/j3016_202104/), commonly referenced as the SAE Levels of Driving Automation™, has been the industry’s most-cited source for driving automation. With a taxonomy for SAE’s six levels of driving automation, SAE J3016 defines the SAE Levels from Level 0 (no driving automation) to Level 5 (full driving automation) in the context of motor vehicles and their operation on roadways.
+
+In partnership with the International Organization for Standardization (ISO), the latest version of SAE J3016 is [now available](https://www.sae.org/standards/content/j3016_202104/) for FREE with more clear and concise terminology as well as clarity for an international audience. Through the joint SAE/ISO joint working group, representatives from nine countries collaborated on the updates to create a document that is more consistent for use across the global mobility community.
+
+<sup>Source: https://www.sae.org</sup>
 
 ## Level 0: No Driving Automation
 <sup>source: https://www.synopsys.com </sup>
