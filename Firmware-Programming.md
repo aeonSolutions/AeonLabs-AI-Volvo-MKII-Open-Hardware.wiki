@@ -21,3 +21,9 @@ Machiel80](https://github.com/Machiel80)
 - [espidf serial communication](https://github.com/antusystem/espidf_serial_communication) by [antusystem](https://github.com/antusystem)
 
 To see a list of other Volvo related open projects [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Other-Open-Volvo-Projects).
+
+## 🟢 What one additionally needs
+- [USB to UART/USB TTL firmware burner for 5V and 3.3V MCUs ](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/DIY-Maker/README.md)
+- [Upgradable ESP32 MCU](https://github.com/aeonSolutions/AeonLabs-Upgradable-MCU-ESP32)
+
+<br>
