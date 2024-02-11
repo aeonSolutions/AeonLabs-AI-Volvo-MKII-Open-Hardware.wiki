@@ -30,7 +30,7 @@ Last update 11-02-2024
 
 <div align="justify">
 
-# 🟢 Open Hardware Electronics for Volvo P2 platform
+# 🔸 Open Hardware Electronics for Volvo P2 platform
 
 **The problem** <br>
 &nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle.
@@ -55,10 +55,10 @@ Read more about ...
 
 <br>
 
-## 🟢 Send me your old Hardware
+## 🔸 Send me your old Hardware
 **Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
 
-## 🟢 Hardware electronics being conceptualized, prototyped and tested 
+## 🔸 Hardware electronics being conceptualized, prototyped and tested 
 
 ### Engine Management System (EMS)
 <sup>Next: fabrication</sup>
@@ -118,7 +118,7 @@ Read more about ...
 - ⌛ [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
 
 
-## 🟢 Compatibility
+## 🔸 Compatibility
 
 <p align="center">
  <a href"https://www.apple.com/ios/carplay/">
@@ -138,7 +138,7 @@ Read more about ...
   
 # 
 
-## 🟢 FAQ - Frequently Asked Questions
+## 🔸 FAQ - Frequently Asked Questions
 Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequent asked questions.
 
 **Have a question to ask and in need of an answer?** <br>
