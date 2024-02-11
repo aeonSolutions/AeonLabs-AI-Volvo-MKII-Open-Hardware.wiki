@@ -9,6 +9,8 @@ Last change 11-02-2024
 &nbsp; The main objective of this project is to study the advantages of using open solutions an compare it with conventional hardware electronics solutions. In particular in regards to serviceability, maintenance and repairability and also important, in regards to personal ownership safety. While driving and while parked (thieves). 
 
 ## 1st milestone
+<sup> to be refined later</sup>
+
 The first milestone to achieve for this open hardware electronics project is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
 
 **1st sub-milestone** <br>
@@ -28,6 +30,8 @@ The first milestone to achieve for this open hardware electronics project is to 
 - make it compatible for autonomous driving modules
 
 ## 2nd milestone
+<sup> to be updated later</sup>
+
 &nbsp; In the 2nd milestone I'll be adding Autonomous driving capabilities ...
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot)
