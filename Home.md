@@ -55,6 +55,9 @@ Read more about ...
 
 <br>
 
+## 🟢 Send me your old Hardware
+**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+
 ## 🟢 Hardware electronics being conceptualized, prototyped and tested 
 
 ### Engine Management System (EMS)
@@ -123,11 +126,6 @@ Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardwar
 **Have a question to ask and in need of an answer?** <br>
 You can do it here on GitHub, on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) , on Twitter and on LinkedIn on any of my publications about this open project. 
 
-<br>
-
-## 🟢 Send me your old Hardware
-**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
-
 ## 🟢 Compatibility
 
 <p align="center">
@@ -157,14 +155,9 @@ You can do it here on GitHub, on the [discussions page](https://github.com/aeonS
 | [<img src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/mailing-list_orig.png" alt="" width="80">](https://www.tindie.com/stores/aeonlabs/) | You can fill in your [email here (Google form)](https://docs.google.com/forms/d/e/1FAIpQLScErMgQYRdA-umvCjvTPPrCO7Lg1QYowTxb7vfa8cTfrcPEAA/viewform?usp=pp_url) and I'll send a reminder when a new PCB prototype is made available here or a new revision for an existing PCB. Stay tuned! |
 |-------------|------|
 
-## 🟢 Useful utilities
-- [Voltage drop online calculator](https://www.calculator.net/voltage-drop-calculator.html)
-- [AWG copper wire gauge Table](https://www.powerstream.com/Wire_Size.htm)
-- [Electronic Wiring Diagram (EWD) of Volvo Car Corporation](https://qclt.com/html/volvo_ewd_us_eng/)
-- [Electric & electronic connectors for Vehicles](https://www.yqwakan.com) 
 
-## 🟢 Automotive Components Stores
-- [YUEQING HAIDIE ELECTRIC CO.,LTD](https://www.yqwakan.com)
+
+
 
 🔴
 
