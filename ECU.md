@@ -8,7 +8,7 @@ Last update 12-02-2024
 </div>
 
 # OPEN ECU
-**status:** PCB fabrication <br>
+**status:** PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 &nbsp; The current work-in-progress for revision 03-2024 is already available in the [KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU) folder. This is an early development and therefore is not functional or working. Any comments and suggestions  for improvements on the current release of the kiCad project files are greatly appreciated and welcoming. <br>
 If you like this project and want faster development, prototyping and testing consider a donation of an ECU to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
 Thank you 🙏.
