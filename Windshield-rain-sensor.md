@@ -6,10 +6,8 @@ Last change 11-02-2024
 </div>
 
 #  Windshield rain sensor
+ ⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
 
-<br>
-
-#### ⌛ Status: not started
 If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate a windshield with rain sensor to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
 
 <br>
