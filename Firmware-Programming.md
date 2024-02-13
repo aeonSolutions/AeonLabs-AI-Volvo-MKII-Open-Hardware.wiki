@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last change 11-02-2024
+Last change 15-02-2024
 </div>
 
 # Firmware Programming
@@ -19,6 +19,7 @@ All open hardware electronics made available here use [Vendor ID Programming](ht
 - [FlashBox - Esp32 serial flasher](https://github.com/Machiel80/esp32-serial-flasher) by [View Machiel80's full-sized avatar
 Machiel80](https://github.com/Machiel80)
 - [espidf serial communication](https://github.com/antusystem/espidf_serial_communication) by [antusystem](https://github.com/antusystem)
+- [ProtoCentral AF4490/AFE4400 based PPG/SpO2/HR shield for Arduino](https://github.com/Protocentral/protocentral-afe4490-arduino) by [Protocentral](https://github.com/Protocentral)
 
 To see a list of other Volvo related open projects [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Other-Open-Volvo-Projects).
 
