@@ -34,7 +34,7 @@ Now I have one for testing thank you 🙏🏻.
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 ### Open Hardware Electronics (OHE)
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:** PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has the simplest electronics and it uses 2 hall sensors that output an PWM analog +5V DC signal. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others. Before running requires programming from the PROG connector to match sensor specifications of the vehicle where is going to be installed. You can find more info about the programing device [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer) (soon!).
   
 <p align="center">
@@ -55,7 +55,7 @@ This PCB is being sold fully assembled and programmed, ready to be installed on 
 <br>
 
 ### OHE with CAN connectivity
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:** PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It is has more complex electronics with CAN BUS connectivity. It uses 2 hall sensors that output an PWM analog +5V DC signal and it can be programmed using the CANBUS to match sensor specifications of the vehicle where is going to be installed. This means is compatible with any open source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others.
 
 <p align="center">
