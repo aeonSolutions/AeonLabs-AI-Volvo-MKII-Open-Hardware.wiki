@@ -7,7 +7,7 @@ Last change 2-01-2024
 
 <br>
 
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:** PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
   
 This is a PCB made to fit the Engine RPM gauge in the instruments cluster to replace the traditional filament bulb by LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
 
