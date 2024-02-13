@@ -6,6 +6,8 @@ Last change 11-02-2024
 </div>
 
 # Tire Pressure Monitoring System (TPMS)
+⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
+
 The open hardware electronics being designed and prototyped will have the capability and will be compatible with common cheap Tire Pressure Monitoring Systems sold on common e-commerce platforms such as Amazon, eBay, or any other, for instance, [this one here](https://s.click.aliexpress.com/e/_Dl49MVL) sold on AliExpress. This means to install a TPMS in a car, is needed the 4x tire pressure sensors and a simple & easy reconfiguration of the car's electronics to add the tire pressure information to the Instruments cluster, Infotainment systems and safety systems such as ABS and STC/ DSTC. The main objective is to enable installation at any tire replacement shop or mechanic. Alternatively as a DIY job.    
 
 <p align="center">
@@ -13,7 +15,7 @@ The open hardware electronics being designed and prototyped will have the capabi
 <sup> Source: https://www.wikihow.com/Where-Is-the-Tire-Pressure-Sensor-Located</sup>
 </p>
 
-#### ⌛ Status: not started
+
 If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate a TPMS to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
 
 <br>
