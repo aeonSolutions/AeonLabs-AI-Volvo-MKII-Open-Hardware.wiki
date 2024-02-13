@@ -6,7 +6,8 @@ Last change 06-02-2024
 </div>
 
 # Door Locking
-
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> 
+**status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 &nbsp; To run the door locking electronics and all windows operations (open/close), I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. 
 
 <p align="center">
