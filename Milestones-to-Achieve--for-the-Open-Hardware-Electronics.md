@@ -33,6 +33,9 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> to be updated later</sup>
 
 &nbsp; In the 2nd milestone I'll be adding Autonomous driving capabilities ...
+- ADAS
+https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/adas.gif
+
 - [Obstacle detection and automatic breaking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Obstacle-detection-and-automatic-breaking#obstacle-detection-and-automatic-breaking)
 - [Autonomous Driving](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Autonomous-Driving-with-openpilot#autonomous-driving-with-openpilot)
   - [OpenPilot](https://github.com/commaai/openpilot) by [Comma.ai](http://www.comma.ai)
