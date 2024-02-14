@@ -7,7 +7,7 @@
 Last update 2-2-2024
 </div>
 
-# NOx Sensor Fault Codes and Fault Detection Methods 
+# Fault Codes and Fault Detection Methods 
 by [Best Growth IE](https://www.linkedin.com/company/bestgrowthie/) <br>
 
 The NOx sensor for vehicles is an important exhaust gas measurement tool. It cooperates with the truck after-treatment system to ensure that the vehicle exhaust emissions meet the standards. The engines of the National IV and National V stages generally have only one NOx sensor installed downstream of the catalyst; the National VI and Euro VI stages have at least two NOx sensors, one upstream and one downstream of the catalyst. A proper location of the NOx sensor should avoid the lowest areas of the catalytic converter. The following are common fault codes and detection methods for NOx sensors:
