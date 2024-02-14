@@ -16,3 +16,5 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/cranck_position_sensor2.png">
 
 </p>
+
+</div>
