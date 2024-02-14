@@ -85,115 +85,28 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 <br>
 
 ### Engine Sensors
-
-**Camshaft Position Sensor (CMP)** <br>
-The Camshaft Position Sensor is an inductive 2-wire sensor with a typical permanent magnet resistance of 125.5±17 Ohm used in an internal combustion engine to monitor the position or rotational speed of the crankshaft while this information is used by engine management systems to control the fuel injection or the ignition system timing and other engine parameters. It is powered by 5V DC and it produces a quadratic wave function that varies according to the engine RPM. A failed crankshaft position sensor will often cause your Volvo S60 to crank without starting or may cause it to die intermittently. 
-
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/cranck_position_sensor.png">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/cranck_position_sensor2.png">
-
-</p>
-
-**Mass Air Flow (MAF) Sensor** & **Inlet Air Temperature (IAT) sensor** <br>
-If the mass air flow sensor or MAF meter in your Volvo S60 is failing, you’ll notice in addition to the check engine light that your engine may crank and not start, or that the engine speed surges at idle.
-
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_maf_sensor.png">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_maf_sensor_pinout.png">
-</p>
-
-
-- [Arduino-MAF (SAAB)](https://github.com/ihitsov/Arduino-MAF) by [Ivaylo Hitsov](https://github.com/ihitsov)
-
-**Manifold Absolute Pressure (MAP) Sensor** <br>
-This is a +5V, 3 wire sensor. 
-A failed Manifold Absolute Pressure Sensor will often have no noticeable symptoms beyond a check engine light, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_map_sensor.png">
-</p>
-
-**Fuel Level Sensor** <br>
-A failed or malfunctioning fuel level sender can cause the gas gauge in your Volvo S60 to be inaccurate or read empty or E despite the fuel level.
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_fuel_sensor.jpg">
-</p>
-
-**Coolant Temperature sensor** <br>
-This is a +5V, 2-wire sensor. 
-If your engine coolant temperature sensor has failed, you may notice one of several symptoms: your temperature gauge doesn’t move, your engine overheats without warning, your radiator fans don’t switch on, or they don’t switch off. 
-
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-coolant-temperature-sensor.jpg">
-</p>
-
-**Throttle Position Sensor (TPS)** <br>
-
-<br>
-
-**Electronic Throttle control module** (ETM)
+- [Camshaft Position Sensor (CMP)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Position-Sensor-(CMP))
+- [Mass Air Flow (MAF) Sensor & Inlet Air Temperature (IAT) sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Mass-Air-Flow-(MAF)-Sensor-&-Inlet-Air-Temperature-(IAT)-sensor)
+- [Manifold Absolute Pressure (MAP) Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Manifold-Absolute-Pressure-(MAP)-Sensor)
+- [Fuel Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
+- [Coolant Temperature sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Coolant-Temperature-sensor)
+- [Throttle Position Sensor (TPS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Throttle-Position-Sensor-(TPS))
+- [Electronic Throttle control module (ETM)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Throttle-control-module-(ETM))
   - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
   - [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
+- [Clutch Starter Safety Switch. Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor)
+- [Knock Ignition Sensor (KIS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Knock-Ignition-Sensor-(KIS))
+- [Accelerator Pedal Position Sensor. Accelerator Pedal Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control)
+- [O2 sensor (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
+- [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-etm.jpg">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png">
-</p>
-
-**Clutch Starter Safety Switch. Position Sensor** <br>
-This is a +5V, 2-wire sensor. 
-This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
-
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/clutch_sensor.png">
-</p>
-
-**Knock Ignition Sensor (KIS)** <br>
-The knock sensor is a +5V 2-wire piezoelectric unit, where the concussion of ignition induces a voltage that steadily increases as the crank gets closer to firing at TDC (=bad). The ECU reads this and adjusts the timing. A failed Knock Sensor will often have no noticeable symptoms beyond a check engine light or engine ping or knock, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions. 
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/knock_ignition_sensor.png">
-</p>
-
-**Accelerator Pedal Position Sensor. Accelerator Pedal Control.**  <br> 
-<sup> Typical Part number [31358693](https://usparts.volvocars.com/p/Volvo__S60/Accelerator-Pedal-Sensor/49477165/31358693.html) </sup> <br>
- A sensor used to measure pedal position in a electrically driven "Drive By Wire" throttle body vehicle. This is a +5V DC 6-pin resistive sensor.
-Pinout (from left to right:
-
-1. Sensor output (sub)
-2. GND (sub)
-3. +5V DC (sub)
-4. Sensor output (main)
-5. GND (main)
-6. +5V DC (main)
-
-<p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_accel_pedal_sensor.png">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_accel_pedal_sensor_pinout.png">
-</p>
-
-
-**O2 sensor** (lambda sensor) <br>
-<sup>mandatory, minimum 1 , recommended 2<sup>
-
-How 5-Wire Sensors Work: https://wbo2.com/lsu/lsuworks.htm <br>
-Wideband lambda sensor control shield for Arduino: https://controlduino.com/lambda-shield-01s00v00/
-
-**NOx sensor** <br>
-<sup>optional<sup>
-
-The NOx sensor for vehicles is an important exhaust gas measurement tool. It cooperates with the vehicle after-treatment system to ensure that the vehicle exhaust emissions meet the standards. The engines of the National IV and National V stages generally have only one NOx sensor installed downstream of the catalyst; the National VI and Euro VI stages have at least two NOx sensors, one upstream and one downstream of the catalyst... [continue reading ...](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor).
-
-## Engine Valves 
-**Fuel Pump** <br>
-
-**Idle Valve** <br>
-
-**FAN Relay** <br>
-
-**Boost Valve** <br>
-
-**VVT** <br>
+## Engine Valves & Relays
+- [Fuel Pump](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pump-Relay)
+- [Idle Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Valve)
+- [FAN Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAN-relay)
+- [Boost Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Boost-Valve)
+- [VVT](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/VVT)
 
 <br />
 
