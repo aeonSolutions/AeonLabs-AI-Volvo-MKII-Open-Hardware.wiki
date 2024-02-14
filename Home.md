@@ -34,6 +34,10 @@ Last update 14-02-2024
 **The problem** <br>
 &nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle. Furthermore, is recurrently found good, fully functional cars, with the highest safety classification rating on their chassis, the [Euro NCAP 5 star rating](https://www.euroncap.com/en/about-euro-ncap/how-to-read-the-stars/) being sent to the scrap yard due to outdated electronics and components and a too low insurance valuation that limits repairability of the vehicle.    
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-06-19%2015.52.08.jpg">
+</p>
+
 **Summary** <br>
 The overall objective for this open project aims extending the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further to just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
 - [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
