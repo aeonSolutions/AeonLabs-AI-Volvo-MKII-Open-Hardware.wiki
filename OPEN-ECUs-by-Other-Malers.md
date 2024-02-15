@@ -1,7 +1,16 @@
-- [Wideband Lambda Controller with Bosch CJ125 and LSU 4.9](https://github.com/oelprinz-org/BL49SP)
-- [Controlduino](https://controlduino.com/lambda-shield-01s00v00/)
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU)  >>  OPEN ECUs by Other Malers
+
+<div align="justify">
+
+<div align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+Last update 15-02-2024
+</div>
 
 ## ECUs by other Makers
+### STM32_mega
+STM32F407 based Arduino Mega replacement for speeduino. This processor board has been made mainly for the BMW PnP boards that are based on speeduino V0.4 design. Not all arduino Mega pins are connected so support other speeduino boards varies. The GitHub repository for this open ECU can be found here: https://github.com/pazi88/STM32_mega
+
 
 ### blitzBOX
 ultra-low-cost and mini-sized ECU for speeduino firmware (Rev0.1.9 45 x 58 mm). It has integrated Wideband Lambda Controller with Bosch CJ125 and LSU 4.9
