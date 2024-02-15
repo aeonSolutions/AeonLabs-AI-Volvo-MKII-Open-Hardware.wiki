@@ -81,7 +81,7 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 
 <br>
 
-### Engine Sensors
+### 🆕 Engine Sensors
 - [Camshaft Position Sensor (CMP)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Position-Sensor-(CMP))
 - [Mass Air Flow (MAF) Sensor & Inlet Air Temperature (IAT) sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Mass-Air-Flow-(MAF)-Sensor-&-Inlet-Air-Temperature-(IAT)-sensor)
 - [Manifold Absolute Pressure (MAP) Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Manifold-Absolute-Pressure-(MAP)-Sensor)
@@ -98,7 +98,7 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 - 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
 - [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 
-## Engine Valves & Relays
+## 🆕 Engine Valves & Relays
 - [Fuel Pump](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pump-Relay)
 - [Idle Air Control Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Air-Control-Valve)
 - [Engine Cooling Fan Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Cooling-Fan-Control-Module)
