@@ -8,6 +8,8 @@ Last update 15-02-2024
 </div>
 
 ## ECUs by other Makers
+<sup> 7 projects from other makers</sup>
+
 ### STM32_mega
 STM32F407 based Arduino Mega replacement for speeduino. This processor board has been made mainly for the BMW PnP boards that are based on speeduino V0.4 design. Not all arduino Mega pins are connected so support other speeduino boards varies. The GitHub repository for this open ECU can be found here: https://github.com/pazi88/STM32_mega
 
