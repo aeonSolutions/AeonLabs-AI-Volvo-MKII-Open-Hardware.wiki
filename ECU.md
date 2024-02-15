@@ -99,7 +99,7 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 
 ## Engine Valves & Relays
 - [Fuel Pump](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pump-Relay)
-- [Idle Air Control Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Valve)
+- [Idle Air Control Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Air-Control-Valve)
 - [Engine Cooling Fan Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Volvo-Engine-Cooling-Fan-Control-Module)
 - [Boost Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Boost-Valve)
 - [VVT](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/VVT)
