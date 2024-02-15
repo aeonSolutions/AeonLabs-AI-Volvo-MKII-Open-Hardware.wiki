@@ -9,6 +9,11 @@ Last update 15-02-2024
 
 # Idle Air Control Valve
 
-https://www.youtube.com/watch?v=Fv4KzJxt0aQ
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=Fv4KzJxt0aQ" target="_blank">
+    <img width="30%" src="http://img.youtube.com/vi/Fv4KzJxt0aQ/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a> <br>
+Video on YouTube showing a "Volvo Loping / Surging Idle Speed Problem Diagnosis" in a Volvo S60
+</p>
 
 </div>
