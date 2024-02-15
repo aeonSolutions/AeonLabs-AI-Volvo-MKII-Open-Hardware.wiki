@@ -201,4 +201,7 @@ A red circle means the hardware electronics or the firmware programming code was
 ⌛ **Hardware Design / firmware programming not started.** <br>
 The hour glass means the hardware electronics or the firmware programming hasn't started. Most likely because is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
 
+🆕 **New updated contents** <br>
+The new icon means the link next to it was recently updated with new contents 
+
 </div>
