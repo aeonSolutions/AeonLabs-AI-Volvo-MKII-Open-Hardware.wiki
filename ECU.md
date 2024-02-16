@@ -46,6 +46,12 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 <sup>Figure 3 - Current state of pcb design for the OPEN ECU </sup>
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 <br>
 
 <p align="center">
