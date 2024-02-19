@@ -24,7 +24,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 15-02-2024
+Last update 19-02-2024
 </div>
 
 <div align="justify">
@@ -36,7 +36,8 @@ Last update 15-02-2024
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-06-19%2015.52.08.jpg">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-05-31%2014.34.12.jpg">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-05-31%2014.34.12.jpg"> <br>
+   <sup>A paper plate stating "Ongoing Prototype Test"</sup>
 </p>
 
 **Summary** <br>
