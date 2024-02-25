@@ -24,7 +24,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 19-02-2024
+Last update 25-02-2024
 </div>
 
 <div align="justify">
@@ -44,6 +44,16 @@ Last update 19-02-2024
 The overall objective for this open project aims extending the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further to just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
 - [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 - [Milestones to Achieve for the Open Hardware Electronics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Milestones-to-Achieve--for-the-Open-Hardware-Electronics)
+
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=DuVEikQtRic" target="_blank">
+    <img width="40%" src="http://img.youtube.com/vi/DuVEikQtRic/mqdefault.jpg" alt="Watch the video"  border="10" /> 
+  </a> <br>
+Volvo P2 Buyer’s Guide (S80, S60, V70, XC70, XC90) by <a href="https://www.youtube.com/@fcpeuro">FCP Euro</a>
+</p>
+
+On the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-parts/), dives deep into the world of Volvo P2 and how to understand it. In this video, he discuss the models, engines, transmissions and trims associated with Volvo P2. Strap in and get your notebook ready, it's a thick one. Jacob wish we could say it was simple to explain the lineage of Volvo chassis designations. It used to be simple, but that's just not the case with these cars. 
+
 
 **Proof-of-Conccept** <br>
 &nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009 (S80, S60, V70 XC70, XC90), using the existing wiring on those cars (backward compatible). Instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
