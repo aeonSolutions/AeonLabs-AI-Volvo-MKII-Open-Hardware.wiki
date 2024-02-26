@@ -1,4 +1,4 @@
-![](https://dcbadge.vercel.app/api/server/HY4h6UTC) ![Discord](https://img.shields.io/discord/1211598035742625842?style=flat)
+![](https://dcbadge.vercel.app/api/server/HY4h6UTC) 
  [![Donate](https://img.shields.io/badge/donate-$-brown.svg?style=for-the-badge)](http://paypal.me/mtpsilva)
 <a href="https://github.com/sponsors/aeonSolutions">
    <img height="40" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/become_a_github_sponsor.png">
