@@ -129,8 +129,9 @@ The first milestone to achieve for this open hardware electronics project is to 
 ### Instruments Cluster
 <sup>Next: fabrication</sup>
   - ⌛ [Instruments cluster]() (models from 2005 and above, soon!) 
-  - ⌛ [Instrument cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster) (models up to 2004)
-    - ⌛ [With Full LCD TFT on the 4 gauges]() 
+  - Instrument cluster (models up to 2004)
+    - ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster) (models up to 2004)
+    - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges]() 
     - with LED illumination and LCD TFT Color Display
       - ⌛ [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
       - ⌛ [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
