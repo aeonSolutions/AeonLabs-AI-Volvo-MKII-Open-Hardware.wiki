@@ -2,12 +2,13 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 06-02-2024
+Last change 26-02-2024
 </div>
 
 # Instrument cluster With LCDs
  <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> 
 **status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+
 For the Instruments cluster with full LCD displays i'll be using 2x 4" round TFT LCDs sold on AliExpress [here](https://s.click.aliexpress.com/e/_Dc6AUBb). To run the Instruments Cluster, I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. 
 
 <p align="center">
