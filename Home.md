@@ -130,7 +130,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup>Next: fabrication</sup>
   - ⌛ [Instruments cluster]() (models from 2005 and above, soon!) 
   - Instrument cluster (models up to 2004)
-    - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
+    - ⌛ 🆕 [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
 
     - ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster)
       - with LED illumination and LCD TFT Color Display
