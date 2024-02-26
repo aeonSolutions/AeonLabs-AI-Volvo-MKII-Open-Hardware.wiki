@@ -10,12 +10,22 @@ Last change 11-02-2024
 ## Stargazers over time
 [![Stargazers over time](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?variant=adaptive)](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware)
 
-
+**Page views** <br>
 ![](https://views.whatilearened.today/views/github/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg)
-**Unique Visits** <a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a>
+
+**Unique Visits** <br>
+<a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a>
+
+**Project Forks** <br>
 [![GitHub Forks](https://img.shields.io/github/forks/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?style=social&label=Fork&maxAge=2592000)](https://www.github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/fork)
+
+**Project stars**<br>
 [![GitHub stars](https://img.shields.io/github/stars/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/stargazers/)
+
+**Watchers** <br>
 [![GitHub watchers](https://img.shields.io/github/watchers/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?style=social&label=Watch&maxAge=2592000)](https://GitHub.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/watchers/)
+
+**Followers** <br>
 [![GitHub followers](https://img.shields.io/github/followers/aeonSolutions.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/aeonSolutions?tab=followers) 
 
 <br>
