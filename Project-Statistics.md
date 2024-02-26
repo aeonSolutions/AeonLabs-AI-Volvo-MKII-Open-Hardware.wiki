@@ -7,7 +7,7 @@ Last change 26-02-2024
 
 <br>
 
-## Stargazers
+**Stargazers** <br>
 [![Stargazers over time](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?variant=adaptive)](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware)
 
 **Page views** <br>
