@@ -216,4 +216,7 @@ The hour glass means the hardware electronics or the firmware programming hasn't
 🆕 **New updated contents** <br>
 The new icon means the link next to it was recently updated with new contents 
 
+💬  **Comments on the Discussion page** <br>
+The comments icon means there are usefeul and even new comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) important for what you are seeing or reading.
+
 </div>
