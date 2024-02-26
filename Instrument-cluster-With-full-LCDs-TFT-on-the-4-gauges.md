@@ -8,6 +8,6 @@ Last change 06-02-2024
 # Instrument cluster With LCDs
 For the Instruments cluster with full LCD displays i'll be using 2x 4" round TFT LCDs sold on AliExpress [here](https://s.click.aliexpress.com/e/_Dc6AUBb).
 
-<p align=center">
+<p align="center">
   <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/4inch_display.png">
 </p>
