@@ -115,9 +115,10 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 
 ### 🆕 Functionalities scheduled to be implemented
 - CAN FD BUS
+- NOx Sensing 
 
 
-<br />
+#
 
 ###  Read all about my open hardware projects on ...
 <p align="center">
