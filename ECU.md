@@ -119,7 +119,7 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
   - [MCP2557FD/8FD](https://ww1.microchip.com/downloads/en/DeviceDoc/20005533A.pdf) CAN FD Transceiver with Silent Mode
   - [MCP25xxFD](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP251XXFD-CAN-FD-Controller-Module-Family-Reference-Manual-20005678B.pdf) CAN FD Controller Module
 
-- NOx Sensing 
+- [NOx Sensing](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor) 
 
 
 #
