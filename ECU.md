@@ -35,7 +35,7 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 
 <p align="center">
    <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ecu_oem_enclosure.png"> <br>
-<sup>Figure 2 - Aluminium Enclosure for the ECU hardware electronics</sup>
+<sup>Figure 2 - Aluminum Enclosure for the ECU hardware electronics</sup>
 </p>
 
 ## Open Hardware Electronics
