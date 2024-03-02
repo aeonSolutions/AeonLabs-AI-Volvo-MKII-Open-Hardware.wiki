@@ -27,4 +27,7 @@ To see a list of other Volvo related open projects [click here](https://github.c
 - [USB to UART/USB TTL firmware burner for 5V and 3.3V MCUs ](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/DIY-Maker/README.md)
 - [Upgradable ESP32 MCU](https://github.com/aeonSolutions/AeonLabs-Upgradable-MCU-ESP32)
 
+## Other projects
+- [CANBus Traffic Anomaly Detection with LSTM and Autoencoders](https://github.com/nhorro/can-anomaly-detection) by [Nicolás Eduardo Horro](https://github.com/nhorro)
+
 <br>
