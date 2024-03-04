@@ -114,7 +114,7 @@ Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a G
 <br>
 
 ### 🆕 Functionalities scheduled to be implemented
-- Anti theft Alarm for the Catalytic Converter 
+
 - CAN FD BUS
   - [TJA1145](https://www.nxp.com/docs/en/data-sheet/TJA1145.pdf) High-speed CAN transceiver for partial networking
   - [MCP2557FD/8FD](https://ww1.microchip.com/downloads/en/DeviceDoc/20005533A.pdf) CAN FD Transceiver with Silent Mode
