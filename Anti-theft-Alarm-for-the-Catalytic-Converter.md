@@ -11,10 +11,14 @@ Last update 04-03-2024
 
 # Anti theft Alarm for the Catalytic Converter 
 **status:**<sup> PCB Design </sup> >> PCB fabrication  >> Component assembly >> Testing</sup> <br>
-&nbsp; The current work-in-progress for the hardware electronics will include an Anti theft Alarm for the Catalytic Converter capable to send an alarm signal in case someone tries to remove the  Catalytic Converter while the car is parked on the street. This alarm requires a permanent 4g/5G internet connection.
+&nbsp; The current work-in-progress for the hardware electronics will include an Anti theft Alarm for the Catalytic Converter capable to send an alarm signal to the owner's smartphone in case someone tries to remove the Catalytic Converter while the car is parked on the street.
 
 <p align="center">
+
    <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/catalytic_theft.jpg">
 </p>
+
+### Requirements
+ This alarm requires a permanent 4G/5G internet connection enabled on the hardware electronics module installed in front of the rear view mirror. 
 
 </div>
