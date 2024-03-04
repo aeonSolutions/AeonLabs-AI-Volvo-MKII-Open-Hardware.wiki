@@ -10,7 +10,7 @@ Last update 04-03-2024
 <br>
 
 # Anti theft Alarm for the Catalytic Converter 
-**status:**<sup> PCB Design </sup> >> PCB fabrication  >> Component assembly >> Testing</sup> <br>
+**status:** PCB Design <sup> >> PCB fabrication  >> Component assembly >> Testing</sup> <br>
 &nbsp; The current work-in-progress for the hardware electronics will include an Anti theft Alarm for the Catalytic Converter capable to send an alarm signal to the owner's smartphone in case someone tries to remove the Catalytic Converter while the car is parked on the street.
 
 <p align="center">
