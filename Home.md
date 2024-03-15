@@ -186,7 +186,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 ## 🔸 Autonomous Driving Capabilities
 
-### 🆕 Level 1: Driver Assistance
+### 🆕 SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 
 <br>
