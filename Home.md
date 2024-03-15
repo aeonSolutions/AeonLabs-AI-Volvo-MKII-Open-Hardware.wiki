@@ -125,8 +125,8 @@ The first milestone to achieve for this open hardware electronics project is to 
   - ⌛ [Immobilizer Reader](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Immobilizer-Reader)
 
 ### 🆕 Communications and Localization
-- [dual-band antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module) (direct replacement & factory compatible)
-- [Communiations Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module)  (direct factory replacement only)
+- [dual-band antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics-factory-direct-replacement-)
+- [Communiations Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics--)
   - GSM LTE
   - GPS / Baidu / Galileu
   - WIFI
