@@ -9,8 +9,6 @@ Last update 15-03-2024
 
 <br>
 
-**status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <be>
-
 <p align="center">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_lateral.jpg">
     <img width="35%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_top.jpg">
@@ -33,5 +31,6 @@ Last update 15-03-2024
 |              #            |  light purple VO  |  yellow w/ white stripe  Y-W  |     light blue  BL        |
 
 
+<br>
 
 </div>
