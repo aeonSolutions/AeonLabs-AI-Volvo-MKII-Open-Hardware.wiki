@@ -18,6 +18,8 @@ Last update 15-03-2024
 ## Hardware Electronics <sup>factory direct replacement </sup>
 **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> >> Fully Working <br>
 
+The KiCad Project files for the second revision (rev. 03-2024) of this open hardware electronics is now available! Find it in the folder "[KiCad Dual Band Antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Dual%20Band%20Antenna)".
+
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_dual_band_antenna_pcb_render.png">
    <br> <sup> Figure 2 - Factory Direct Replacement of the Dual Band Antenna (1998-2009)</sup>
