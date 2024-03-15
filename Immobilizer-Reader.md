@@ -24,11 +24,11 @@ Last update 15-03-2024
 
 **Wiring pinout** <br>
 
-|       15 (term 1)         | 15 (term 2)       |           S (term 3)          |      30 (term 4)          |
-|---------------------------|-------------------|-------------------------------|---------------------------|
-|  blue w/ red stripe BL-R  |      #            |      yellow  Y                |  red w/ black stripe R-SB |
-|      # (term 5)           |  X (term 6)       |         50  (term 7)          |      15L (term 8)         | 
-|              #            |  light purple VO  |  yellow w/ white stripe  Y-W  |     light blue  BL        |
+|        (term 1)           |          (term 2)          |            (term 3)           |       (term 4)            |
+|---------------------------|----------------------------|-------------------------------|---------------------------|
+|         Brown             |            Black           |      green w/ red stripe      |           #               |
+|       (term 5)            |           (term 6)         |          (term 7)             |                           | 
+|       light blue          |          light gray        |   light blue w/ red stripe    |                           |
 
 
 ## Hardware Electronics
