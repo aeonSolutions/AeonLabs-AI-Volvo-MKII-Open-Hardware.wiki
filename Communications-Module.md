@@ -19,7 +19,7 @@ Last update 15-03-2024
 **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> >> Fully Working <br>
 
 <p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_communications_module_factory_dual_band_antenna.jpg">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_dual_band_antenna_pcb_render.png">
    <br> <sup> Figure 2 - Factory Direct Replacement of the Dual Band Antenna (1998-2009)</sup>
 </p>
 
