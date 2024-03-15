@@ -165,7 +165,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> not started </sup>
 - ⌛ [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
 - ⌛ [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
-- ⌛ [Steering wheel controls]()
+- ⌛ [Steering Media controls](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Media-Controls)
 
 ### Doors
 <sup>Next: fabrication</sup>
@@ -179,6 +179,14 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
 - ⌛ [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
 
+<br>
+
+## 🔸 Autonomous Driving Capabilities
+
+### 🆕 Level 1: Driver Assistance
+- ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
+
+<br>
 
 ## 🔸 Compatibility
 
