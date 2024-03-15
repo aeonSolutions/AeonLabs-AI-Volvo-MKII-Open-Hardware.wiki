@@ -178,6 +178,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights) (REM) - Control electronics for the backlights
 
 ### 🆕 Security to Theft 
+<sup> not started </sup>
 - ⌛ [Immobilizer Reader](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Immobilizer-Reader)
 - ⌛ [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
 
