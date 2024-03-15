@@ -10,8 +10,8 @@ Last update 15-03-2024
 <br>
 
 <p align="center">
-    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_lateral.jpg">
-    <img width="35%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_top.jpg">
+    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_lateral.jpg">
+    <img width="33%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_side.jpg">
    <br> <sup> Figure 1 - Volvo P2 Immobilizer reader (1998-2009)</sup>
 </p>
 
@@ -31,6 +31,13 @@ Last update 15-03-2024
 |              #            |  light purple VO  |  yellow w/ white stripe  Y-W  |     light blue  BL        |
 
 
+## Hardware Electronics
+
+<p align="center">
+    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_pcb_plug.jpg">
+    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_pcb_side.jpg">
+   <br> <sup> Figure 3 - Volvo P2 hardware electronics for the Immobilizer reader (1998-2009)</sup>
+</p>
 <br>
 
 </div>
