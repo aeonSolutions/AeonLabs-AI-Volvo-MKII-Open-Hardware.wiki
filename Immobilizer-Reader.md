@@ -17,7 +17,7 @@ Last update 15-03-2024
 
 <p align="center">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_pinout.png">
-   <br> <sup> Figure 2 - Volvo P2 Immobilizer reader pinout (1998-2009)</sup>
+   <br> <sup> Figure 2 - Volvo P2 Immobilizer reader pinout (1998-2009). Page 67 Volvo Wiring Diagram</sup>
 </p>
 
 <br>
@@ -36,7 +36,7 @@ Last update 15-03-2024
 <p align="center">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_pcb_plug.jpg">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_pcb_side.jpg">
-   <br> <sup> Figure 3 - Volvo P2 hardware electronics for the Immobilizer reader (1998-2009). Page 67 Volvo Wiring Diagram</sup>
+   <br> <sup> Figure 3 - Volvo P2 hardware electronics for the Immobilizer reader (1998-2009)</sup>
 </p>
 <br>
 
