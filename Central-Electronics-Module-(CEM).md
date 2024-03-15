@@ -9,7 +9,7 @@ Last update 15-03-2024
 
 <br>
 
-**status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <be>
+**status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <br>
 
