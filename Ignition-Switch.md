@@ -19,7 +19,7 @@ Last update 15-03-2024
 
 <p align="center">
     <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_pinout.png">
-   <br> <sup> Figure 2 - Ignition Switch Pinout and functions</sup>
+   <br> <sup> Figure 2 - Ignition Switch Pinout and functions. Page 18 Volvo Wiring Diagram</sup>
 </p>
 
 **Wiring pinout** <br>
