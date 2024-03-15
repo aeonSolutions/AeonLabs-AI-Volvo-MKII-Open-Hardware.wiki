@@ -110,7 +110,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup>Next: fabrication</sup>
 
 - Electronic Control Module
-  - ✓ 🟡 🆕[Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
+  - ✓ 🟡 [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
   - ⌛ [EMS Setup & Configuration Tools](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device)
 - Electronic Throttle control module (ETM)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (direct replacement & factory compatible)
@@ -118,7 +118,7 @@ The first milestone to achieve for this open hardware electronics project is to 
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
   - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
-### Electronics Management System
+### 🆕 Electronics Management System
 <sup> not started </sup>
 - ⌛[Central Electronics Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)) (CEM)
   - 🟢 [Ignition Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Ignition-Switch)
@@ -131,7 +131,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 - ⌛ [Windshield rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
-- ⌛ 🆕 [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
+- ⌛ [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
 
 ### Instruments Cluster
 <sup>Next: fabrication</sup>
@@ -162,7 +162,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 ### Doors
 <sup>Next: fabrication</sup>
-- 🟡 🆕 [Front Doors locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
+- 🟡 [Front Doors locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
 - ⌛ [Trunk]()
 - Back doors locking
   -  ✓ 🟡 [LED retro illumination factory Mod](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors))
