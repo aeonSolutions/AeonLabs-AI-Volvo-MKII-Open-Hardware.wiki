@@ -175,7 +175,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 ### Headlights & Backlights
 <sup> not started </sup>
 - ⌛ [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
-- ⌛ [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
+- ⌛ [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights) (REM) - Control electronics for the backlights
 
 ### 🆕 Security to Theft 
 - ⌛ [Immobilizer Reader](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Immobilizer-Reader)
