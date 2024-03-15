@@ -7,9 +7,22 @@
 Last update 15-03-2024
 </div>
 
+
+<p align="center">
+    <img height="350px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_steering_wheel_media_controls_buttons.jpg"> <br>
+<sup> Figure 1 - Factory Original media control buttons on the steering wheel</sup>
+</p>
+
 <br>
 
 ## Hardware Electronics
-**status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+
+
+<p align="center">
+    <img width="30%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_steering_wheel_media_controls_pcb_front.jpg">
+    <img width="30%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_steering_wheel_media_controls_pcb_back.jpg"> <br>
+<sup> Figure 2 - Factory Original hardware electronics for the media controls on the steering wheel</sup>
+</p>
 
 </div>
