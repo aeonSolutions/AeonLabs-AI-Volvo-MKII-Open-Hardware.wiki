@@ -16,7 +16,7 @@ Last update 15-03-2024
 </p>
 
 ## Hardware Electronics <sup>factory direct replacement </sup>
-**Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> >> Fully Working <br>
+![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png)  **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> >> Fully Working <br>
 
 The KiCad Project files for the second revision (rev. 03-2024) of this open hardware electronics is now available! Find it in the folder "[KiCad Dual Band Antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Dual%20Band%20Antenna)".
 
