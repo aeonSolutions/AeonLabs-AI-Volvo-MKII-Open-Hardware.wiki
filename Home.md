@@ -177,7 +177,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
 - ⌛ [Control electronics for the back lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights)
 
-### 🆕 Security to Teft 
+### 🆕 Security to Theft 
 - ⌛ [Immobilizer Reader](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Immobilizer-Reader)
 - ⌛ [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
 
