@@ -24,4 +24,14 @@ Last update 15-03-2024
    <br> <sup> Figure 2 - Ignition Switch Pinout and functions</sup>
 </p>
 
+**Wiring pinout** <br>
+
+|         15           | 15            |    S                    |        30           |
+|----------------------|---------------|-------------------------|---------------------|
+|  blue w/ red stripe  | #             | yellow                  | red w/ black stripe |
+|                      | X             | 50                      | 15L                 | 
+|  #                   |  light purple | yellow w/ white stripe  | light blue          |
+
+
+
 </div>
