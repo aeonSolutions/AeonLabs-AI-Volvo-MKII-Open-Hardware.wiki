@@ -12,8 +12,16 @@ Last update 15-03-2024
 **status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <be>
 
 <p align="center">
+    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_lateral.jpg">
+    <img width="35%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_top.jpg">
+   <br> <sup> Figure 1 - Volvo P2 Ignition Switch (1998-2009)</sup>
+</p>
+
+<br>
+
+<p align="center">
     <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_pinout.png">
-   <br> <sup> Figure 1 - Ignition Switch Pinout and functions</sup>
+   <br> <sup> Figure 2 - Ignition Switch Pinout and functions</sup>
 </p>
 
 </div>
