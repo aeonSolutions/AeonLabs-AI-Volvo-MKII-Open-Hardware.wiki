@@ -23,6 +23,11 @@ Last update 15-03-2024
    <br> <sup> Figure 2 - Factory Direct Replacement of the Dual Band Antenna (1998-2009)</sup>
 </p>
 
+**Pre Sale now available** <br>
+This dual-band antenna is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
+
+To order and buy send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
+
 <br>
 
 ## Hardware Electronics <sup> </sup>
