@@ -28,10 +28,10 @@ Last update 04-03-2024
 <div align="justify">
 
 # 🔸 Open Hardware Electronics for the Volvo P2 platform
-💬 There are new 🆕 comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions). Go check em out.  🆕 There's a new Discord Server for this all other projects. to Join [click here](https://discord.gg/czYK5pXA).<br>
+💬 There are new 🆕 comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions). Go check em out.  🆕 There's a new Discord Server for this and all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
 
 **The problem** <br>
-&nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of components is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer poses additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle. Furthermore, is recurrently found good, fully functional cars, with the highest safety classification rating on their chassis, the [Euro NCAP 5 star rating](https://www.euroncap.com/en/about-euro-ncap/how-to-read-the-stars/) being sent to the scrap yard due to outdated electronics and components and a too low insurance valuation that limits repairability of the vehicle.    
+&nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of component is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer pose additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle. Furthermore, recurrently found good, fully functional cars, with the highest safety classification rating on their chassis, the [Euro NCAP 5 star rating](https://www.euroncap.com/en/about-euro-ncap/how-to-read-the-stars/) being sent to the scrap yard due to outdated electronics and components and a too low insurance valuation that limits repairability of the vehicle.    
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-06-19%2015.52.08.jpg">
@@ -40,7 +40,7 @@ Last update 04-03-2024
 </p>
 
 **Summary** <br>
-The overall objective for this open project aims extending the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further to just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
+The overall objective of this open project aims to extend the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further than just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
 - [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 - [Milestones to Achieve for the Open Hardware Electronics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Milestones-to-Achieve--for-the-Open-Hardware-Electronics)
 
@@ -51,21 +51,21 @@ The overall objective for this open project aims extending the life of vehicles 
 Volvo P2 Buyer’s Guide (S80, S60, V70, XC70, XC90) by <a href="https://www.youtube.com/@fcpeuro">FCP Euro</a>
 </p>
 
-On the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-parts/), dives deep into the world of Volvo P2 and how to understand it. In this video, he discuss the models, engines, transmissions and trims associated with Volvo P2. Strap in and get your notebook ready, it's a thick one. Jacob wish we could say it was simple to explain the lineage of Volvo chassis designations. It used to be simple, but that's just not the case with these cars. 
+In the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-parts/), dives deep into the world of Volvo P2 and how to understand it. In this video, he discusses the models, engines, transmissions, and trims associated with Volvo P2. Strap in and get your notebook ready, it's a thick one. Jacob wishes he could say it was simple to explain the lineage of Volvo chassis designations. It used to be simple, but that's just not the case with these cars. 
 
 
-**Proof-of-Conccept** <br>
-&nbsp; Design and prototype OEM hardware electronics capable to the same operation and functionality for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009 (S80, S60, V70 XC70, XC90), using the existing wiring on those cars (backward compatible). Instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement into existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers. And requires no reverse engineering and no modification to make it work in a vehicle.<br>
+**Proof-of-Concept** <br>
+&nbsp; Design and prototype OEM hardware electronics capable of the same operation and functionality for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009 (S80, S60, V70 XC70, XC90), using the existing wiring on those cars (backward compatible). Instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement for existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers and requires no reverse engineering and no modification to make it work in a vehicle.<br>
 
 &nbsp; To achieve this task I will be using the electronics and electrical wiring of a donor car I already have. This will serve as a ground base to commercialize automotive solutions using an open business logic (open hardware and open software) for other car brands and models. Including LPG systems.
 
 <div align="center">
 
-***"still.... even if it is not easily possible ...it will definitely going to be AWESOME running a car <br> that will meet the latest EURO emissions except on the pink slip"*** <br>
+***"Still.... even if it is not easily possible ...it will definitely going to be AWESOME running a car <br> that will meet the latest EURO emissions except on the pink slip"*** <br>
 <sup> <a href="https://discordapp.com/channels/879495735912071269/937480820594208808/1203010918833721446">Discord Server of Speeduino 02-02-2024 </a> </sup>
 </div>
 
-&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen , in the center console. Nowadays there are a plenitude of "open auto" solutions using a raspberry pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw <br>
+&nbsp; Since this is an open hardware project, the main selection of choice for the operating system will be Android Auto for the main LCD screen, in the center console. Nowadays there is a plenitude of "open auto" solutions using a Raspberry Pi. I'll be designing the hardware electronics made to fit an SoC module, and I'll be starting with NVidia's Jetson Nano. In the following YouTube video, there's a good example of a traditional media unit https://www.youtube.com/watch?v=RgbHXTHUnQw <br>
 
 Read more about ...
 - [Open Hardware Design Considerations](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Open-Hardware-Design-Considerations)
@@ -83,7 +83,7 @@ Partial Sponsorships <br>
     </a>
 </p>
 
-[Click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sponsors), to view a list of all sponsors. Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a GitHub sponsor. Starts with only $1 / 1€.
+[Click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sponsors), to view a list of all sponsors. Did you like any of my PCB KiCad Designs? Help and Support my open work by becoming a GitHub sponsor. Starts with only $1 / 1€.
 
 <p align="center">
     <a href="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/become_a_sponsor/aeonlabs-github-sponsorship-agreement.docx">
@@ -97,7 +97,7 @@ Partial Sponsorships <br>
 <br>
 
 ## 🔸 Send me your old Hardware [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
-**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so i can design better the new open hardware and make it available here for anyone to use.  To know more on how and where to send a package, send me an email to mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so I can design better new open hardware and make it available here for anyone to use.  To know more about how and where to send a package, send me an email at mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
 
 <br>
 
@@ -118,12 +118,16 @@ The first milestone to achieve for this open hardware electronics project is to 
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
   - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
+### Electronics Management System
+- ⌛[Central Electronics Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)) (CEM)
+  - ⌛ [Ignition Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Ignition-Switch)
+
 ### Safety
 <sup> not started </sup>
 - ⌛ [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
 - ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
-- ⌛ [Tire pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
+- ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 - ⌛ [Windshield rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
 - ⌛ 🆕 [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
 ### Instruments Cluster
@@ -187,7 +191,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 # 
 
 ## 🔸 FAQ - Frequently Asked Questions
-Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequent asked questions.
+Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequently asked questions.
 
 **Have a question to ask and in need of an answer?** <br>
 You can do it here on GitHub, on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) , on Twitter and on LinkedIn on any of my publications about this open project. 
@@ -205,18 +209,18 @@ You can do it here on GitHub, on the [discussions page](https://github.com/aeonS
 A green circle means the hardware electronics or the firmware programming code was fully tested, each of its functionalities and capabilities. And it can be installed in a vehicle. Keep in mind this does not mean errors won't happen. As in everything related to electronics and software, there are revisions and updates. This open hardware is no different.
 
 🟡 **Hardware or firmware not tested. Working capability is unknown, it may work or not.** <br>
-A yellow circle means the hardware electronics or the firmware programming code was not fully tested, each of its functionalities and capabilities. This does not mean it not working , it simply means testing is needed before giving a green circle of approval.  
+A yellow circle means the hardware electronics or the firmware programming code was not fully tested, each of its functionalities and capabilities. This does not mean it not working, it simply means testing is needed before giving a green circle of approval.  
 
 🔴 **Hardware or firmware fully tested but not working.** <br>
 A red circle means the hardware electronics or the firmware programming code was fully tested, and found some kind of critical error or fault. This means the electronics or firmware code cannot be used in a vehicle. 
 
-⌛ **Hardware Design / firmware programming not started.** <br>
-The hour glass means the hardware electronics or the firmware programming hasn't started. Most likely because is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
+⌛ **Hardware Design/firmware programming not started.** <br>
+The hourglass means the hardware electronics or the firmware programming hasn't started. Most likely because is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
 
 🆕 **New updated contents** <br>
 The new icon means the link next to it was recently updated with new contents 
 
 💬  **Comments on the Discussion page** <br>
-The comments icon means there are usefeul and even new comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) important for what you are seeing or reading.
+The comments icon means there are useful and even new comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions) important for what you are seeing or reading.
 
 </div>
