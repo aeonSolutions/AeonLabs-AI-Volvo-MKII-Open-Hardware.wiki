@@ -13,6 +13,20 @@ This +5V sensor is used to measure linear or rotary displacement in various appl
 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/clutch_sensor.png">
-</p>
+</p><br>
+
+**Wiring pinout** <br>
+
+|        (term 1)           |          (term 2)          |
+|---------------------------|----------------------------|
+|         Brown             |            Black  B        |
+
+
+
+## Hardware Electronics
+**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+
+
+
 
 </div>
