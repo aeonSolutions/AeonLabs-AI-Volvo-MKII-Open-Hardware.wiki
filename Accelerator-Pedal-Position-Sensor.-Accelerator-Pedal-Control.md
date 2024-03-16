@@ -24,4 +24,20 @@ Pinout (from left to right:
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_accel_pedal_sensor_pinout.png">
 </p>
 
+<br>
+
+**Wiring pinout** <br>
+
+|        (term 1)           |          (term 2)          |            (term 3)               |       (term 4)            |
+|---------------------------|----------------------------|-----------------------------------|---------------------------|
+|         -----             |            --------        |      -----------------------      |           #               |
+|       (term 5)            |           (term 6)         |                                   |                           | 
+|       --------------      |          --------------    |                                   |                           |
+
+
+## Hardware Electronics
+**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+
+<br>
+
 </div>
