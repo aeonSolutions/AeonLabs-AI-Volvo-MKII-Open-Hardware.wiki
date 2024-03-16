@@ -38,6 +38,8 @@ Pinout (from left to right:
 ## Hardware Electronics
 **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 
+The hardware electronic being designed and prototyped is for a direct replacement of the carbon-based sensor inside the "Accelerator Pedal Control" with a laser position sensor the [VL8160X](https://www.st.com/resource/en/datasheet/vl6180.pdf) from [ST Microelectronics](https://www.st.com/content/st_com/en.html). The factory's original sensor is infamous for wearing overtime resulting in poor functioning of the overall electronics of a P2 Volvo car causing frequent error messages. This solution being prototyped will solve this annoying problem definitely. 
+
 <br>
 
 </div>
