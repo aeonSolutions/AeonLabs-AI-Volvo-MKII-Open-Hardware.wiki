@@ -1,1 +1,0 @@
-Clutch Position Sensor
