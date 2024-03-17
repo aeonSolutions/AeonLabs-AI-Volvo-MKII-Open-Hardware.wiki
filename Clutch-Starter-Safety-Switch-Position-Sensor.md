@@ -12,7 +12,10 @@ This is a +5V, 2-wire sensor.
 This +5V sensor is used to measure linear or rotary displacement in various applications. For manual transmissions, it is used for the clutch position on the master cylinder or the clutch release bearing. It can also be used at the gearshift lever to detect all gears' positions.  
 
 <p align="center">
-   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/clutch_sensor.png">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/clutch_sensor.png">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutch_position_sensor_dissasembled.jpg">
+<br>
+<sup> Figure 1- Clutch Position Sensor (Factory Orignal)</sup>
 </p><br>
 
 **Wiring pinout** <br>
@@ -27,6 +30,13 @@ This +5V sensor is used to measure linear or rotary displacement in various appl
 **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 The hardware electronic being designed and prototyped is for a direct replacement of the carbon-based sensor inside the "Clutch Starter Safety Switch" with a laser position sensor the [VL8160X](https://www.st.com/resource/en/datasheet/vl6180.pdf) from [ST Microelectronics](https://www.st.com/content/st_com/en.html). The factory's original sensor is infamous for wearing overtime resulting in poor functioning of the overall electronics of a P2 Volvo car causing frequent error messages. This solution being prototyped will solve this annoying problem definitely. 
+
+<p align="center">
+   <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutch_position_carbon_sensor_exposed.jpg"> <br>
+<sup> Figure 2 - The carbon-based sensor found on the factory original clutch position sensor</sup>
+</p>
+
+
 
 
 </div>
