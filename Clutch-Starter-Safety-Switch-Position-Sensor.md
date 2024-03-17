@@ -44,6 +44,12 @@ The hardware electronic being designed and prototyped is for a direct replacemen
 <sup> Figure 3 - The replacement LIDAR Sensor</sup>
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/clutch_sensor/">Interactive view of the PCB Layout</a> </strong> 
+ <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 **Pre Sale now available** <br>
 This sensor is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
 
