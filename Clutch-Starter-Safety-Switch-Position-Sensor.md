@@ -29,13 +29,14 @@ This +5V sensor is used to measure linear or rotary displacement in various appl
 ## Hardware Electronics
 **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 
-The hardware electronic being designed and prototyped is for a direct replacement of the carbon-based sensor inside the "Clutch Starter Safety Switch" with a laser position sensor the [VL8160X](https://www.st.com/resource/en/datasheet/vl6180.pdf) from [ST Microelectronics](https://www.st.com/content/st_com/en.html). The factory's original sensor is infamous for wearing overtime resulting in poor functioning of the overall electronics of a P2 Volvo car causing frequent error messages. This solution being prototyped will solve this annoying problem definitely. 
+The factory's original sensor is infamous for wearing overtime resulting in poor functioning of the overall electronics of a P2 Volvo car causing frequent error messages. This is one of a total of 3 sensors P2 cars suffer from abnormal wear and poor performance (the ETM and the Accelerator pedal are the other 2). **The solution prototyped will solve this annoying problem definitely**. 
 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutch_position_carbon_sensor_exposed.jpg"> <br>
 <sup> Figure 2 - The carbon-based sensor found on the factory's original clutch position sensor</sup>
 </p>
 
+The hardware electronic being designed and prototyped is for a direct replacement of the carbon-based sensor inside the "Clutch Starter Safety Switch" with a laser position sensor the [VL8160X](https://www.st.com/resource/en/datasheet/vl6180.pdf) from [ST Microelectronics](https://www.st.com/content/st_com/en.html). 
 
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutcg_lidar_sensor_pcb_front.png"> 
