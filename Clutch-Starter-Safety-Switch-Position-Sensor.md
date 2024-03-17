@@ -27,7 +27,7 @@ This +5V sensor is used to measure linear or rotary displacement in various appl
 
 
 ## Hardware Electronics
-**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** <sup> PCB Design </sup>  >> PCB fabrication >> <sup> Component assembly >> Testing</sup> <br>
 
 The factory's original sensor is infamous for wearing overtime resulting in poor functioning of the overall electronics of a P2 Volvo car causing frequent error messages. This is one of a total of 3 sensors P2 cars suffer from abnormal wear and poor performance (the ETM and the Accelerator pedal are the other 2). **The solution prototyped will solve this annoying problem definitely**. 
 
@@ -44,5 +44,11 @@ The hardware electronic being designed and prototyped is for a direct replacemen
 <sup> Figure 3 - The replacement LIDAR Sensor</sup>
 </p>
 
+**Pre Sale now available** <br>
+This sensor is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
+
+To order and buy send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
+
+<br>
 
 </div>
