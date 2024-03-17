@@ -193,7 +193,16 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 <br>
 
-## 🔸 Compatibility
+## Software for Volvo P2
+
+**Made by other Makers / Enterprises** <br>
+**Tuner Studio** <br>
+[TunerStudio](https://www.tunerstudio.com/index.php/tuner-studio) brings a whole new level of refinement to tuning software. For far too long tuners have had to settle for whatever the controller manufacturer provided, far more often than you would think this means a clunky user interface and minimal feature set. Top dollar EFI controllers are no different, the tuning software is typically lacking in feature and refinement, making configuration confusing and overly complex. There are several versions of TunerStudio available depending on your controller and support for more Controllers is underway along. If you have a controller you would like to see supported by TunerStudio, let the manufacturer know!
+
+**VDASH** <br>
+[VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is a sophisticated software designed for Windows Vista / 7 / 8 / 10 / 11 operating systems, requiring an internet connection to function. Its primary purpose is the diagnosis and software update of personal Volvo vehicles through the OBD II connector. For full compatibility, [VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is designed for use with the Volvo DiCE cable, based on the [J2534](https://d5t5.com/superj2534) chipset – either the original cable or a proven clone from China. Alternatively, you can use Super [J2534](https://d5t5.com/superj2534) or Mongoose JLR cable, instead of DiCE.
+
+### 🔸 Compatibility
 
 <p align="center">
  <a href"https://www.apple.com/ios/carplay/">
