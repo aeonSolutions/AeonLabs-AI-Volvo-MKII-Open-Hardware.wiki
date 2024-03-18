@@ -111,14 +111,13 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 - Electronic Control Module
   - ✓ 🟡 [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
-  - ⌛ [EMS Setup & Configuration Tools](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device)
 - Electronic Throttle control module (ETM)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (direct replacement & factory compatible)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (direct factory replacement plus CAN connectivity)
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
-  - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
 - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
+-  ✓ 🟢 [Fuse & Relay Box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-and-Relay-Box-‐-Engine)
 
 ### Transmission Management System
 - [Gear Indicator for Manual Transmission using Hall Sensors](https://github.com/upiir/arduino_gear_indicator) by [Upir](https://github.com/upiir)
@@ -197,6 +196,8 @@ The first milestone to achieve for this open hardware electronics project is to 
 <br>
 
 ## Software for Volvo P2
+  - ⌛ [EMS Setup & Configuration Tools](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device)
+  - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 **Made by other Makers / Enterprises** <br>
 **Tuner Studio** <br>
