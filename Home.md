@@ -142,6 +142,11 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 - ⌛ [Windshield rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
 
+### Steering Wheel
+- ⌛ [Steering wheel indicators](Steering wheel indicators (no angle sensor)) (no angle sensor)
+- ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
+- ⌛ [Steering Media controls](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Media-Controls)
+
 ### Instruments Cluster
 <sup>Next: fabrication</sup>
   - ⌛ [Instruments cluster]() (models from 2005 and above, soon!) 
@@ -167,7 +172,6 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> not started </sup>
 - ⌛ [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
 - ⌛ [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
-- ⌛ [Steering Media controls](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Media-Controls)
 
 ### Doors
 <sup>Next: fabrication</sup>
@@ -192,6 +196,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 ### 🆕 SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
+- ⌛ [Steering Wheel angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
 
 <br>
 
