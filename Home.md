@@ -120,6 +120,9 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
 - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 
+### Transmission Management System
+- [Gear Indicator for Manual Transmission using Hall Sensors](https://github.com/upiir/arduino_gear_indicator) by [Upir](https://github.com/upiir)
+
 ### 🆕 Electronics Management System
 - ⌛[Central Electronics Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)) (CEM)
   - 🟢 [Ignition Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Ignition-Switch)
