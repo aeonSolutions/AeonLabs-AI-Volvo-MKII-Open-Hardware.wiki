@@ -17,6 +17,9 @@ The fuse & relay box on the engine compartment serves only the purpose of overcu
    <br> <sup> Figure 1 - Volvo P2 Fuse & Relay Box on the Engine Bay (1998-2009)</sup>
 </p>
 
+
+Box pinout, relays function, and fuses will be added soon. Come back later. 
+
 <br>
 
 </div>
