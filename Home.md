@@ -106,8 +106,10 @@ Partial Sponsorships <br>
 
 The first milestone to achieve for this open hardware electronics project is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
 
-### Engine Management System (EMS)
+<details><summary> <strong>Engine Management System (EMS)</strong> <br>
 <sup>Next: fabrication</sup>
+</summary>
+
 
 - Electronic Control Module
   - ✓ 🟡 [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
@@ -119,14 +121,29 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 -  ✓ 🟢 [Fuse & Relay Box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-and-Relay-Box-‐-Engine)
 
-### Transmission Management System
+</details>
+
+<details><summary> <strong> Transmission Management System </strong> <br>
+<sup>Next: fabrication</sup>
+</summary>
+
 - [Gear Indicator for Manual Transmission using Hall Sensors](https://github.com/upiir/arduino_gear_indicator) by [Upir](https://github.com/upiir)
 
-### 🆕 Electronics Management System
+</details>
+
+<details><summary> <strong> 🆕 Electronics Management System </strong> <br>
+<sup> not started</sup>
+</summary>
+
 - ⌛[Central Electronics Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)) (CEM)
   - 🟢 [Ignition Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Ignition-Switch)
 
-### 🆕 Communications and Localization
+</details>
+
+<details><summary> <strong> 🆕 Communications and Localization </strong> <br>
+<sup> next: fabrication</sup>
+</summary>
+
 - ✓ 🟢 [dual-band antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics-factory-direct-replacement-)
 - ⌛ [Communiations Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics--)
   - GSM LTE
@@ -134,22 +151,35 @@ The first milestone to achieve for this open hardware electronics project is to 
   - WIFI
   - Bluetooth
 
-### Safety
+</details>
+
+<details><summary> <strong> Safety </strong> <br>
 <sup> not started </sup>
+</summary>
+
 - ⌛ [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
 - ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 - ⌛ [Windshield rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
 
-### Steering Wheel
+</details>
+
+<details><summary> <strong> Steering Wheel</strong> <br>
+<sup> not started </sup>
+</summary>
+
 - ⌛ [Steering wheel indicators and no angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-indicators-(no-angle-sensor))
 - ⌛ [Steering Wheel indicators with angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
 - ⌛ [Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 - ⌛ [Media controls](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Media-Controls)
 
-### Instruments Cluster
-<sup>Next: fabrication</sup>
+</details>
+
+<details><summary> <strong>  Instruments Cluster </strong> <br>
+<sup> next: fabrication </sup>
+</summary>
+
   - ⌛ [Instruments cluster]() (models from 2005 and above, soon!) 
   - Instrument cluster (models up to 2004)
     - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
@@ -165,31 +195,53 @@ The first milestone to achieve for this open hardware electronics project is to 
         -  ✓ 🟢 [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
         -  ✓ 🟢 [Speed Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
 
-### Comfort
+</details>
+
+<details><summary> <strong>  Confort </strong> <br>
 <sup> not started </sup>
+</summary>
+
 - ⌛ [Climate Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Climate-Control-Module)
 
-### Car Media
+</details>
+
+<details><summary> <strong>  Car Media </strong> <br>
 <sup> not started </sup>
+</summary>
+
 - ⌛ [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
 - ⌛ [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
 
-### Doors
-<sup>Next: fabrication</sup>
+</details>
+
+<details><summary> <strong>  Doors </strong> <br>
+<sup> next: fabrication </sup>
+</summary>
+
 - 🟡 [Front Doors locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
 - ⌛ [Trunk]()
 - Back doors locking
   -  ✓ 🟢 [LED retro illumination factory Mod](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors))
 
-### Headlights & Backlights
+</details>
+
+<details><summary> <strong>  Headlights & Backlights </strong> <br>
 <sup> not started </sup>
+</summary>
+
 - ⌛ [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
 - ⌛ [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights) (REM) - Control electronics for the backlights
 
-### 🆕 Security to Theft 
+</details>
+
+<details><summary> <strong>  🆕 Security to Theft  </strong> <br>
 <sup> not started </sup>
+</summary>
+
 - ⌛ [Immobilizer Reader](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Immobilizer-Reader)
 - ⌛ [Anti theft Alarm for the Catalytic Converter ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Anti-theft-Alarm-for-the-Catalytic-Converter)
+
+</details>
 
 <br>
 
