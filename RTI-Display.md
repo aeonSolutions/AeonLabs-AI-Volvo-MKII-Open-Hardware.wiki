@@ -9,6 +9,17 @@ Last change 29-01-2024
 ⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
+
 <br>
 
 ### RTI Display (other projects)
@@ -16,10 +27,10 @@ Last change 29-01-2024
 **[RTI: Installing a new display](https://www.youtube.com/watch?v=-PKmED54RNs) by [dvdouden](https://www.youtube.com/@dvdouden) (6.5 Inch AT065TN14 LCD Display Screen Digitizer Touch Screen)**
 
 **[Volvo RTVI System](https://github.com/LRYMND/volvo-rtvi)** by [Louis Raymond](https://github.com/LRYMND) <br>
-This is a react web-app to run natively on a RaspberryPi. It's providing a fully functioning Carplay/AndroidAuto integration as well as an interface for canbus and linbus. The app is intended for Volvo P-chassis with a T5 engine (C30, V50, V70 II). However, the canbus codes can be easily adjusted with an exposed settings file in order to change the data.
+This is a react web app to run natively on a Raspberry Pi. It provides a fully functioning Carplay/AndroidAuto integration as well as an interface for Canbus and Linbus. The app is intended for Volvo P-chassis with a T5 engine (C30, V50, V70 II). However, the canbus codes can be easily adjusted with an exposed settings file in order to change the data.
 
 **[React-Carplay](https://github.com/rhysmorgan134/react-carplay)** by [rhysmorgan134](https://github.com/rhysmorgan134) <br>
-This is a react based carplay application, that utilised the Carlinkit dongle to provide raspberry pi (and others) compatible carplay application.
+This is a react-based carplay application, that utilised the Carlinkit dongle to provide Raspberry Pi (and others) compatible carplay application.
 
 **[volvo_crankshaft](https://github.com/laurynas/volvo_crankshaft)** by [Laurynas Butkus](https://github.com/laurynas) <br>
-Run Android Auto on Volvo V50 RTI screen by retrofitting it with Raspberry Pi & [Crankshaft](https://getcrankshaft.com/).
+Run Android Auto on the Volvo V50 RTI screen by retrofitting it with Raspberry Pi & [Crankshaft](https://getcrankshaft.com/).
