@@ -17,8 +17,7 @@ Last update 15-03-2024
 <br>
 
 ## Hardware Electronics
-**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
-
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <p align="center">
     <img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_steering_wheel_cruise_controls_pcb_front.jpg">
