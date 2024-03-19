@@ -9,7 +9,7 @@ Last change 2-01-2024
 
  <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
   
-This is a PCB made to fit the Engine RPM gauge in the instruments cluster to replace the traditional filament bulb by LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
+This is a PCB made to fit the Engine RPM gauge in the instruments cluster to replace the traditional filament bulb with LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
 
 
 <p align="center">
@@ -32,7 +32,18 @@ To buy the LEDs compatible with the factory hardware electronics I recommend the
 <p align="center">
 <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_instruments_cluster_with_led.jpg">
 <br>
-My instruments cluster I use for testing retrofitted with LED.
+The instrument cluster I use for testing retrofitted with LED.
 </p>
 
 <br>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
