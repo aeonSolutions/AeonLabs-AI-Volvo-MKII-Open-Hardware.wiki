@@ -6,8 +6,7 @@ Last change 06-02-2024
 </div>
 
 # Instruments Cluster
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> 
-**status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **Status**: PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 &nbsp; To run the Instruments Cluster, I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM. This MCU has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. 
 
@@ -15,10 +14,10 @@ Last change 06-02-2024
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/1970-01-03%2016.50.06.jpg">
 </p>
 
-&nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms this means, in the event of theft, to make a specific open hardware work on another vehicle, it will require replacement of the main microcontroller processing unit without the need of specialized tools and equipment.  More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)".
+&nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner's VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms, this means, that in the event of theft, to make a specific open hardware work on another vehicle, will require the replacement of the main microcontroller processing unit without the need for specialized tools and equipment.  More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)".
 
 **OEM Connectors** <br>
-&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do pcb assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
+&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do PCB assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
 I've selected an OEM connector for this open instruments cluster electronics being designed and prototyped. This connector is sold on AliExpress [here](https://s.click.aliexpress.com/e/_DdkxigN).
 
 <p align="center">
@@ -42,7 +41,7 @@ To retrofit an R Style Instruments Cluster with the blue dial gauges you will ne
 
 ### LED retro Illumination 
 <sup>  (models up to 2004) </sup> <br>
-PCBs made to fit each gauge in the instruments cluster for LED retro illumination.
+PCBs made to fit each gauge in the instrument cluster for LED retro illumination.
 
   - [Fuel Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
   - [Temperature Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
@@ -57,12 +56,23 @@ To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). 
 To replace the factory Volvo Instruments Cluster with the OPEN Instruments Cluster you will need:
 - The OPEN Instruments Cluster Hardware electronics (soon!)
 
-To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) . 
+To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). 
 
 ### LED retro illumination with LCD TFT Color Display
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
  - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
 
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
 
 #
 
@@ -70,4 +80,4 @@ To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!) .
 **[Arduino OLED Animations](https://github.com/upiir/arduino_oled_animations)** by [Upir](https://github.com/upiir) <br>
 
 **[image2cpp](https://javl.github.io/image2cpp/)** by [Jasper van Loenen](https://github.com/javl)<br>
-image2cpp is a simple tool to change images into byte arrays (or arrays back into an images) for use with (monochrome) displays such as OLEDs on your Arduino or Raspberry Pi.
+image2cpp is a simple tool to change images into byte arrays (or arrays back into images) for use with (monochrome) displays such as OLEDs on your Arduino or Raspberry Pi.
