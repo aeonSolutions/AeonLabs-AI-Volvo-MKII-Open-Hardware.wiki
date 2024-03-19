@@ -16,7 +16,9 @@ Last update 18-03-2024
 </p>
 
 ## Hardware Electronics <sup>factory direct replacement </sup>
-![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing >> Fully Working </sup><br>
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+
+
 
 soon.
 
