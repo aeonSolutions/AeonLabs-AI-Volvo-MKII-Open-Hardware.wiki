@@ -24,4 +24,15 @@ soon.
 
 <br>
 
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
+
 </div>
