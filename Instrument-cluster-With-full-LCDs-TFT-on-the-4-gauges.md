@@ -23,3 +23,14 @@ I've selected an OEM connector for this open instruments cluster electronics bei
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-16S-D3C1.png">
 </p>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
