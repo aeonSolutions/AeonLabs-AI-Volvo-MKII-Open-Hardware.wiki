@@ -8,6 +8,17 @@ Last change 11-02-2024
 #  Windshield rain sensor
  ⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
 
-If you like this project and want faster development, prototyping and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate a windshield with rain sensor to help and speed up design of new open hardware electronics, prototype and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
+If you like this project and want faster development, prototyping, and testing consider a donation or sponsoring the project. Alternatively, one can buy and donate a windshield with a rain sensor to help and speed up the design of new open hardware electronics, prototype, and testing. Send me an email to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com) to know more. Include in the subject "open electronics for Volvo p2". Thank you 🙏.
 
 <br>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
