@@ -39,7 +39,7 @@ To order and buy send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
 <br>
 
 ## Hardware Electronics <sup> </sup>
-**Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup>  <br>
+**Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 The communications Module to be designed will include the following network connectivity:
 - GSM LTE
