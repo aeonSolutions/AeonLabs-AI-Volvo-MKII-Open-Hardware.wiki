@@ -6,7 +6,7 @@ Last change 8-02-2024
 </div>
 
 # ETM Programmer
-(soon !)
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <br>
 
