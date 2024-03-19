@@ -9,9 +9,10 @@ Last update 04-03-2024
 
 <br>
 
-# Anti theft Alarm for the Catalytic Converter 
-**status:** PCB Design <sup> >> PCB fabrication  >> Component assembly >> Testing</sup> <br>
-&nbsp; The current work-in-progress for the hardware electronics will include an Anti theft Alarm for the Catalytic Converter capable to send an alarm signal to the owner's smartphone in case someone tries to remove the Catalytic Converter while the car is parked on the street.
+# Anti-theft Alarm for the Catalytic Converter 
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+
+&nbsp; The current work-in-progress for the hardware electronics will include an Anti-theft Alarm for the Catalytic Converter capable of sending an alarm signal to the owner's smartphone in case someone tries to remove the Catalytic Converter while the car is parked on the street.
 
 <p align="center">
 
@@ -19,6 +20,6 @@ Last update 04-03-2024
 </p>
 
 ### Requirements
- This alarm requires a permanent 4G/5G internet connection enabled on the hardware electronics module installed in front of the rear view mirror. 
+ This alarm requires a permanent 4G/5G internet connection enabled on the hardware electronics module installed in front of the rearview mirror. 
 
 </div>
