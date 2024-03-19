@@ -9,7 +9,9 @@ Last update 15-03-2024
 
 <br>
 
-**status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+**Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+
+CEM pinout, relays function, and fuses will be added soon. Come back later.
 
 <br>
 
