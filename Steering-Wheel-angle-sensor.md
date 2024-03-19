@@ -17,5 +17,15 @@ Steering angle sensor (SAS) for Volvo S60, S80, V70, XC70, XC90.  Only suitable 
    <img height="300px" src="https://vparts.se/media/catalog/product/2/1/210226081.jpg?optimize=medium&fit=bounds&height=900&width=900">
 </p>
 
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
 
 </div>
