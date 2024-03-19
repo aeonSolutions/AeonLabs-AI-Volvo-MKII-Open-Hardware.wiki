@@ -32,7 +32,7 @@ Last update 15-03-2024
 
 
 ## Hardware Electronics
-**status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <p align="center">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_immobilizer_reader_pcb_plug.jpg">
