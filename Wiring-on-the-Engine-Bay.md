@@ -13,7 +13,7 @@ After removing all electrical wiring including CAN communication from a 2001 Vol
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_wiring_engine_bay.jpg">
 </p>
 
-The first immediate conclusion was all high-power electrical wiring packed together with all other wires including sensors and CAN communications. This is well known to cause interference and even errors in both communications and also on sensor's values measured by the ECU.   
+The first immediate conclusion was all high-power electrical wiring packed together with all other wires including sensors and CAN communications. This is well known to cause interference and even errors in both communications and also on sensor values measured by the ECU. In summary, the installation on the engine bay needs to change so high-power wires are installed apart from all other wiring to avoid unnecessary interference.   
 
 <br>
 
