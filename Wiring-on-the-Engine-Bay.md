@@ -15,6 +15,11 @@ After removing all electrical wiring including CAN communication from a 2001 Vol
 
 The first immediate conclusion was all high-power electrical wiring packed together with all other wires including sensors and CAN communications. This is well known to cause interference and even errors in both communications and also on sensor values measured by the ECU. In summary, the installation on the engine bay needs to change so high-power wires are installed apart from all other wiring to avoid unnecessary interference.   
 
-<br>
+### Upgrade to Shielded Wiring 
+Another option is to replace all sensor wires with only 4 wires in total capable of sensing each individual sensor value to the ECU located on the right side corner of the engine bay.  I've pre-selected the [RG 178 coaxial cable](https://s.click.aliexpress.com/e/_DnqWAep), suited for GHz electrical signal wrapped inside a [heat-resistant protective sleeve](https://s.click.aliexpress.com/e/_Dm4UQoH) for increased durability.  This will require purposely designed hardware electronics capable of doing sensor measurements translation and sending it to the ECU. This can be achieved with an ESP32 C3 microcontroller and an I2C Compatible Dual Bidirectional Bus Buffer, for instance, the [P82B96](https://www.ti.com/lit/ds/symlink/p82b96.pdf?ts=1710871770047) installed along the new wiring near each individual sensor.
 
+### Upgrade Ignition and Injectors Wiring
+Another point of failure is located in the engine, the wires for the ignition and the injectors, constantly under high temperatures during engine operation. 
+
+<br>
 </div>
