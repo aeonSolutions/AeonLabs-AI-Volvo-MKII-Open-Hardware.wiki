@@ -151,6 +151,11 @@ The first milestone to achieve for this open hardware electronics project is to 
   - WIFI
   - Bluetooth
 
+- Wiring
+  - 🟡 [Engine bay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Engine-Bay)
+  - ⌛ [Habitacle](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-habitacle)
+  - ⌛ [Trunk](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Trunk)
+
 </details>
 
 <details><summary> <strong> Safety </strong> <br>
