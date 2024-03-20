@@ -9,4 +9,49 @@ Last update 20-03-2024
 
 <br>
 
+<p align="center">
+    <img width="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_injector_green.jpg">
+   <br> 
+<sup> Figure 1 - Volvo P2 Injector (1998-2009) (2-pins)</sup>
+</p>
+
+
+<br>
+
+**Wiring pinout** <br>
+
+|        (term 1)           |          (term 2)          |
+|---------------------------|----------------------------|
+|           Green           |         signal line        |  
+
+
+Signal line (from left to right) <br>
+- Injector 1: blue w/ white
+- Injector 2: brown w/ white
+- Injector 3: yellow w/ white
+- Injector 4: pink w/ white
+- Injector 5: Purple w/ white
+
+<br>
+
+**OEM Connectors** <br>
+
+<br>
+
+**Components Requirements**: <br>
+
+<br>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
+
+
 </div>
