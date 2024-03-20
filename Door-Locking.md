@@ -24,7 +24,7 @@ Last change 20-03-2024
 <br>
 
 **OEM Connectors** <br>
-The factory original connector is from [JAE Electronics](https://www.jae.com/en/) reference IL-AG5-30P-D3L2. Sold on [Digikey here](https://www.digikey.be/nl/products/detail/jae-electronics/IL-AG5-30P-D3L2/2139208?utm_adgroup=&utm_source=google&utm_medium=cpc&utm_campaign=PMax%20Shopping_Product_Low%20ROAS&utm_term=&productid=2139208&utm_content=&utm_id=go_cmp-20168770009_adg-_ad-__dev-c_ext-_prd-2139208_sig-CjwKCAjwkuqvBhAQEiwA65XxQHTc6jDLUBDygFr_Gs4nBCQ2KNAesLn2Z5uk9QtMCugS-1A0YT0gYhoCoyIQAvD_BwE&gad_source=1&gclid=CjwKCAjwkuqvBhAQEiwA65XxQHTc6jDLUBDygFr_Gs4nBCQ2KNAesLn2Z5uk9QtMCugS-1A0YT0gYhoCoyIQAvD_BwE).
+The factory original connector is from [JAE Electronics](https://www.jae.com/en/) reference IL-AG5-30P-D3L2. Sold on [Digikey here](https://www.digikey.be/nl/products/detail/jae-electronics/IL-AG5-30P-D3L2/2139208).
 
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
