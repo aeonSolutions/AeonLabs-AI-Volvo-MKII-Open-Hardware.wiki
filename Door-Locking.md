@@ -36,6 +36,10 @@ The factory original connector is from [JAE Electronics](https://www.jae.com/en/
 
 For power delivery and power operations, I've selected the 5557 wire terminal. This connector is sold on AliExpress [here](https://s.click.aliexpress.com/e/_DDwKSJN).
 
+**Component Requirements**:<br>
+- IL-AG5-30S-D3C1 sold on [DigiKey here](https://www.digikey.be/en/products/category/rectangular-connectors/2027?s=N4IgTCBcDaIJIBkC0BBA4gViQZgAwGUkARbAYQEYQBdAXyA)
+
+
 <br>
 
 **Open Hardware Electronics** <br>
@@ -46,7 +50,7 @@ The KiCad footprint for this open hardware electronics can be found [here](https
 <sup>Figure 3 - Current state of PCB design for the door locking module </sup>
 </p>
 
-Liked any of my PCB KiCad Designs? Help and Support my open work by becoming a GitHub sponsor. Starts with only $1 / 1€.
+Did you like any of my PCB KiCad Designs? Help and Support my open work by becoming a GitHub sponsor. Starts with only $1 / 1€.
 
 <p align="center">
     <a href="">
