@@ -41,6 +41,20 @@ Last update 15-03-2024
 </p>
 <br>
 
+**OEM Connectors** <br>
+The factory original connector is from [JAE Electronics](https://www.jae.com/en/) reference IL-AG5-7P-S3L2. Sold on [Digikey here](https://www.digikey.com/en/products/detail/jae-electronics/IL-AG5-7P-S3L2/2139213?s=N4IgTCBcDaIAQEkAyBaAggcQKwoOwAUUBlAZiQgF0BfIA).
+
+<p align="center">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-7P-S3L2.jpeg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-7S-S3C1.jpeg">
+ <br>
+<sup>Figure 4 - Connector for the Immobilizer </sup>
+
+</p>
+
+**Components Requirements**: <br>
+- Female connector IL-AG5-7S-S3C1 sold on [DigiKey here](https://www.digikey.com/en/products/detail/jae-electronics/IL-AG5-7S-S3C1/2044118)
+
 ### Compatibility
 
 <p align="center">
