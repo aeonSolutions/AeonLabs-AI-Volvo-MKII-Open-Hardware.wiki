@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 06-02-2024
+Last change 20-03-2024
 </div>
 
 # Instruments Cluster
@@ -17,12 +17,15 @@ Last change 06-02-2024
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner's VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms, this means, that in the event of theft, to make a specific open hardware work on another vehicle, will require the replacement of the main microcontroller processing unit without the need for specialized tools and equipment.  More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)".
 
 **OEM Connectors** <br>
-&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one one connector to solder and do PCB assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
-I've selected an OEM connector for this open instruments cluster electronics being designed and prototyped. This connector is sold on AliExpress [here](https://s.click.aliexpress.com/e/_DdkxigN).
+The factory original connector is from [JAE Electronics](https://www.jae.com/en/) reference IL-AG5-14P-D3T2. Sold on [Digikey here](https://www.digikey.be/en/products/detail/jae-electronics/IL-AG5-14P-D3T2-A/18996201?s=N4IgTCBcDaIJIBkC0BBA4gViQRgCwAUkARAZgBUIBdAXyA).
 
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-16S-D3C1.png">
 </p>
+
+**Component requiements**:<br>
+- IL-AG5-14S-D3C1-A sold on [DigiKey here](https://www.digikey.be/en/products/detail/jae-electronics/IL-AG5-14S-D3C1-A/1969236?s=N4IgTCBcDaIJIBkC0BBA4gViQRgCwGUkARAZgGFsQBdAXyA)
+
 
 **Open Hardware Electronics** <br>
 The KiCad footprint for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). This footprint was carefully measured and It has the exact measurements and dimensions as the ones found on models from 2000 and 2004. If you like it and use it on your own hardware designs please support this project, [click here](https://github.com/sponsors/aeonSolutions) to learn how. Thank you 🙏. 
