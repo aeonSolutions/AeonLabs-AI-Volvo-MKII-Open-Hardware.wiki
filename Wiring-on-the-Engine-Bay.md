@@ -11,6 +11,9 @@ After removing all electrical wiring including CAN communication from a 2001 Vol
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_wiring_engine_bay.jpg">
+<br>
+<sup> Figure 1 - Photo with all wiring installed on the engine bay of a Volvo P2 (Petrol) with the Relay box, the ETM , the ECU and a few sensors connected </sup>
+
 </p>
 
 The first immediate conclusion was all high-power electrical wiring packed together with all other wires including sensors and CAN communications. This is well known to cause interference and even errors in both communications and also on sensor values measured by the ECU. In summary, the installation on the engine bay needs to change so high-power wires are installed apart from all other wiring to avoid unnecessary interference.   
