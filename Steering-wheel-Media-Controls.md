@@ -27,7 +27,9 @@ Last update 15-03-2024
 **Components Requirements**: <br>
 This hardware electronics uses mini-lock connectors from [Molex](https://www.molex.com) product family "[MINI-LOCK WIRE-TO-BOARD CONNECTOR SYSTEM](https://www.molex.com/en-us/products/connectors/wire-to-board-connectors/mini-lock-connectors)"
 - 4-pin board connector, Part Number: [533750410](https://www.molex.com/en-us/products/part-detail/533750410)
+- 4-pin female connector, Part Number: [511630400](https://www.molex.com/en-us/products/part-detail/511630400)
 - 9-pin board connector, Part Number: [533750910](https://www.molex.com/en-us/products/part-detail/533750910)
+- 9-pin female connector, Part Number: [511630900](https://www.molex.com/en-us/products/part-detail/511630900)
 
 <p align="center">
     <img width="20%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/molex_mini_lock_connector_4-pin.jpeg">
