@@ -22,12 +22,13 @@ If you like this project and want faster development, prototyping, and testing c
 <br>
 
 **OEM Connectors** <br>
-&nbsp; Since all wiring connectors are proprietary of Volvo, is impossible to buy one connector to solder and do PCB assembly. Nowadays there are a plethora of automotive OEM connectors sold on the internet, what is important is the connector to fit the existing Volvo enclosure housing for a particular electronics. <br>  
-I've selected an OEM connector for this open rear-view mirror electronics being designed and prototyped. This connector is sold on AliExpress [here]().
+The factory original connector is from [JAE Electronics](https://www.jae.com/en/) reference IL-AG5-22P-D3L2. Sold on [Digikey here](https://www.digikey.be/nl/products/detail/jae-electronics/IL-AG5-22P-D3L2/2139206?s=N4IgTCBcDaIJIBkC0BBA4gViWMAFJAIgMwIQC6AvkA).
 
 <p align="center">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector.jpg">
-   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/wiring_oem_right_angle_connector_2.jpg">
+   <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-22P-D3L2.jpeg">
+ <br>
+<sup>Figure 2 - Connector for the rear view mirror </sup>
+
 </p>
 
 ### Compatibility
