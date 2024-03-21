@@ -12,7 +12,7 @@ Last update 21-03-2024
 <p align="center">
     <img width="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_indicator_right_side_top.jpg">
     <img width="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_indicator_right_side_bottom.jpg">
-   <br> <sup> Figure 1 - Steering wheel hardware electronics for Volvo P2 without an angle sensor (1998-2009)</sup>
+   <br> <sup> Figure 1 - PCB for the right-side indicator on the steering wheel (1998-2009)</sup>
 </p>
 
 ## Hardware Electronics <sup>factory direct replacement </sup>
