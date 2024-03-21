@@ -140,7 +140,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong> 🆕 Communications and Localization </strong> <br>
+<details><summary> <strong> 🆕 Wiring, Communications and Localization </strong> <br>
 <sup> next: fabrication</sup>
 </summary>
 
