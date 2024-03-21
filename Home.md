@@ -174,7 +174,11 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> not started </sup>
 </summary>
 
-- ⌛ [Steering wheel indicators and no angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-indicators-(no-angle-sensor))
+- Steering wheel (no angle sensor)
+  - ⌛ [Steering wheel module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-indicators-(no-angle-sensor))
+  - 🟡 [right-side indicator](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/right‐side-indicator)
+  - ⌛ [left-side indicator](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Left‐side-indicator)
+
 - ⌛ [Steering Wheel indicators with angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
 - ⌛ [Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 - ⌛ [Media controls](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Media-Controls)
