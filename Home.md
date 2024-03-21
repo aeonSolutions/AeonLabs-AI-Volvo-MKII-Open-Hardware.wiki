@@ -22,7 +22,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 20-03-2024
+Last update 21-03-2024
 </div>
 
 <div align="justify">
@@ -131,7 +131,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong> 🆕 Electronics Management System </strong> <br>
+<details><summary> <strong> Electronics Management System </strong> <br>
 <sup> not started</sup>
 </summary>
 
@@ -140,7 +140,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong> 🆕 Wiring, Communications and Localization </strong> <br>
+<details><summary> <strong> Wiring, Communications and Localization </strong> <br>
 <sup> next: fabrication</sup>
 </summary>
 
@@ -170,7 +170,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong> Steering Wheel</strong> <br>
+<details><summary> <strong> 🆕 Steering Wheel</strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -243,7 +243,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong>  🆕 Security to Theft  </strong> <br>
+<details><summary> <strong> Security to Theft  </strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -256,7 +256,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 ## 🔸 Autonomous Driving Capabilities
 
-### 🆕 SAE Level 1: Driver Assistance
+### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 - ⌛ [Steering Wheel angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
 
