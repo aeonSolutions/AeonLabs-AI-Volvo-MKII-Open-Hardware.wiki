@@ -10,8 +10,8 @@ Last update 21-03-2024
 <br>
 
 <p align="center">
-    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_sterring_wheel_no_angle_sensor_botom.jpg">
-    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_sterring_wheel_no_angle_sensor_top.jpg">
+    <img width="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_indicator_right_side_top.jpg">
+    <img width="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_indicator_right_side_bottom.jpg">
    <br> <sup> Figure 1 - Steering wheel hardware electronics for Volvo P2 without an angle sensor (1998-2009)</sup>
 </p>
 
