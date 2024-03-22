@@ -1,3 +1,56 @@
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>   [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)  >>  Rear Electronic Module (REM)
+
+<div align="justify">
+
+<div align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+Last update 22-03-2024
+</div>
 
 
 # Rear Electronic Module (REM)
+
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_all_connected.jpg">
+<br>
+<sup> Figure 1 -  Rear Electronic Module (REM) with all wires and relays connected</sup>
+</p>
+
+<br>
+
+## Hardware Electronics
+![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
+
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_front.jpg">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_back.jpg">
+<br>
+<sup> Figure 2 - Factory Original Rear Electronic Module (REM)</sup>
+</p>
+
+
+# Plastic Enclosure
+
+<p align="center">
+<img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_enclosure_front.jpg">
+<img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_enclosure_back.jpg">
+<br>
+<sup> Figure 3 - Factory Original Plastic Enclosure for the Rear Electronic Module (REM)</sup>
+</p>
+
+<br>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
+
+</div>
+
+</div>
