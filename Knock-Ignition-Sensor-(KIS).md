@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 15-02-2024
+Last update 22-03-2024
 </div>
 
 # Knock Ignition Sensor (KIS)
@@ -12,5 +12,21 @@ The knock sensor is a +5V 2-wire piezoelectric unit, where the concussion of ign
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/knock_ignition_sensor.png">
 </p>
+
+### Connector Pinout
+|  PIN  | Function  | Wire colors  |
+|-------|-----------|--------------|
+|   1   |           |  brown       |
+|   2   |           |  brown       |
+
+<sup> PIN from left to right </sup>
+
+|  PIN  | Function  | Wire colors              |
+|-------|-----------|--------------------------|
+|   1   |           |  yellow w/ black stripe  |
+|   2   |           |  black                   |
+
+<sup> PIN from left to right </sup>
+
 
 </div>
