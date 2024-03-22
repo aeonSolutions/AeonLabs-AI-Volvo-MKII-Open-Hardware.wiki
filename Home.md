@@ -22,7 +22,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 21-03-2024
+Last update 22-03-2024
 </div>
 
 <div align="justify">
@@ -120,7 +120,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
 - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 - ✓ 🟢 [Fuse & Relay Box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-and-Relay-Box-‐-Engine)
-- ✓ 🟢 [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)
+- ✓ 🟢 🆕 [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)
 
 </details>
 
