@@ -13,6 +13,8 @@ This is a PCB made to fit the temperature gauge in the instrument cluster to rep
 
 <p align="center">
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/temp_gauge_led.png">
+<br>
+<sup> Figure 1 -  3D rendering of the PCB addon </sup>
 </p>
 
 ### Pre Sale now available
