@@ -25,10 +25,10 @@ Last update 22-03-2024
 - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 - ✓ 🟢 [HVAC Pressure Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/HVAC-Pressure-Switch)
 - ? 3 wire sensor
-- 1 wire red / alternator
-- 1 wire black
+- 1 wire red  w/ white stripe 
+- 1 wire green w/ red stripe / alternator
+- 1 wire light gay
 - 1 wire brown
-- 1 wire green w/ red
 - 1 wire radiator fan / purple 
 
 </div>
