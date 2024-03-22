@@ -8,7 +8,7 @@ Last update 22-03-2024
 </div>
 
 # Air Charge Temperature Sensor
-<sup> Part number: [9445153](https://usparts.volvocars.com/p/Volvo__S60/Air-Charge-Temperature-Sensor/42793581/9445153.html)</sup>
+<sup> Part number: [9445153](https://usparts.volvocars.com/p/Volvo__S60/Air-Charge-Temperature-Sensor/42793581/9445153.html)</sup> <br>
 A failed intake air temperature Sensor or air charge sensor will often have no noticeable symptoms beyond a check engine light, but it does cause your Volvo S60 to operate inefficiently and produce higher emissions.
 
 <p align="center">
