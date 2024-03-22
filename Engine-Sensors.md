@@ -29,5 +29,6 @@ Last update 22-03-2024
 - 1 wire black
 - 1 wire brown
 - 1 wire green w/ red
+- 1 wire radiator fan / purple 
 
 </div>
