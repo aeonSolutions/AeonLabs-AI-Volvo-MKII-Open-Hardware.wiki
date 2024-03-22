@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>   Communications Network >>  Rear Electronic Module (REM)
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>   Electronics Management System >>  Rear Electronic Module (REM)
 
 <div align="justify">
 
