@@ -43,7 +43,7 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 
 <p align="center">
   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
-<sup>Figure 3 - Current state of PCB design for the OPEN ECU </sup>
+<sup>Figure 3 - 3D rendering of the current state of PCB design for the OPEN ECU </sup>
 </p>
 
 <p align="center">
