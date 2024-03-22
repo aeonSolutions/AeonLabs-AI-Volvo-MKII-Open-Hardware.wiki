@@ -41,7 +41,7 @@ The hardware electronic being designed and prototyped is for a direct replacemen
 <p align="center">
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutcg_lidar_sensor_pcb_front.png"> 
    <img height="150px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_clutcg_lidar_sensor_pcb_back.png"> <br>
-<sup> Figure 3 - The replacement LIDAR Sensor</sup>
+<sup> Figure 3 - 3D rendering of the hardware electronics with the improved LIDAR Sensor</sup>
 </p>
 
 <p align="center">
