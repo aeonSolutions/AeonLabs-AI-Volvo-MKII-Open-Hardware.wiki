@@ -13,34 +13,24 @@ Last change 22-03-2024
 <br />
 
 ## Bosch ETM
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png"> <br>
+<sup> Figure 1 -  Bosch ETM </sup>
+</p>
+
 **Open Hardware Electronics (OHE)** <br>
   - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 ## Magneti Marelli ETM
 <p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-etm.jpg">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-etm.jpg">
  <br>
-<sup> To the left is a Magneti Marelli ETM. To the right a Bosch ETM </sup>
+<sup> Figure 2 -  Magneti Marelli ETM. To the right a Bosch ETM </sup>
 </p>
 
-### Connector pinout
-| PIN   | Function   |   Wire colors           |
-|-------|------------|-------------------------|
-| Row 1 |            |                         |
-|  1    |            | blue w/ red stripe      |
-|  2    |            | green w/ yellow stripe  |
-|  3    |            | white                   |
-| Row 2 |            |                         |
-|  4    |            | green                   |
-|  5    |            | brown                   |
-|  6    |            | green w/ black stripe   |
-
-
-<br>
-
 **Open Hardware Electronics (OHE)** <br>
-(soon!)
+- [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM)
 
 <br>
 
