@@ -22,7 +22,7 @@ Last update 21-03-2024
     <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_right_side_indicator_pcb_top.png">
 <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_right_side_indicator_pcb_botom.png">
 <br>
-<sup> Figure 2 - Current status of the PCB design</sup>
+<sup> Figure 2 - 3D rendering of the current status of the PCB design</sup>
 </p>
 
 
