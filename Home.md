@@ -117,11 +117,11 @@ The first milestone to achieve for this open hardware electronics project is to 
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct replacement & factory compatible)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct factory replacement plus CAN connectivity)
   - ⌛ 🆕[Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
-- ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
-- ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
+
 - ✓ 🟢 [Fuse & Relay Box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-and-Relay-Box-‐-Engine)
 - ✓ 🟢 🆕 [Engine Bay Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)
-
+  - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
+  - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 </details>
 
 <details><summary> <strong> Transmission Management System </strong> <br>
