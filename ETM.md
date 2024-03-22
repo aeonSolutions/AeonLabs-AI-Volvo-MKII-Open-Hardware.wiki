@@ -19,7 +19,7 @@ Last change 22-03-2024
 </p>
 
 **Open Hardware Electronics (OHE)** <br>
-  - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
+  - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) 
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 ## Magneti Marelli ETM
