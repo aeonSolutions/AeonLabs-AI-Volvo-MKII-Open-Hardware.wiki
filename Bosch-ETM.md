@@ -35,7 +35,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
   
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
-   <br> <sup>open hardware electronics for the Bosch ETM</sup>
+   <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM</sup>
 </p>
 
 
@@ -56,7 +56,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_can_pcb.png">
-   <br> <sup>open hardware electronics for the Bosch ETM</sup>
+   <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM</sup>
 </p>
 
 #### Development Status
