@@ -1,5 +1,0 @@
-
-
-#Air Conditioner Sensor
-
-</div>
