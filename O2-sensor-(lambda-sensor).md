@@ -8,14 +8,43 @@ Last update 15-02-2024
 </div>
 
 # O2 sensor (lambda sensor)
-<sup>mandatory, minimum 1 , recommended 2<sup>
+<sup>mandatory, minimum 1, recommended 2<sup>
 
 How 5-Wire Sensors Work: https://wbo2.com/lsu/lsuworks.htm <br>
 Wideband lambda sensor control shield for Arduino: https://controlduino.com/lambda-shield-01s00v00/
 
 <p align="center">
    <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_catalist_sensor_signal.png"> <br>
-   Sensor wave form output
+   Sensor waveform output
 </p>
 
+## After the catalytic converter
+
+### Connector pinout
+
+| PIN | Function |                  |
+|-----|----------|------------------|
+|  1  |          |  Black           |
+|  2  |          |  Light gray      |
+|  3  |          |  Green           |
+|  4  |          |  Green w/ brown  |
+
+<sup> PIN from left to right</sup>
+
+## Before the catalytic converter
+
+### Connector Pinout
+
+|   PIN   | Function |                  |
+|---------|----------|------------------|
+|  ROW 1  |          |                  |
+|  1      |          | green w/ black   |
+|  2      |          | green w/ brown   |
+|  3      |          | yellow           |
+|  ROW 2  |          |                  |
+|  4      |          |  blue w/ black   |
+|  5      |          |  white           |
+|  6      |          |  green w/ red    |
+
+<sup> PIN from left to right</sup>
 </div>
