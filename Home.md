@@ -123,7 +123,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 </details>
 
 <details><summary> <strong> Transmission Management System </strong> <br>
-<sup>Next: fabrication</sup>
+<sup>not started</sup>
 </summary>
 
 - [Gear Indicator for Manual Transmission using Hall Sensors](https://github.com/upiir/arduino_gear_indicator) by [Upir](https://github.com/upiir)
