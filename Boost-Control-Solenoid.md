@@ -20,7 +20,7 @@ Last update 22-03-2024
 
 | PIN | Function  | Wire colors                   |
 |-----|-----------|-------------------------------|
-|  1  |           |   green w/ light gray stripe  |
+|  1  |           |   green                       |
 |  2  |           |   white                       |
 
 <sup> from left to right</sup>
@@ -30,7 +30,7 @@ Last update 22-03-2024
 | PIN | Function  | Wire colors                   |
 |-----|-----------|-------------------------------|
 |  1  |           |   green                       |
-|  2  |           |   green w/ light gray stripe  |
+|  2  |           |   green w/ black stripe       |
 
 <sup> from left to right</sup>
 
