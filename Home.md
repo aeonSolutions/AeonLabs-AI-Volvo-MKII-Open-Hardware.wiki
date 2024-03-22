@@ -113,9 +113,9 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 - Electronic Control Module
   - ✓ 🟡 [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
-- Electronic Throttle control module (ETM)
-  - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (direct replacement & factory compatible)
-  - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (direct factory replacement plus CAN connectivity)
+- [Electronic Throttle control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (ETM)
+  - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct replacement & factory compatible)
+  - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct factory replacement plus CAN connectivity)
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
 - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
 - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
