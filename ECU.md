@@ -103,7 +103,7 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
   - [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 - [Clutch Starter Safety Switch. Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor)
-- [Knock Ignition Sensor (KIS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Knock-Ignition-Sensor-(KIS))
+- 2x [Knock Ignition Sensor (KIS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Knock-Ignition-Sensor-(KIS))
 - [Accelerator Pedal Position Sensor. Accelerator Pedal Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control)
 - 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
 - [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
