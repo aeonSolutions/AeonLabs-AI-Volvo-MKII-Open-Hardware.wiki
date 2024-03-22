@@ -87,11 +87,11 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 
 <br>
 
-### Injection and Ignition
+## Injection and Ignition
 - [Ignition Coils](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Ignition)
 - [Injection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Injection)
 
-### Engine Sensors
+## Engine Sensors
 To see the full list of sensors installed on the engine bay, click [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors).
 
 ## 🆕 Engine Valves & Relays
@@ -103,7 +103,7 @@ To see the full list of sensors installed on the engine bay, click [here](https:
 
 <br>
 
-### 🆕 Functionalities scheduled to be implemented
+## 🆕 Functionalities scheduled to be implemented
 
 - CAN FD BUS
   - [TJA1145](https://www.nxp.com/docs/en/data-sheet/TJA1145.pdf) High-speed CAN transceiver for partial networking
