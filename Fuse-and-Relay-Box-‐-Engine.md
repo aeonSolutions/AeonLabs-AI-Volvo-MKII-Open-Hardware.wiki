@@ -17,8 +17,28 @@ The fuse & relay box on the engine compartment serves only the purpose of overcu
    <br> <sup> Figure 1 - Volvo P2 Fuse & Relay Box on the Engine Bay (1998-2009)</sup>
 </p>
 
+### Connectors pinouts
 
-Box pinout, relays function, and fuses will be added soon. Come back later. 
+**Top right connector**: 
+
+| PIN    |   Function                                 |  Wire colors                 |
+|--------|--------------------------------------------|------------------------------|
+| pin 1  |   ETM DC Motor                             |  Green w/ black stripe       |
+| pin 2  |   PWR 5x Injectors                         |  Green                       |
+| pin 3  |   Valves: VVT, Turbo, Vacuum 1, Vacuum 2   |  Green w/ light gray stripe  |
+| pin 4  |      #                                     |  #                           |
+| pin 5  |   PWR 5x Ignition Coils                    |  Green w/ white stripe       |
+| pin 6  |   GND: Engine Bloc                         |  light gray                  |
+| pin 7  |   PWR: Heater 2x Lambda sensors            |  Green w/ brown stripe       |
+| pin 8  |   PWR: Alternator                          |  Green w/ red stripe         |
+| pin 9  |      #                                     |  #                           |
+| pin 10 |      #                                     |  #                           |
+| pin 11 |      #                                     |  #                           |
+| pin 12 |   PWR: ?Engine Bloc                        |  Red w/ white stripe         |
+| pin 13 |      #                                     |  #                           |
+| pin 14 |      #                                     |  #                           |
+
+more pinout, relay functions, and fuses will be added soon. Come back later. 
 
 <br>
 
