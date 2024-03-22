@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>   [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)  >>  Manifold Absolute Pressure (MAP) Sensor
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>   [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)  >>  HVAC Pressure Switch
 
 <div align="justify">
 
