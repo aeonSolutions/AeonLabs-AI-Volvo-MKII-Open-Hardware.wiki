@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  [ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU)  >>  Accelerator Pedal Position Sensor. Accelerator Pedal Control
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  [Engine Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)  >>  Accelerator Pedal Position Sensor. Accelerator Pedal Control
 
 <div align="justify">
 
@@ -9,7 +9,7 @@ Last update 15-02-2024
 
 # Accelerator Pedal Position Sensor. Accelerator Pedal Control
 <sup> Typical Part number [31358693](https://usparts.volvocars.com/p/Volvo__S60/Accelerator-Pedal-Sensor/49477165/31358693.html) </sup> <br>
- A sensor used to measure pedal position in a electrically driven "Drive By Wire" throttle body vehicle. This is a +5V DC 6-pin resistive sensor.
+ A sensor used to measure pedal position in an electrically driven "Drive By Wire" throttle body vehicle. This is a +5V DC 6-pin resistive sensor.
 Pinout (from left to right:
 
 1. Sensor output (sub)
