@@ -9,6 +9,7 @@ Last update 22-03-2024
 
 
 # Rear Electronic Module (REM)
+The Rear Electronics Module (REM) has the relays and fuses for the cargo compartment and also for the rear backlights. 
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_all_connected.jpg">
