@@ -35,6 +35,7 @@ This is the Rear Electronics Module (REM) for models from 1998 to 2004. This mod
 <sup> Figure 3 - Current work status on the design of the REM hardware Electronics </sup>
 </p>
 
+The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). REM pinout, relays function, and fuses will be added soon. Come back later.
 # Plastic Enclosure
 
 <p align="center">
