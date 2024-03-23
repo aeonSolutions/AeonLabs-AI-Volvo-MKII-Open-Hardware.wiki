@@ -10,7 +10,7 @@ Last update 23-03-2024
 <br>
 
 # Hardware Electronics 
-**Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+⌛ **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <p align="center">
    <img height="400px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_CEM_pcb_layout.png">
