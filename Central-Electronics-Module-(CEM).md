@@ -9,7 +9,7 @@ Last update 15-03-2024
 
 <br>
 
-### Hardware Electronics 
+# Hardware Electronics 
 **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
 
 <p align="center">
@@ -18,7 +18,7 @@ Last update 15-03-2024
 <sup> Figure 1 - Current work status on the design of the CEM hardware Electronics </sup>
 </p>
 
-CEM pinout, relays function, and fuses will be added soon. Come back later.
+The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). CEM pinout, relays function, and fuses will be added soon. Come back later.
 
 <br>
 
