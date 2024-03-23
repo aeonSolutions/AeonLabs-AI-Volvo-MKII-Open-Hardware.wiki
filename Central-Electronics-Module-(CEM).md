@@ -9,7 +9,14 @@ Last update 15-03-2024
 
 <br>
 
+### Hardware Electronics 
 **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+
+<p align="center">
+   <img height="400px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_CEM_pcb_layout.png">
+<br>
+<sup> Figure 1 - Current work status on the design of the CEM hardware Electronics </sup>
+</p>
 
 CEM pinout, relays function, and fuses will be added soon. Come back later.
 
