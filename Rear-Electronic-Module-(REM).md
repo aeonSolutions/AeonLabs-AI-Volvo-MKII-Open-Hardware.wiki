@@ -29,6 +29,11 @@ This is the Rear Electronics Module (REM) for models from 1998 to 2004. This mod
 <sup> Figure 2 - Factory Original Rear Electronic Module (REM)</sup>
 </p>
 
+<p align="center">
+   <img height="400px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_pcb_layout.png">
+<br>
+<sup> Figure 3 - Current work status on the design of the REM hardware Electronics </sup>
+</p>
 
 # Plastic Enclosure
 
