@@ -9,7 +9,7 @@ Last update 25-03-2024
 
 <br>
 
-**Status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
+**Status:**<sup> PCB Design>></sup> PCB Fabrication <sup>>> Component Assembly >> Testing</sup> <br>
 &nbsp; This revision has now the status of "design completed" meaning the hardware electronics is now ready for fabrication and testing. However, there are a few upgrades that need to be made before it can be a "Volvo P2 compatible ECU". Upgrades include better [hashtag#CANBUS](https://www.linkedin.com/feed/hashtag/?keywords=canbus&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7178036814606139392) connectivity (FD) and also 4 more sense channels. And that's it! Any comments and suggestions for improvements on the current release of the kiCad project files are greatly appreciated and welcome. <br>
 
 If you like this project and want faster development, prototyping, and testing consider a ~~donation of an ECU~~ to help speed up the design of new open hardware electronics, prototype, and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
