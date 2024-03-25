@@ -43,7 +43,7 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 &nbsp; **The KiCad Project files for the second revision (rev. 03-2024) of this open hardware electronics is now available!** Find it in the folder "[KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU)". This is a non-working and not tested hardware electronics and is intended only for those curious to see the design working happening. If you're not into KiCad, the circuit schematics in a PDF format can be found in the folder "[OPEN ECU Circuit Schematic](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/OPEN%20ECU%20Circuit%20Schematic)". The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). To view the full hardware specifications of this open hardware go [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/OPEN-ECU-Hardware-Specifications).
 
 <p align="center">
-  <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.png"> <br>
+  <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/OEM_ECU_pcb.jpg"> <br>
 <sup>Figure 3 - 3D rendering of the current state of PCB design for the OPEN ECU </sup>
 </p>
 
