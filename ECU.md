@@ -4,19 +4,20 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 24-03-2024
+Last update 25-03-2024
 </div>
 
 <br>
 
 **Status:**<sup> PCB Design>></sup> PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
-&nbsp; The current work-in-progress for revision 03-2024 is already available in the [KiCad OPEN ECU](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU) folder. This is an early development and therefore is not functional or working. Any comments and suggestions for improvements on the current release of the kiCad project files are greatly appreciated and welcome. <br>
-If you like this project and want faster development, prototyping, and testing consider a donation of an ECU to help speed up the design of new open hardware electronics, prototype, and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
+&nbsp; This revision has now the status of "design completed" meaning the hardware electronics is now ready for fabrication and testing. However, there are a few upgrades that need to be made before it can be a "Volvo P2 compatible ECU". Upgrades include better [hashtag#CANBUS](https://www.linkedin.com/feed/hashtag/?keywords=canbus&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7178036814606139392) connectivity (FD) and also 4 more sense channels. And that's it! Any comments and suggestions for improvements on the current release of the kiCad project files are greatly appreciated and welcome. <br>
+
+If you like this project and want faster development, prototyping, and testing consider a ~~donation of an ECU~~ to help speed up the design of new open hardware electronics, prototype, and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
 Thank you 🙏.
 
 #
 
-**[revision 03-2024](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU)** <br>
+**[revision 04-2024](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20OPEN%20ECU)** <br>
 &nbsp; The main EMS microcontroller is the [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processor running at 240MHz with 512Kb RAM and of 8MB PSRAM. This is the main MCU that is responsible for doing real-time engine management of a vehicle. This hardware revision will be made to fit engines with up to 12 cylinders with an option to run bi-fuel systems such as LPG, each with its own engine map configuration. This hardware revision is a totally new PCB design and a direct replacement of factory ECus found on P2 Volvos. Currently is being fabricated the first prototype boards for later testing. <br>
 
 View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-ECU).
