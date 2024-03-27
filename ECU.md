@@ -10,7 +10,8 @@ Last update 27-03-2024
 <br>
 
 **Status:**<sup> PCB Design>></sup> PCB Fabrication <sup>>> Component Assembly >> Testing</sup> <br>
-&nbsp; This revision has now the status of "design completed" meaning the hardware electronics is now ready for fabrication and testing. However, there are a few upgrades that need to be made before it can be a "Volvo P2 compatible ECU". Upgrades include better [hashtag#CANBUS](https://www.linkedin.com/feed/hashtag/?keywords=canbus&highlightedUpdateUrns=urn%3Ali%3Aactivity%3A7178036814606139392) connectivity (FD) and also 4 more sense channels. And that's it! Any comments and suggestions for improvements on the current release of the kiCad project files are greatly appreciated and welcome. <br>
+**It is now official revision 04-2024 is a "Volvo P2 compatible ECU"**. <br>
+&nbsp; This revision has now the status of "design completed" meaning the hardware electronics is now ready for fabrication and testing. Upgrades include CANBUS FD and 2x LSU 4.2/.9 O2. Any comments and suggestions for improvements on the current release of the kiCad project files are greatly appreciated and welcome. <br>
 
 If you like this project and want faster development, prototyping, and testing consider a ~~donation of an ECU~~ to help speed up the design of new open hardware electronics, prototype, and testing. Send me an email to mtpsilva@gmail.com to know more. Include in the subject "open electronics for Volvo p2". 
 Thank you 🙏.
@@ -110,12 +111,12 @@ To see the full list of sensors installed on the engine bay, click [here](https:
 
 ## 🆕 Functionalities scheduled to be implemented
 
-- CAN FD BUS
+- ✓ 🟢 CAN FD BUS (implemented on revision 04-2024)
   - [TJA1145](https://www.nxp.com/docs/en/data-sheet/TJA1145.pdf) High-speed CAN transceiver for partial networking
   - [MCP2557FD/8FD](https://ww1.microchip.com/downloads/en/DeviceDoc/20005533A.pdf) CAN FD Transceiver with Silent Mode
   - [MCP25xxFD](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP251XXFD-CAN-FD-Controller-Module-Family-Reference-Manual-20005678B.pdf) CAN FD Controller Module
 
-- [NOx Sensing](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor) 
+- ⌛ [NOx Sensing](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor) 
 
 
 #
