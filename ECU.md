@@ -54,6 +54,16 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
  <sup>Click to view the latest revision</sup>
 </p>
 
+### Summary of the Hardware Capabilities
+- Engine management powered by the ESP32 S3 microcontroller with a clock speed of 240MHz
+  - 512kb of RAM
+  - 8MB of flash storage
+- CANBUS FD network communications are managed by a dedicated microcontroller, the ESP32 C3 with a clock speed of 160MHz
+- Compatible with petrol engines up to 12 cylinders 
+- Compatible with bi-fuel engines up to 6 cylinders
+- Fully compatible with sensors found on P2 petrol engines ( it can connect a total of 16 sensors)
+- Fully compatible with all valves and switches found on P2 petrol engines ( it can connect a total of 7 relays/switches)  
+
 <br>
 
 <p align="center">
