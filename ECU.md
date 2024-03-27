@@ -63,6 +63,10 @@ This OPEN ECU is being partially sponsored by <br>
     <a href="https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/k-series-arm-cortex-m4/k6x-ethernet/kinetis-k64-120-mhz-256-kb-sram-microcontrollers-mcus-based-on-arm-cortex-m4-core:K64_120">
        <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/nxp_corp_logo.png">
     </a>
+    <a href="https://www.analog.com/en/products/ltm4644.html">
+       <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Analog_Devices_Logo.svg.png">
+    </a>
+
 </p>
 
 Did you like any of my PCB KiCad Designs? Help and Support my open work by becoming a GitHub sponsor. Starts with only $1 / 1€.
