@@ -24,7 +24,7 @@ The KiCad Project files for the second revision (rev. 03-2024) of this open hard
    <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_dual_band_antenna_pcb_render.png">
    <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_factory_replacement_gps_antenna_pcb.jpg">
 
-   <br> <sup> Figure 2 - 3D rendering of the Factory Direct Replacement PCB for the Dual Band Antenna (1998-2009)</sup>
+   <br> <sup> Figure 2 - 3D rendering of the Factory Direct Replacement PCB for the Dual Band Antenna (1998-2009) (left side) and the actual PCB ready to be installed (right side)</sup>
 </p>
 
 <p align="center">
