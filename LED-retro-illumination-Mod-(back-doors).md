@@ -12,8 +12,8 @@ Last change 29-02-2024
 This is a PCB made to fit the window switch on the back doors to replace the traditional filament bulb with LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2009.
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on.jpg">
-<img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on_dissassembled.jpg">
+  <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on.jpg">
+<img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on_dissassembled.jpg">
 <br>
 <sup> Figure 1 - 3D rendering of the PCB add-on (left) and the PCB next to the door's switch (right)</sup>
 </p>
