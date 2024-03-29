@@ -26,7 +26,7 @@ The gauge dials are being sold as a kit, meaning, the buyer will have to do sold
 <sup> Figure 2 - the PCB installed on the back of the Temperature Gauge</sup>
 </p>
 
-To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/dual-band-gps-antenna-eu-for-volvo-p2-cars/). <br>
+To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/instruments-cluster-led-upgrade-kit-for-volvo-p2/). <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520.
 Thank you 🙏.
 
