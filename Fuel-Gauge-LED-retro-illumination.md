@@ -42,7 +42,7 @@ To buy the LEDs compatible with the factory hardware electronics I recommend the
 <p align="center">
 <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_led_upgrade2.jpg">
 <br>
-<sup> Figure 4 -  An Instruments Cluster with RGB LED upgrde</sup>
+<sup> Figure 4 -  An Instruments Cluster with RGB LED upgrade </sup>
 </p>
 
 <br>
