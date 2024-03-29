@@ -36,7 +36,7 @@ The KiCad Project files for the second revision (rev. 03-2024) of this open hard
 ### ON Sale Now
 This dual-band antenna is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
 
-To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/back-doors-led-upgrade-for-volvo-p2-models/). <br>
+To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/dual-band-gps-antenna-eu-for-volvo-p2-cars/). <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520.
 Thank you 🙏.
 
