@@ -12,7 +12,7 @@ Last update 29-03-2024
 <p align="center">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_factory_replacement_gps_antenna_pcb_installed.jpg">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_communications_module_bottom.jpg">
-   <br> <sup> Figure 1 - Volvo P2 Communications (1998-2009)</sup>
+   <br> <sup> Figure 1 - Volvo P2 Factory Original GPS Dual Band Antenna (EU) (1998-2009)</sup>
 </p>
 
 ## Hardware Electronics <sup>factory direct replacement </sup>
