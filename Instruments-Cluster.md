@@ -43,13 +43,23 @@ To retrofit an R Style Instruments Cluster with the blue dial gauges you will ne
 - The 4x LED retro Illumination add-ons below  (models up to 2004)
 
 ### LED retro Illumination 
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing</sup> >> ON SALE NOW! <br>
 <sup>  (models up to 2004) </sup> <br>
+
+
 PCBs made to fit each gauge in the instrument cluster for LED retro illumination.
 
   - [Fuel Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
   - [Temperature Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
   - [Engine RPM Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
   - [Speed Gauge LED retro illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
+
+<p align="center">
+<img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_led_upgrade2.jpg">
+<img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_led_upgrade6.jpg">
+<br>
+<sup> Figure 4 -  An Instruments Cluster with RGB LED upgrade </sup>
+</p>
 
 To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). Alternatively on [Swedespeed.com](https://www.swedespeed.com/threads/r-design-retro-fit-gauges.405561/) for models from 2005 and above.  
 
@@ -62,6 +72,7 @@ To replace the factory Volvo Instruments Cluster with the OPEN Instruments Clust
 To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). 
 
 ### LED retro illumination with LCD TFT Color Display
+
  - [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
  - [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
 
