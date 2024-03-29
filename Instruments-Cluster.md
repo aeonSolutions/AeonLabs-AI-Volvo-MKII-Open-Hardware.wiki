@@ -63,6 +63,11 @@ PCBs made to fit each gauge in the instrument cluster for LED retro illumination
 
 To read detailed instructions in tutorial format go to [Hackster.IO]() (soon!). Alternatively on [Swedespeed.com](https://www.swedespeed.com/threads/r-design-retro-fit-gauges.405561/) for models from 2005 and above.  
 
+The gauge dials are being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's dashboard dials. Don't forget to view the LED add-on for the [rear back doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors)).  
+
+To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/instruments-cluster-led-upgrade-kit-for-volvo-p2/). <br>
+For technical support during installation send me a message on WhatsApp +32 471 632 520.
+Thank you 🙏.
 <br>
 
 # How to Retrofit the OPEN Instruments Cluster
