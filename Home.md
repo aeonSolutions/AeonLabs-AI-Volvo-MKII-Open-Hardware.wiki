@@ -22,7 +22,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 22-03-2024
+Last update 29-03-2024
 </div>
 
 <div align="justify">
@@ -149,8 +149,8 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> next: fabrication</sup>
 </summary>
 
-- ✓ 🟢 [dual-band antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics-factory-direct-replacement-)
-- ⌛ [Communiations Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module#hardware-electronics--)
+- ✓ 🟢 [dual-band antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Dual-Band-GPS-antenna-(EU)) (EU)
+- ⌛ [Communiations Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Communications-Module)
   - GSM LTE
   - GPS / Baidu / Galileu
   - WIFI
