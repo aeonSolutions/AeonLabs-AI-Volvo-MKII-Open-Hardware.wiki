@@ -10,33 +10,10 @@ Last update 15-03-2024
 <br>
 
 <p align="center">
-    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_communications_module_top.jpg">
+    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_communications_module_factory_dual_band_antenna.jpg">
     <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_communications_module_bottom.jpg">
-   <br> <sup> Figure 1 - Volvo P2 Communications (1998-2009)</sup>
+   <br> <sup> Figure 1 - Volvo P2 Factory Original GPS antenna for the EU (1998-2009)</sup>
 </p>
-
-## Hardware Electronics <sup>factory direct replacement </sup>
-![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png)  **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> >> Fully Working <br>
-
-The KiCad Project files for the second revision (rev. 03-2024) of this open hardware electronics is now available! Find it in the folder "[KiCad Dual Band Antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Dual%20Band%20Antenna)".
-
-<p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_dual_band_antenna_pcb_render.png">
-   <br> <sup> Figure 2 - 3D rendering of the Factory Direct Replacement PCB for the Dual Band Antenna (1998-2009)</sup>
-</p>
-
-<p align="center">
-<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/dual_band_antenna/">Interactive view of the PCB Layout</a> </strong> 
- <br>
- <sup>Click to view the latest revision</sup>
-</p>
-
-**Pre Sale now available** <br>
-This dual-band antenna is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
-
-To order and buy send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
-
-<br>
 
 ## Hardware Electronics <sup> </sup>
 **Status:** not started >> <sup> PCB Design >>  PCB fabrication <sup>>> Component assembly >> Testing</sup> <br>
