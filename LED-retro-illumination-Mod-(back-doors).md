@@ -29,7 +29,7 @@ This is a PCB made to fit the window switch on the back doors to replace the tra
 ### On Sale Now
 This PCB add-on is being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's Volvo back doors. Don't forget to view the LED add-on for the [instruments cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster).  
 
-To order and buy, go to my [store on Tindie.com](https://www.tindie.com/stores/aeonlabs/). Available in different LED colors for your car. <br>
+To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/back-doors-led-upgrade-for-volvo-p2-models/). Available in different LED colors for your car. <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520. <br>
 Thank you 🙏.
 
