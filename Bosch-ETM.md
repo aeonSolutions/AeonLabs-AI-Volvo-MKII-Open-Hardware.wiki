@@ -9,7 +9,7 @@ Last change 30-03-2024
 [Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
 
 Anyone, living in Europe, and available to ~~donate an ETM  throttle body~~ send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
-Now, I have one for testing thank you 🙏🏻.
+Now, I have one for testing. Thank you 🙏🏻.
 
 #
 
