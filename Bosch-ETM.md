@@ -30,7 +30,7 @@ Now, I have one for testing. Thank you 🙏🏻.
 </p>
 
 ### Open Hardware Electronics (OHE)
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly </sup> >> Testing <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly </sup> >> Testing <br>
 This OHE is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs. It has the simplest electronics and it uses 2 hall sensors that output a PWM analog +5V DC signal. This means is compatible with any open-source ECU such as [Speeduino](https://speeduino.com/home/where-to-buy) and many others. Before running requires programming from the PROG connector to match the sensor specifications of the vehicle that is going to be installed. You can find more info about the programming device [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer) (soon!).
   
 <p align="center">
