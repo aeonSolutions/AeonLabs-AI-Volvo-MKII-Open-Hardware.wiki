@@ -17,7 +17,7 @@ Now, I have one for testing. Thank you 🙏🏻.
 
 <p align="center">
    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png"> <br>
-<sup> Figure 1 -  Bosch ETM </sup>
+<sup> Figure 1 -  Factory Original Bosch ETM </sup>
 </p>
 
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner's VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms, this means, that in the event of theft, to make a specific open hardware work on another vehicle, it will require the replacement of the main microcontroller processing unit without the need for specialized tools and equipment. More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)". <br>
@@ -26,7 +26,7 @@ Now, I have one for testing. Thank you 🙏🏻.
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/bosch_etm_pcb_removal.jpg">
-   <br> <sup>hardware electronics removed from the plastic enclosure</sup>
+   <br> <sup>hardware electronics removed from the plastic enclosure (factory original)</sup>
 </p>
 
 ### Open Hardware Electronics (OHE)
@@ -36,7 +36,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
 <p align="center">
    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
 <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic.jpg">
-   <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM</sup>
+   <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM (to the left); replacement PCB already installed on the Bosch ETM (to the right)</sup>
 </p>
 
 
@@ -52,7 +52,7 @@ This PCB is being sold fully assembled and programmed, ready to be installed on 
 <p align="center">
    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic_body.jpg">
 <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic_body3.jpg">
-   <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM</sup>
+   <br> <sup>Direct Replacement of the Hardware Electronics in a Factory Original Bosch ETM</sup>
 </p>
 
 <br>
