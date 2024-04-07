@@ -14,7 +14,7 @@ Last update 07-04-2024
 
 Unit | Designation
 -- | --
-ABS | ABS control module 4/16
+ABS | [ABS control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ABS-Control-Module) 4/16
 AUM | Radio 16/1
 CCM | [Climate Control Module]() CCM 3/112
 CEM | [Central Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)), CEM 4/56
