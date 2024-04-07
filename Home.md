@@ -175,8 +175,8 @@ The first milestone to achieve for this open hardware electronics project is to 
  
 - ✓ 🟢 🆕 [Relay Boxes Diagrams](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-Boxes-Diagrams)
   - Engine compartment Relay box
-  - Fuse panel in the passenger compartment at dashboard end on driver’s side
-  - Fuse box in the cargo compartment
+  - Relay box in the passenger compartment at dashboard end on driver’s side
+  - Relay box in the cargo compartment
 
 - Wiring
   - 🟡 [Engine bay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Engine-Bay)
