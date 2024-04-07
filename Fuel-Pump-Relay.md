@@ -25,4 +25,9 @@ Last update 15-02-2024
 Video on YouTube showing the replacement of a fuel pump in a Volvo S60
 </p>
 
+<p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_fuel_pump_connector.png">
+</p>
+
+
 </div>
