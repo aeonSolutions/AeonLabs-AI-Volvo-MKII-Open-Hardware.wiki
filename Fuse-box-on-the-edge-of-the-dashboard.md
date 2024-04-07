@@ -11,7 +11,7 @@ Last update 07-04-2024
 <strong> Fuse box on the edge of the dashboard </strong> <br>
 Fuses are located inside the access panel on the edge of the dashboard. There are also a number of spare fuses.
 <br>
-<img width="70%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuse-diagram-in1.jpg">
+<img width="70%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuse-diagram-in1.png">
 
 </p>
 
