@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 15-02-2024
+Last update 07-04-2024
 </div>
 
 # O2 sensor (lambda sensor)
@@ -20,6 +20,10 @@ Wideband lambda sensor control shield for Arduino: https://controlduino.com/lamb
 
 ## After the catalytic converter
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_lambda_sensor_2_connector.png"> 
+</p>
+
 ### Connector pinout
 
 | PIN | Function |                  |
@@ -32,6 +36,10 @@ Wideband lambda sensor control shield for Arduino: https://controlduino.com/lamb
 <sup> PIN from left to right</sup>
 
 ## Before the catalytic converter
+
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_lambda_sensor_connector.png"> 
+</p>
 
 ### Connector Pinout
 
