@@ -39,5 +39,6 @@ The fuses in the cargo area are located behind the panel on the driver’s side 
 AWD cars, 2002-2004:Control module, all-wheel drive
 18 | Diesel, 2004: Heated fuel filter | 15
 
+For more information see the Volvo wiring manual PDF, page 15
 
 </div>
