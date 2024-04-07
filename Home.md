@@ -163,7 +163,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 
 </details>
 
-<details><summary> <strong> Wiring and fuses boxes</strong> <br>
+<details><summary> <strong> Wiring and Fuse Boxes Diagrams</strong> <br>
 <sup> next: fabrication</sup>
 </summary>
 
