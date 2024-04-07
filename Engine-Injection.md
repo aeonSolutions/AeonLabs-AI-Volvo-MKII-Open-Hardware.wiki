@@ -36,6 +36,10 @@ Signal line (from left to right) <br>
 
 **OEM Connectors** <br>
 
+<p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_injector_connector.png">
+</p>
+
 <br>
 
 **Components Requirements**: <br>
