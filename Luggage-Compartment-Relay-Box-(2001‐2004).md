@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  [Relay Boxes Diagrams](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-Boxes-Diagrams)  >> Relay box in the cargo compartment
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  [Relay Boxes Diagrams](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-Boxes-Diagrams)  >> Luggage Compartment Relay Box (2001-2004)
 
 <div align="justify">
 
