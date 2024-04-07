@@ -7,7 +7,13 @@
 Last update 07-04-2024
 </div>
 
-Soon. Check back later for updates.
+<p align="center">
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_front_wiring_harness.png">
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_back_wiring_harness.png">
+
+<br>
+<sup> Figure 1 - Factory original wire hardness for the engine (see <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/Documentation">wiring diagrams manual</a>, page 121) </sup>
+</p>
 
 
 <br>
