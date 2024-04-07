@@ -27,8 +27,12 @@ The factory original connector is from [JAE Electronics](https://www.jae.com/en/
 <p align="center">
    <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/IL-AG5-22P-D3L2.jpeg">
  <br>
-<sup>Figure 2 - Connector for the rear view mirror </sup>
+<sup>Figure 2 - Connector for the rearview mirror </sup>
 
+</p>
+
+<p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic__rear_view_mirror_connector.png">
 </p>
 
 ### Compatibility
