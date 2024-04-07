@@ -298,7 +298,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  Headlights, Backlights and Turn Signals </strong> <br>
+<details><summary> <strong>  Headlights, Backlights, Turn Signals and Fog Lights</strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -308,6 +308,8 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - ✓ 🟢 [Rear Right HeadLight](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Right-Headlight)
 - ✓ 🟢 [3rd stop light](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/3rd-Stop-Light)
 - ✓ 🟢 [Turn Signals](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Turn-Signals-(Blinkers))
+- ✓ 🟢 [Fog Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fog-Lights)
+
 </details>
 
 <details><summary> <strong> Security to Theft  </strong> <br>
