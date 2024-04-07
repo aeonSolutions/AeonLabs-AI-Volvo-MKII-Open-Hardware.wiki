@@ -110,18 +110,14 @@ Did you like any of my PCB KiCad Designs? Help and Support my open work by becom
 ## Engine Sensors
 To see the full list of sensors installed on the engine bay, click [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors).
 
-## 🆕 Engine Valves & Relays
-- [Fuel Pump](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pump-Relay)
-- [Idle Air Control Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Air-Control-Valve)
-- [Engine Cooling Fan Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Cooling-Fan-Control-Module)
-- 2x [Boost Control Solenoid](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Boost-Control-Solenoid)
-- [Camshaft Variable Timing Solenoid Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Variable-Timing-Solenoid-Valve)
+## Engine Valves & Relays
+To see the full list of Valves and solenoids installed on the engine bay, click [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Bay-Valves-&-Solenoids)
 
 <br>
 
-## 🆕 Functionalities scheduled to be implemented
+## Functionalities scheduled to be implemented
 
-- ✓ 🟢 CAN FD BUS (implemented on revision 04-2024)
+- ✓ 🟢 CAN FD BUS (is now implemented on revision 04-2024)
   - [TJA1145](https://www.nxp.com/docs/en/data-sheet/TJA1145.pdf) High-speed CAN transceiver for partial networking
   - [MCP2557FD/8FD](https://ww1.microchip.com/downloads/en/DeviceDoc/20005533A.pdf) CAN FD Transceiver with Silent Mode
   - [MCP25xxFD](https://ww1.microchip.com/downloads/en/DeviceDoc/MCP251XXFD-CAN-FD-Controller-Module-Family-Reference-Manual-20005678B.pdf) CAN FD Controller Module
