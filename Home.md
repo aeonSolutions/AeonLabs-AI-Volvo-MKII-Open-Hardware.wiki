@@ -122,13 +122,28 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 </summary>
 
 - ✓ 🟡 [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
+
+<br>
+
 - [Electronic Throttle control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) (ETM)
   - ✓ 🟢 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct replacement & factory compatible)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM-with-CANBUS) (direct factory replacement plus CAN connectivity)
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
 
+<br>
+
 - ✓ 🟢 [Engine Bay Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)
 - ✓ 🟢 [Engine Bay Valves & Solenoids](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Bay-Valves-&-Solenoids)
+
+<br>
+
+- Injection and Ignition
+  - [Ignition Coils](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Ignition)
+  - [Injection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Injection)
+
+<br>
+
+- Driver Sensors
   - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
   - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 
