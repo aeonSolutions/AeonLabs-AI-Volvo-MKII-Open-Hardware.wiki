@@ -24,11 +24,11 @@ ECM | [Engine Control Module ECM](https://github.com/aeonSolutions/AeonLabs-AI-V
 ETM | [Control unit ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 4/50
 GSM | Fan switch 3/56
 LSM | Light Switch Module LSM 3/111
-PDM/DD | Control unit right front door PDM/DDM 3/127
-DDM/PD | Control unit left front door DDM/PDM 3/126
+PDM/DD | [Control unit right front door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking) PDM/DDM 3/127
+DDM/PD | [Control unit left front door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking) DDM/PDM 3/126
 PHM | Mobile telephone 16/60
 REM | [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)) REM 4/58
-SASM | Steering wheel angle sensor control unit 4/68
+SASM | [Steering wheel angle sensor control unit](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor) 4/68
 SCM | Alarm siren SCM 16/35
 SRM | Sunroof control module 4/33
 SRS | Control unit, Supplementary Restraint System (SRS)
