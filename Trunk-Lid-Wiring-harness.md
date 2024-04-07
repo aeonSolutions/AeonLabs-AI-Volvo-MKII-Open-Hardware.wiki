@@ -10,7 +10,7 @@ Last update 07-04-2024
 <p align="center">
    <img width="70%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_trunk_lid_wiring_harness.png">
 <br>
-<sup> Figure 1 - Factory original wire hardness for the engine (see <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/Documentation">wiring diagrams manual</a>, page 120) </sup>
+<sup> Figure 1 - Factory original wire hardness for the trunk lid (see <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/Documentation">wiring diagrams manual</a>, page 120) </sup>
 </p>
 
 
