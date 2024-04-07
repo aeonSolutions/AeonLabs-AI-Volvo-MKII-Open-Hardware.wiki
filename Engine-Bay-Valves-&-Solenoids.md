@@ -7,8 +7,6 @@
 Last update 07-04-2024
 </div>
 
-# Engine Bay Valves & Solenoids
-
 - [Fuel Pump](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pump-Relay)
 - [Idle Air Control Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Idle-Air-Control-Valve)
 - [Engine Cooling Fan Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Cooling-Fan-Control-Module)
