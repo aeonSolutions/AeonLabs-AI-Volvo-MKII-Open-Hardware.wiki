@@ -23,7 +23,7 @@ Last update 07-04-2024
 soon.
 
 <p align="center">
-    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_steering_angle.png">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_steering_wheel_controls_connector.png">
 </p>
 
 <br>
