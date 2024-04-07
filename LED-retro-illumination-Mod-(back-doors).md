@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 29-02-2024
+Last change 07-04-2024
 </div>
 
 <br>
@@ -32,6 +32,13 @@ This PCB add-on is being sold as a kit, meaning, the buyer will have to do solde
 To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/back-doors-led-upgrade-for-volvo-p2-models/). Available in different LED colors for your car. <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520. <br>
 Thank you 🙏.
+
+<p align="center">
+   <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_back_wiring_harness.png"> 
+
+   <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_right_door_back_wiring_harness.png"> 
+
+</p>
 
 ### Compatibility
 
