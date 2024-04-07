@@ -144,7 +144,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <br>
 
 - Driver Sensors
-- ✓ 🟢 [Break Pedal Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Break-Pedal-Sensor)
+  - ✓ 🟢 [Break Pedal Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Break-Pedal-Sensor)
   - ✓ 🟡 [Clutch Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor) (direct replacement & factory compatible)
   - ⌛ [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) (direct replacement & factory compatible)
 
