@@ -34,6 +34,10 @@ For technical support during installation send me a message on WhatsApp +32 471 
 Thank you 🙏.
 
 <p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_rear_door_connector.png">
+</p>
+
+<p align="center">
    <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_back_wiring_harness.png"> 
 
    <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_right_door_back_wiring_harness.png"> 
