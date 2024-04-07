@@ -7,4 +7,15 @@
 Last update 07-04-2024
 </div>
 
+
+<p align="center">
+<strong> Relay box on the edge of the dashboard </strong> <br>
+Relays are located inside the access panel on the edge of the dashboard. 
+<br>
+<img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-relay-diagram-in1.png">
+
+</p>
+
+
+
 </div>
