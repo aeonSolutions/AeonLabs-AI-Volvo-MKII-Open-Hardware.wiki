@@ -37,6 +37,10 @@ Signal line (from left to right) <br>
 
 **OEM Connectors** <br>
 
+<p align="center">
+  <img height="300px" src="">
+</p>
+
 <br>
 
 **Components Requirements**: <br>
