@@ -187,8 +187,17 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - Wiring Harness
   - ✓ 🟢 🆕 [Engine Bay Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Bay-Wiring-Harness)
   - 🟡 [Engine Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Wiring-Harness)
-  - ⌛ [Habitacle Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-habitacle)
-  - ⌛ [Trunk Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Trunk)
+  - Passenger Compartment 
+    - ⌛ [Front Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Passenger-Compartment-Front-Wiring-Harness)
+    - ⌛ [Rear Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Passenger-Compartment-Rear-Wiring-Harness)
+    - ⌛ [Wiring harness for right-side doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Passenger-Compartment-Right‐side-Doors-Wiring-Harness)
+    - ⌛ [Wiring harness for left-side doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Passenger-Compartment-Left‐side-Doors-Wiring-Harness)
+    - ⌛ [Sun roof wiring harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sun-roof-wiring-harness)
+  - Baggage Compartment Wiring Harness
+     - ⌛[Baggage Compartment Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Baggage-Compartment-Wiring-Harness)
+     - ⌛ [Trunk Lid Wiring harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk-Lid-Wiring-harness)
+
+  
 
 </details>
 
