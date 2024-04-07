@@ -8,7 +8,21 @@ Last update 07-04-2024
 </div>
 
 
-**Fuse Boxes** 
+## Checking and Replacing Fuses
+The fuses help protect the vehicle’s electrical components from overloading. If an electrical component fails to function, this may be due to a blown fuse. The easiest way to see if a fuse is blown is to remove it.
+
+To do so:
+- Switch off the headlights, the ignition, and all electrical consumers.
+- Open the appropriate fuse box.
+- See diagrams below for details about which fuse to check.
+- Pull the fuse straight out. If a fuse is difficult to remove, a special fuse removal tool is located in the passenger compartment fuse box on the driver’s end of dashboard.
+- From the side, examine the curved metal wire in the fuse to see if it is intact. If the wire is broken, insert a new fuse of the same color and amperage (written on the fuse). Spare fuses are stored in the fuse box in the passenger compartment.
+Replace the cover.
+- If fuses burn out repeatedly, have the electrical system inspected by a trained and qualified Volvo service technician.
+
+## Fuse Boxes
+Fuse box diagram (fuse layout), location, and assignment of fuses Volvo S60 and S60 R (2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009).
+
   - [Engine compartment fuse box]()
   - [Fuse box in the passenger compartment within the sound barrier on the driver’s side]()
   - [Fuse panel in the passenger compartment at dashboard end on driver’s side]()
