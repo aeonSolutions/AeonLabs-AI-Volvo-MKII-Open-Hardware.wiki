@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 20-03-2024
+Last change 07-04-2024
 </div>
 
 # Door Locking
@@ -39,6 +39,12 @@ For power delivery and power operations, I've selected the 5557 wire terminal. T
 **Component Requirements**:<br>
 - IL-AG5-30S-D3C1 sold on [DigiKey here](https://www.digikey.be/en/products/category/rectangular-connectors/2027?s=N4IgTCBcDaIJIBkC0BBA4gViQZgAwGUkARbAYQEYQBdAXyA)
 
+<p align="center">
+   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_right_side_door_module_connector.png"> 
+
+   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_left_side_door_module_connector.png"> 
+
+</p>
 
 <br>
 
