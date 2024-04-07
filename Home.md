@@ -184,11 +184,11 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
   - Relay box in the passenger compartment at dashboard end on driver’s side
   - Relay box in the cargo compartment
 
-- Wiring
-  - ✓ 🟢 🆕 [Engine Bay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Engine-Bay)
-  - 🟡 [Engine](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-for-the-Engine)
-  - ⌛ [Habitacle](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-habitacle)
-  - ⌛ [Trunk](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Trunk)
+- Wiring Harness
+  - ✓ 🟢 🆕 [Engine Bay Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Engine-Bay)
+  - 🟡 [Engine Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Wiring-Harness)
+  - ⌛ [Habitacle Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-habitacle)
+  - ⌛ [Trunk Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Trunk)
 
 </details>
 
