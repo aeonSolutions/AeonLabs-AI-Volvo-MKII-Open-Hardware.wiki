@@ -7,8 +7,15 @@
 Last update 07-04-2024
 </div>
 
-- [Engine compartment Relay box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-compartment-Relay-box)
-- [Relay panel in the passenger compartment at dashboard end on driver’s side](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-panel-in-the-passenger-compartment-at-dashboard-end-on-driver’s-side)
-- [Relay box in the cargo compartment](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-box-in-the-cargo-compartment)
+## Checking and Replacing Relays
+
+<p align="center">
+ <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuses-location-loc.jpg"
+</p>
+
+1. [Engine compartment Relay box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-compartment-Relay-box)
+2. - -
+3. [Relay panel in the passenger compartment at dashboard end on driver’s side](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-panel-in-the-passenger-compartment-at-dashboard-end-on-driver’s-side)
+4. [Relay box in the cargo compartment](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-box-in-the-cargo-compartment)
 
 </div>
