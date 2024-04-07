@@ -28,6 +28,6 @@ FST1 | Relay, intermittent windshield wiper 2/91
 FST2 | -
 FST3 | Relay, windshield wiper, low/high speed 2/90
 
-For more information see the Volvo wiring manual PDF, page 18
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/readme.md), page 18
 
 </div>
