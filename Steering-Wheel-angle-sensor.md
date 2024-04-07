@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 18-03-2024
+Last update 07-04-2024
 </div>
 
 <br>
@@ -15,6 +15,10 @@ Steering angle sensor (SAS) for Volvo S60, S80, V70, XC70, XC90.  Only suitable 
 
 <p align="center">
    <img height="300px" src="https://vparts.se/media/catalog/product/2/1/210226081.jpg?optimize=medium&fit=bounds&height=900&width=900">
+</p>
+
+<p align="center">
+    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_steering_angle.png">
 </p>
 
 ### Compatibility
