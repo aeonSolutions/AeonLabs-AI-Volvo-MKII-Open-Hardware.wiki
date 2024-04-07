@@ -3,3 +3,35 @@
 <p align="center">
   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_control_units_schematic.png">
 </p>
+
+
+Unit | Designation
+-- | --
+ABS | ABS control module 4/16
+AUM | Radio 16/1
+CCM | Climate Control Module CCM 3/112
+CEM | Central Electronic Module, CEM 4/56
+CPM | Control unit CPM 4/7
+DIM | Combined instrument panel DIM 5/1
+ECM | Engine Control Module ECM 4/46
+ETM | Control unit ETM 4/50
+GSM | Fan switch 3/56
+LSM | Light Switch Module LSM 3/111
+PDM/DD | Control unit right front door PDM/DDM 3/127
+DDM/PD | Control unit left front door DDM/PDM 3/126
+PHM | Mobile telephone 16/60
+REM | Rear Electronic Module REM 4/58
+SASM | Steering wheel angle sensor control unit 4/68
+SCM | Alarm siren SCM 16/35
+SRM | Sunroof control module 4/33
+SRS | Control unit, Supplementary Restraint System (SRS)
+SWM | Steering Wheel Module SWM 3/130
+ICM | Control unit TCM 4/28
+UEM | Upper Electronic Module UEM 4/70
+4/31 | Fan control module 4/31
+4/71 | Cooling fan control module 4/71
+17/13 | Data link connector 17/13
+
+
+
+</div>
