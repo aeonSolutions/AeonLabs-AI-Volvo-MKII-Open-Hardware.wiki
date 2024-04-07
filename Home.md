@@ -186,7 +186,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 - Wiring
   - ✓ 🟢 🆕 [Engine Bay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Engine-Bay)
-  - 🟡 [Engine bay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-for-the-Engine)
+  - 🟡 [Engine](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-for-the-Engine)
   - ⌛ [Habitacle](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-habitacle)
   - ⌛ [Trunk](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Wiring-on-the-Trunk)
 
