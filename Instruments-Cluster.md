@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 29-03-2024
+Last change 07-04-2024
 </div>
 
 # Instruments Cluster
@@ -26,6 +26,9 @@ The factory original connector is from [JAE Electronics](https://www.jae.com/en/
 **Component requiements**:<br>
 - IL-AG5-14S-D3C1-A sold on [DigiKey here](https://www.digikey.be/en/products/detail/jae-electronics/IL-AG5-14S-D3C1-A/1969236?s=N4IgTCBcDaIJIBkC0BBA4gViQRgCwGUkARAZgGFsQBdAXyA)
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_instruments_cluster_connector.png">
+</p>
 
 **Open Hardware Electronics** <br>
 The KiCad footprint for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). This footprint was carefully measured and It has the exact measurements and dimensions as the ones found on models from 2000 and 2004. If you like it and use it on your own hardware designs please support this project, [click here](https://github.com/sponsors/aeonSolutions) to learn how. Thank you 🙏. 
