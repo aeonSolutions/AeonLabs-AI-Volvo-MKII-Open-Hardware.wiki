@@ -24,6 +24,9 @@ Last update 22-03-2024
 - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 - ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
 - ✓ 🟢 [Air Conditioning HVAC Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Conditioning-HVAC-Sensor)
+- Oil Break Level Sensor
+- Coolant Level Sensor
+
 - ? 3 wire sensor
 - 1 wire red  w/ white stripe 
 - 1 wire green w/ red stripe / alternator
