@@ -17,5 +17,15 @@ Relays are located inside the access panel on the edge of the dashboard.
 </p>
 
 
+Pos | Relay function
+-- | --
+FMA2 | Engine control system main relay 2/32
+FMA4 | Starter motor relay 2/35
+FMI1 | AC relay 2/22
+FMI2 | Horn relay 2/17
+FMI3 | Relay, windshield washer motor 2/92 h
+FST1 | Relay, intermittent windshield wiper 2/91
+FST2 | -
+FST3 | Relay, windshield wiper, low/high speed 2/90
 
 </div>
