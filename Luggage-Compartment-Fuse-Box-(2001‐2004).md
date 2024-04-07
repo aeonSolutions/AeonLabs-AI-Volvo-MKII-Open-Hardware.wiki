@@ -12,7 +12,7 @@ Last update 07-04-2024
 </strong>
 The fuses in the cargo area are located behind the panel on the driver’s side of the cargo compartment. When replacing a blown fuse, be sure to replace it with a new one of the same color and amperage (written on the fuse).
 <br>
-<img width="70%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuse-diagram-lug101-04.jpg">
+<img width="70%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuse-diagram-lug101-04.png">
 
 </p>
 
