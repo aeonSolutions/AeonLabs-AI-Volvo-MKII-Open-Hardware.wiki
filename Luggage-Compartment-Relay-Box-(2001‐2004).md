@@ -43,5 +43,6 @@ RSH4 | Shunt, parking light REM 20/28 |  
 RSH5 | Shunt, parking light/tail light REM 20/33
 RSH6 | Shunt, brake light REM 20/31 |  
 
+For more information see the Volvo wiring manual PDF, page 20
 
 </div>
