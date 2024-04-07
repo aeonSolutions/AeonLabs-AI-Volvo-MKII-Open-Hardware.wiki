@@ -19,5 +19,29 @@ The Relays in the cargo area are located behind the panel on the driver’s side
 </p>
 
 
+Pos | Relay function |
+-- | -- |
+RMA1 | Relay, 15 feed, rear accessories 2/52
+RMA3 | Relay, heated rear window 2/82
+RMI1 | Locking relay, LH rear 2/111 |  
+RMI2 | Unlocking relay, LH rear 2/112 |  
+RMI3 | Relay, deadlock, rear doors 2/115
+RMI4 | Reversing light relay 2/80 |  
+RMI5 | Brake light relay 2/79 |  
+RMI6 | Relay, rear fog light 2/49 |  
+RM17 | Trailer fog light relay 2/83 |  
+RMI11 | Relay, pager alarm 1 2/136 ISR |  
+RMI12 | Relay, pager alarm 2 2/137 ISR |  
+RMI14 | Rear adjustable head restraint relay 2/75
+RMI20 | Trunk lid opening relay 2/67 |  
+RMI21 | Unlocking relay, fuel filler flap 2/59
+RMI22 | Locking relay, fuel filler flap 2/58
+RMI23 | Unlocking relay, RH rear 2/114 |  
+RMI24 | Locking relay, RH rear 2/113 |  
+RSH2 | Shunt, low beam REM 20/29 |  
+RSH4 | Shunt, parking light REM 20/28 |  
+RSH5 | Shunt, parking light/tail light REM 20/33
+RSH6 | Shunt, brake light REM 20/31 |  
+
 
 </div>
