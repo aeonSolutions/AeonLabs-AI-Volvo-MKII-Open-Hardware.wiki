@@ -21,5 +21,8 @@ Last update 07-04-2024
 
 <sup> from left to right</sup>
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_vvt_vale_connector.png">
+</p>
 
 </div>
