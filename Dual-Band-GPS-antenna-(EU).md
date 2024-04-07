@@ -33,6 +33,10 @@ The KiCad Project files for the second revision (rev. 03-2024) of this open hard
  <sup>Click to view the latest revision</sup>
 </p>
 
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_dual_band_antenna.png">
+</p>
+
 ### ON Sale Now
 This dual-band antenna is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
 
