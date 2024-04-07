@@ -7,8 +7,8 @@
 Last update 07-04-2024
 </div>
 
-- [Engine compartment Relay box]()
+- [Engine compartment Relay box](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-compartment-Relay-box)
 - [Relay panel in the passenger compartment at dashboard end on driver’s side](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-panel-in-the-passenger-compartment-at-dashboard-end-on-driver’s-side)
-- [Relay box in the cargo compartment]()
+- [Relay box in the cargo compartment](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-box-in-the-cargo-compartment)
 
 </div>
