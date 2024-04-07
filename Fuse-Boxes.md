@@ -37,8 +37,8 @@ Fuse box diagram (fuse layout), location, and assignment of fuses Volvo S60 and 
 2. [Fuse box in the passenger compartment within the sound barrier on the driver’s side](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-box-under-the-glove-box)
 3.  [Fuse panel in the passenger compartment at dashboard end on driver’s side](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-box-on-the-edge-of-the-dashboard)
 4. Fuse box in the cargo compartment
-  - [2001-2004](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001‐2004))
-  - [2005-2009](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2005‐2009))
+   - [2001-2004](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001‐2004))
+   - [2005-2009](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2005‐2009))
 
 
 </div>
