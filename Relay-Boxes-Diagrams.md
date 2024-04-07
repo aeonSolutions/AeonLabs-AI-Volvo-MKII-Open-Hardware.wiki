@@ -20,7 +20,9 @@ Last update 07-04-2024
    - [2001-2004](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))
    - [2005-2009]()
 
-### Relays Designation and numbering
+<br>
+
+#### Relays Designation and numbering
 The diagram indicates two or three different designations for the relay's position as described below: 
 
 - A. Corresponds to the position on the rear of the relay box (wiring side)
@@ -28,7 +30,7 @@ The diagram indicates two or three different designations for the relay's positi
 - C. Is an old designation that can be on the relay
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_relay_position_legend.png">
+  <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_relay_position_legend.png">
 
 </p>
 
