@@ -42,6 +42,12 @@ Fuse box diagram (fuse layout), location, and assignment of fuses Volvo S60 and 
 
 <br>
 
+### Useful Links
+- [The Volvo Owners' Club](https://www.volvoclub.org.uk/faq/ElectricalCircuitsRelays.html#RelayLocations)
+
+
+<br>
+
 **References** <br>
 (1)  [www.fusebox.com](http://www.fusebox.com)
 
