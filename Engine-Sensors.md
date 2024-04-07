@@ -22,7 +22,7 @@ Last update 22-03-2024
 - ✓ 🟡 [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) / Accelerator Pedal Control / [Throttle Position Sensor (TPS)
 - ✓ 🟢 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
 - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
-- ✓ 🟢 [HVAC Pressure Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/HVAC-Pressure-Switch)
+- ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
 - ? 3 wire sensor
 - 1 wire red  w/ white stripe 
 - 1 wire green w/ red stripe / alternator
