@@ -58,5 +58,6 @@ Diesel: Mass air flow sensor | 10
 24 | Not used
 
 
+For more information see the Volvo wiring manual PDF, page 10
 
 </div>
