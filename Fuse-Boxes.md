@@ -24,13 +24,17 @@ Replace the cover.
 - Never use metal objects or fuses with a higher amperage than those stated on the following pages. Doing so could seriously damage or overload the vehicle’s electrical system.
 - Never repair fuses.
 
+<p align="center">
+ <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-fuses-location-loc.jpg"
+</p>
+
 ## Fuse Boxes
 Fuse box diagram (fuse layout), location, and assignment of fuses Volvo S60 and S60 R (2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009).
 
-  - [Engine compartment fuse box]()
-  - [Fuse box in the passenger compartment within the sound barrier on the driver’s side]()
-  - [Fuse panel in the passenger compartment at dashboard end on driver’s side]()
-  - [Fuse box in the cargo compartment]()
+  1. [Engine compartment fuse box]()
+  2. [Fuse box in the passenger compartment within the sound barrier on the driver’s side]()
+  3.  [Fuse panel in the passenger compartment at dashboard end on driver’s side]()
+  4. [Fuse box in the cargo compartment]()
 
 
 </div>
