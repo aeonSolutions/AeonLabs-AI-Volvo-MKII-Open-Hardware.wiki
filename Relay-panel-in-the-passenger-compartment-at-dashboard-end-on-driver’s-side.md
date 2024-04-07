@@ -36,5 +36,6 @@ CSH1 | LH turn signal shunt CEM 20/32 |
 CSH2 | RH turn signal shunt CEM 20/34 |
 CSH4 | Shunt, low beam CEM 20/27 |
 
+For more information see the Volvo wiring manual PDF, page 19
 
 </div>
