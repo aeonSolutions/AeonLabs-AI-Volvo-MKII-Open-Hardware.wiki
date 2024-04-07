@@ -40,18 +40,18 @@ For power delivery and power operations, I've selected the 5557 wire terminal. T
 - IL-AG5-30S-D3C1 sold on [DigiKey here](https://www.digikey.be/en/products/category/rectangular-connectors/2027?s=N4IgTCBcDaIJIBkC0BBA4gViQZgAwGUkARbAYQEYQBdAXyA)
 
 <p align="center">
-   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_right_side_door_module_connector.png"> 
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_right_side_door_module_connector.png"> 
 
-   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_left_side_door_module_connector.png"> 
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_left_side_door_module_connector.png"> 
 
 </p>
 
 <br>
 
 <p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_front_wiring_harness.png"> 
+   <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_left_door_front_wiring_harness.png"> 
 
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_right_door_front_wiring_harness.png"> 
+   <img width="35%"  src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_right_door_front_wiring_harness.png"> 
 
 </p>
 
