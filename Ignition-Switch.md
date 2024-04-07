@@ -4,14 +4,14 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 15-03-2024
+Last update 07-04-2024
 </div>
 
 <br>
 
 <p align="center">
-    <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_lateral.jpg">
-    <img width="35%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_top.jpg">
+    <img width="30%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_lateral.jpg">
+    <img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ignition_switch_top.jpg">
    <br> <sup> Figure 1 - Volvo P2 Ignition Switch (1998-2009)</sup>
 </p>
 
@@ -32,6 +32,10 @@ Last update 15-03-2024
 
 
 <br>
+
+<p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_ignition_key_connector.png">
+</p>
 
 ### Compatibility
 
