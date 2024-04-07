@@ -58,6 +58,6 @@ Diesel: Mass air flow sensor | 10
 24 | Not used
 
 
-For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/readme.md), page 10
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 10
 
 </div>
