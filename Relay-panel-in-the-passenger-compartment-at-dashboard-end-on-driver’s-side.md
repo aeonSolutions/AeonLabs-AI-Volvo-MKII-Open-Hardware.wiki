@@ -36,6 +36,6 @@ CSH1 | LH turn signal shunt CEM 20/32 |
 CSH2 | RH turn signal shunt CEM 20/34 |
 CSH4 | Shunt, low beam CEM 20/27 |
 
-For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/readme.md), page 19
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 19
 
 </div>
