@@ -88,6 +88,6 @@ Fuses are located inside the access panel on the edge of the dashboard. There ar
 38 | 2003-2004: Alarm siren | 5
 
 
-For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/readme.md), page 11
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 11
 
 </div>
