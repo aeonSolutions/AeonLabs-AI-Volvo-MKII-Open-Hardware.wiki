@@ -7,5 +7,17 @@
 Last update 07-04-2024
 </div>
 
+<p align="center">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_engine_bay_wiring_harness_lhd.png">
+<br>
+
+</p>
+
+
+<p align="center">
+   <img width="40%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_engine_bay_wiring_harness_rhd.png">
+<br>
+
+</p>
 
 </div>
