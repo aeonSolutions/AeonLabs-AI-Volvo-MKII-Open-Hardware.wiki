@@ -167,7 +167,7 @@ The first milestone to achieve for this open hardware electronics project is to 
 <sup> next: fabrication</sup>
 </summary>
 
-- ✓ 🟢 🆕 [Fuse Boxes](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
+- ✓ 🟢 🆕 [Volvo S60 and S60 R (2001-2009) Fuse Diagram](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
   - Engine compartment fuse box
   - Fuse box in the passenger compartment within the sound barrier on the driver’s side
   - Fuse panel in the passenger compartment at dashboard end on driver’s side
