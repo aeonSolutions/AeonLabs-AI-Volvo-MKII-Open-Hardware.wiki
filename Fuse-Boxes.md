@@ -8,7 +8,7 @@ Last update 07-04-2024
 </div>
 
 
-## Checking and Replacing Fuses
+## Checking and Replacing Fuses <sup> (1) </sup>
 The fuses help protect the vehicle’s electrical components from overloading. If an electrical component fails to function, this may be due to a blown fuse. The easiest way to see if a fuse is blown is to remove it.
 
 To do so:
@@ -40,5 +40,9 @@ Fuse box diagram (fuse layout), location, and assignment of fuses Volvo S60 and 
    - [2001-2004](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001‐2004))
    - [2005-2009](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2005‐2009))
 
+<br>
+
+**References** <br>
+(1)  [www.fusebox.com](http://www.fusebox.com)
 
 </div>
