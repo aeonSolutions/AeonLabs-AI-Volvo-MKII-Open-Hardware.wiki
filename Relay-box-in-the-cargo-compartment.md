@@ -10,7 +10,7 @@ Last update 07-04-2024
 
 
 <p align="center">
-<strong> Luggage Compartment Fuse Box (2001-2004) <br>
+<strong> Luggage Compartment Relay Box (2001-2004) <br>
 </strong>
 The Relays in the cargo area are located behind the panel on the driver’s side of the cargo compartment. When replacing a blown Relay, be sure to replace it with a new one of the same pinout and amperage (written on the relay).
 <br>
