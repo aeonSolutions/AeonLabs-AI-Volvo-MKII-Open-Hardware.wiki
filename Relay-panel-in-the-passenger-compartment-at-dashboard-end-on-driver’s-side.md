@@ -9,8 +9,8 @@ Last update 07-04-2024
 
 
 
-Pos  | Relay function  |   |   |   |   |  
--- | -- | -- | -- | -- | -- | --
+Pos  | Relay function  |
+-- | -- |
 CMA2 | X-feed overload relay 2/30 |
 CMA3 | 15-feed overload relay 2/31 |
 CMI1 | Rear left power window up relay 2/116 |
