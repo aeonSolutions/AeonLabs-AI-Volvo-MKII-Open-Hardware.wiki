@@ -55,6 +55,13 @@ Video 1 - Volvo P2 Buyer’s Guide (S80, S60, V70, XC70, XC90) by <a href="https
 
 In the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-parts/), dives deep into the world of Volvo P2 and how to understand it. In this video, he discusses the models, engines, transmissions, and trims associated with Volvo P2. Strap in and get your notebook ready, it's a thick one. Jacob wishes he could say it was simple to explain the lineage of Volvo chassis designations. It used to be simple, but that's just not the case with these cars. 
 
+In one sentence: 
+<div align="center">
+
+***"I'm solving all the electronics issues that make a P2 Volvo to have a bad reputation"*** <br>
+
+</div>
+
 
 **Proof-of-Concept** <br>
 &nbsp; Design and prototype OEM hardware electronics capable of the same operation and functionality for all Volvo's with the [common chassis P2](https://en.wikipedia.org/wiki/Volvo_P2_platform), period 1998 to 2009 (S80, S60, V70 XC70, XC90), using the existing wiring on those cars (backward compatible). Instead of using closed and protected logic, it uses open hardware and open firmware hardware electronics as a direct replacement for existing* wiring in a vehicle, in particular older cars. This will facilitate repeatability and maintenance on any "repair shop" outside authorized dealers and requires no reverse engineering and no modification to make it work in a vehicle.<br>
