@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 23-03-2024
+Last update 08-04-2024
 </div>
 
 
@@ -13,8 +13,10 @@ This is the Rear Electronics Module (REM) for models from 1998 to 2004. This mod
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_all_connected.jpg">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_front.jpg">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_back.jpg">
 <br>
-<sup> Figure 1 -  Rear Electronic Module (REM) with all wires and relays connected</sup>
+<sup> Figure 1 -  Rear Electronic Module (REM) with all wires and relays connected to the left. factory original hardware electronics to the right</sup>
 </p>
 
 <br>
@@ -23,19 +25,17 @@ This is the Rear Electronics Module (REM) for models from 1998 to 2004. This mod
 ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** PCB Design  >> <sup> PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 <p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_front.jpg">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_factory_pcb_back.jpg">
-<br>
-<sup> Figure 2 - Factory Original Rear Electronic Module (REM)</sup>
-</p>
-
-<p align="center">
    <img height="400px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_pcb_layout.png">
 <br>
 <sup> Figure 3 - Current work status on the design of the REM hardware Electronics </sup>
 </p>
 
-The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). REM pinout, relays function, and fuses will be added soon. Come back later.
+The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). 
+
+- [relays Function](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-Boxes-Diagrams)
+- [fuses](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
+
+
 # Plastic Enclosure
 
 <p align="center">
