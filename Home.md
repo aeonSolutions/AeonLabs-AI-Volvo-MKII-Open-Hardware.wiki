@@ -58,7 +58,7 @@ In the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-pa
 In one sentence: 
 <div align="center">
 
-***"I'm solving all the electronics issues that make a P2 Volvo to have a bad reputation"*** <br>
+***"I'm solving all the electronics issues that make a P2 Volvo have a bad reputation"*** <br>
 
 </div>
 
