@@ -113,6 +113,11 @@ Partial Sponsorships <br>
 
 <br>
 
+**Volvo P2 car for testing purposes** <br>
+It is planned to have all hardware electronics prototyped and ready to start initial tests on a real Volvo P2 sometime around July 2004. Until then, I'm looking for someone willing to donate (or sponsor) a Volvo P2 car to this project. To know more about how to donate a Volvo or sponsor one, send me an email at mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+
+<br>
+
 ## 🔸 Hardware electronics being conceptualized, prototyped and tested <img height="20px" src="https://badges.frapsoft.com/os/v1/open-source.svg?v=103">
 <sup>legend at the bottom</sup>
 
