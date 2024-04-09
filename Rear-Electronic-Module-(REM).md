@@ -41,6 +41,7 @@ To view which functions this module operates and which fuses it connects choose 
 
 The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint). 
 
+To view the revision history of this OPEN REM [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM).
 
 # Plastic Enclosure
 
