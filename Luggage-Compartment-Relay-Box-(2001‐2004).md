@@ -13,6 +13,7 @@ Last update 10-04-2024
 The Relays in the cargo area are located behind the panel on the driver’s side of the cargo compartment. When replacing a blown Relay, be sure to replace it with a new one with the same pinout and amperage (written on the relay).
 <br>
 <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-relay-diagram-lu1.png">
+</p>
 
 For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20.
 
@@ -83,8 +84,7 @@ The SHH Shunt resistor has 5 PINs, Volvo Part number [9442190A](). Brand Volvo O
 
 <br>
 
-# REM</p>
-Connector Pinout
+# REM< Connector Pinout
 Below are the pinout assignments for the rear electronic module, models up to 2004. To view the OPEN REM hardware electronics [click this link](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)).
 
 ### Connector A
