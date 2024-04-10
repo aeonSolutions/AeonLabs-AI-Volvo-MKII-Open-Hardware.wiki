@@ -45,7 +45,9 @@ RSH6 | Shunt, brake light REM 20/31 |  
 
 For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20
 
-# REM Connector
+# REM Connector Pinout
+Bellow is the pinout assignments for the rear electronic module, models up to 2004.
+
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
