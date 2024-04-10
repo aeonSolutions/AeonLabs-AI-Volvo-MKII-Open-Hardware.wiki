@@ -11,6 +11,10 @@ Last update 10-04-2024
 # REM Connector Pinout
 Below are the pinout assignments for the rear electronic module, models up to 2004. To view the OPEN REM hardware electronics [click this link](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)).
 
+To view which functions this module operates and which fuses it connects choose an option below:
+- [relays Function](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Relay-Boxes-Diagrams)
+- [fuses](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
+
 ### Connector A
 
 <p align="center">
