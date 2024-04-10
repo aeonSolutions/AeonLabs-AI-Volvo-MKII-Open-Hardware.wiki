@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 09-04-2024
+Last update 10-04-2024
 </div>
 
 
@@ -26,16 +26,20 @@ RMI2 | Unlocking relay, LH rear 2/112 |  Light Gray w/ Black LB |   |  Red R |
 RMI3 | Relay, deadlock, rear doors 2/115 | Purple P |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI4 | Reversing light relay 2/80 |  Light Blue LB |   |  Red R |  Fuse n.4 [Backup lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI5 | Brake light relay 2/79 |   Yellow Y |   |  Red R |  Fuse n.3 [Brake light](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) connected to shunt RSH6 - pos 1
-RMI6 | Relay, rear fog light 2/49 |  
-RM17 | Trailer fog light relay 2/83 |  
+RMI6 | Relay, rear fog light 2/49 |  2x Pink P |   |  Red R |  connected to shunt RSH2 - pos 1
+RMI7 |    |  2x Pink P |   |  Red R |  
+RMI8 |    |    
+RMI9 |    |    
+RMI10 |   |  
 RMI11 | Relay, pager alarm 1 2/136 ISR |  
 RMI12 | Relay, pager alarm 2 2/137 ISR |  
-RMI14 | Rear adjustable head restraint relay 2/75
-RMI20 | Trunk lid opening relay 2/67 |  
-RMI21 | Unlocking relay, fuel filler flap 2/59
-RMI22 | Locking relay, fuel filler flap 2/58
-RMI23 | Unlocking relay, RH rear 2/114 |  
-RMI24 | Locking relay, RH rear 2/113 |  
+RMI14 | Rear adjustable head restraint relay 2/75 | 2x Yellow w/ red |   |  Red R |  Fuse n.7 [Folding head restraints](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+RMI15 |    |  Blue B |   |  
+RMI20 | Trunk lid opening relay 2/67 |  Light Gray w/ White LW |   |  Red R |  Fuse n.6 [Tailgate opening](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+RMI21 | Unlocking relay, fuel filler flap 2/59 | Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) 
+RMI22 | Locking relay, fuel filler flap 2/58 | Light Blue B |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+RMI23 | Unlocking relay, RH rear 2/114 |  Light Gray LG |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+RMI24 | Locking relay, RH rear 2/113 |  Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RSH2 | Shunt, low beam REM 20/29 |  
 RSH4 | Shunt, parking light REM 20/28 |  
 RSH5 | Shunt, parking light/tail light REM 20/33
