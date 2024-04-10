@@ -54,6 +54,12 @@ Below are the pinout assignments for the rear electronic module, models up to 20
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
 A1   |          #           | #
@@ -83,6 +89,12 @@ A20  |          #           | #
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
+
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
 </p>
 
 Pos |      Wire(s)         | Function |
@@ -116,6 +128,12 @@ B20  |          #           | #
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
 C1   |          #           | #
@@ -147,6 +165,12 @@ C20  |          #           | #
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
 D1   |    Dark Blue         |  Relay MA3 PIN 85
@@ -176,6 +200,12 @@ D20  |     Yellow Y         |  Luggage Compartment Illumination
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
+
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/rem/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
 </p>
 
 Pos |      Wire(s)         | Function |
