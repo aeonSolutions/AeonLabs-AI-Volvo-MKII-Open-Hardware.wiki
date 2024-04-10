@@ -40,7 +40,14 @@ RMI21 | Unlocking relay, fuel filler flap 2/59 | Yellow Y |   |  Red R |  Fuse 
 RMI22 | Locking relay, fuel filler flap 2/58 | Light Blue B |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI23 | Unlocking relay, RH rear 2/114 |  Light Gray LG |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI24 | Locking relay, RH rear 2/113 |  Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+
+<br>
+
+Pos | Shunt function | PIN Wire | Function | PIN  Wire | Function
+ -- | -- | -- | -- | -- | -- |
+RSH1 |  # | #
 RSH2 | Shunt, low beam REM 20/29 |  POS 1 Red connected to RMI6 Relay
+RSH3 |  # | #
 RSH4 | Shunt, parking light REM 20/28 |  POS 1 2x White W | POS 3 Light Gray LG
 RSH5 | Shunt, parking light/tail light REM 20/33 | POS 1 Light Gray LG | POS 3 Light Gray LG
 RSH6 | Shunt, brake light REM 20/31 |  POS 1 Yellow Y | POS 2 2x Yellow
@@ -49,6 +56,8 @@ RSH6 | Shunt, brake light REM 20/31 |  POS 1 Yellow Y | POS 2 2x Yellow
 For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20.
 
 For more information about the fuse box on this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)).
+
+<br>
 
 # REM</p>
 Connector Pinout
