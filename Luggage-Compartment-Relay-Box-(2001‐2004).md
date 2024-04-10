@@ -46,8 +46,9 @@ For more information see the [Volvo wiring manual PDF](https://github.com/aeonSo
 
 # REM</p>
 Connector Pinout
-Below is the pinout assignments for the rear electronic module, models up to 2004.
+Below are the pinout assignments for the rear electronic module, models up to 2004.
 
+### Connector A
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
@@ -76,6 +77,13 @@ A18  |          #           | #
 A19  |          #           | #
 A20  |          #           | #
 
+<br>
+
+### Connector B
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
 
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
@@ -100,6 +108,13 @@ B18  |          #           | #
 B19  |          #           | #
 B20  |          #           | #
 
+<br>
+
+### Connector C
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
 
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
@@ -124,6 +139,13 @@ C18  |          #           | #
 C19  |          #           | #
 C20  |          #           | #
 
+<br>
+
+### Connector D
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
 
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
@@ -148,6 +170,13 @@ D18  |          #           | #
 D19  |          #           | #
 D20  |     Yellow Y         |  Luggage Compartment Illumination 
 
+<br>
+
+### Connector E
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
 
 Pos |      Wire(s)         | Function |
 --  | -- | -- |
@@ -159,4 +188,6 @@ E5   |          #           | #
 E6   |       Red R          | Rear Electonic Module 12+
 E7   |          #           | #
 E8   |          #           | #
+
+
 </div>
