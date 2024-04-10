@@ -16,11 +16,24 @@ The Relays in the cargo area are located behind the panel on the driver’s side
 <br>
 <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-relay-diagram-lu1.png">
 
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20.
+
+For more information about the fuse box on this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)).
 
 Pos | Relay function | PIN Wire | Function | PIN  Wire | Function
 -- | -- | -- | -- | -- | -- |
 RMA1 | Relay, 15 feed, rear accessories 2/52
 RMA3 | Relay, heated rear window 2/82
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_relay_rma.png"> 
+</p>
+
+The RMA Relay has 5 PINs.
+
+
+Pos | Relay function | PIN Wire | Function | PIN  Wire | Function
+-- | -- | -- | -- | -- | -- |
 RMI1 | Locking relay, LH rear 2/111 |  Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI2 | Unlocking relay, LH rear 2/112 |  Light Gray w/ Black LB |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI3 | Relay, deadlock, rear doors 2/115 | Purple P |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
@@ -41,6 +54,12 @@ RMI22 | Locking relay, fuel filler flap 2/58 | Light Blue B |   |  Red R |  Fus
 RMI23 | Unlocking relay, RH rear 2/114 |  Light Gray LG |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI24 | Locking relay, RH rear 2/113 |  Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_relay_rmi.jpeg"> 
+</p>
+
+The RMA Relay has 5 PINs.
+
 <br>
 
 Pos | Shunt function | PIN Wire | Function | PIN  Wire | Function
@@ -52,10 +71,11 @@ RSH4 | Shunt, parking light REM 20/28 |  POS 1 2x White W | POS 3 Light Gray LG
 RSH5 | Shunt, parking light/tail light REM 20/33 | POS 1 Light Gray LG | POS 3 Light Gray LG
 RSH6 | Shunt, brake light REM 20/31 |  POS 1 Yellow Y | POS 2 2x Yellow
 
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_shunt_srh.png"> 
+</p>
 
-For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20.
-
-For more information about the fuse box on this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)).
+The RSH shunt has 5 PINs.
 
 <br>
 
