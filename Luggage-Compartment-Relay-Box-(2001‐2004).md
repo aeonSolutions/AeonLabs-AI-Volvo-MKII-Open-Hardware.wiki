@@ -17,12 +17,12 @@ The Relays in the cargo area are located behind the panel on the driver’s side
 <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-relay-diagram-lu1.png">
 
 
-Pos | Relay function |
--- | -- |
+Pos | Relay function | PIN Wire | Function | PIN  Wire | Function
+-- | -- | -- | -- | -- | -- |
 RMA1 | Relay, 15 feed, rear accessories 2/52
 RMA3 | Relay, heated rear window 2/82
-RMI1 | Locking relay, LH rear 2/111 |  
-RMI2 | Unlocking relay, LH rear 2/112 |  
+RMI1 | Locking relay, LH rear 2/111 |  Yellow Y |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
+RMI2 | Unlocking relay, LH rear 2/112 |  Light Gray w/ Black LB |   |  Red R |  Fuse n.8 [Central locking rear doors, Fuel filler door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))
 RMI3 | Relay, deadlock, rear doors 2/115
 RMI4 | Reversing light relay 2/80 |  
 RMI5 | Brake light relay 2/79 |  
@@ -42,7 +42,9 @@ RSH5 | Shunt, parking light/tail light REM 20/33
 RSH6 | Shunt, brake light REM 20/31 |  
 
 
-For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20
+For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20.
+
+For more information about the fuse box on this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)).
 
 # REM</p>
 Connector Pinout
