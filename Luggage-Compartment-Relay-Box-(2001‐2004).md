@@ -27,8 +27,12 @@ RMA3 | Relay, heated rear window 2/82
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_relay_rma.png"> 
 </p>
 
-The RMA Relay has 5 PINs.
+The RMA Relay has 4 PINs, Volvo Part number [9441158](https://www.volvopartswebstore.com/products/volvo/Relay/1167043/9441158.html), replaced by part number [30765045](https://www.volvopartswebstore.com/products/volvo/relay/Relay/10927810/30765045.html).
 
+brand TYCO, VF4 series,  reference V23134-J52-X346 ([see datasheet](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/volvo_p2_relay_tyco_f4-vf4.pdf)). <br> 
+[Buy this relay on Aliexpress here](https://s.click.aliexpress.com/e/_DBhvoiz).
+
+<br>
 
 Pos | Relay function | PIN Wire | Function | PIN  Wire | Function
 -- | -- | -- | -- | -- | -- |
