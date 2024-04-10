@@ -84,7 +84,7 @@ The SHH Shunt resistor has 5 PINs, Volvo Part number [9442190A](). Brand Volvo O
 
 <br>
 
-# REM< Connector Pinout
+# REM Connector Pinout
 Below are the pinout assignments for the rear electronic module, models up to 2004. To view the OPEN REM hardware electronics [click this link](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)).
 
 ### Connector A
