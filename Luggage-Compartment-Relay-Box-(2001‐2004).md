@@ -16,8 +16,6 @@ The Relays in the cargo area are located behind the panel on the driver’s side
 <br>
 <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo-S60-and-S60-R-2001-2009-relay-diagram-lu1.png">
 
-</p>
-
 
 Pos | Relay function |
 -- | -- |
@@ -43,10 +41,12 @@ RSH4 | Shunt, parking light REM 20/28 |  
 RSH5 | Shunt, parking light/tail light REM 20/33
 RSH6 | Shunt, brake light REM 20/31 |  
 
+
 For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 20
 
-# REM Connector Pinout
-Bellow is the pinout assignments for the rear electronic module, models up to 2004.
+# REM</p>
+Connector Pinout
+Below is the pinout assignments for the rear electronic module, models up to 2004.
 
 
 <p align="center">
