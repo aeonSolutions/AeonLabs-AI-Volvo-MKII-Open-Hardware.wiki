@@ -78,7 +78,7 @@ RSH6 | Shunt, brake light REM 20/31 |  POS 1 Yellow Y | POS 2 2x Yellow
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_shunt_srh.png"> 
 </p>
 
-The RMA Relay has 5 PINs, Volvo Part number [9442190A](). Brand Volvo Original. <br> 
+The SHH Shunt resistor has 5 PINs, Volvo Part number [9442190A](). Brand Volvo Original. <br> 
 [Buy this relay on FCP Euro here](https://www.fcpeuro.com/products/volvo-relay-resistor-module-s60-s80-v70-xc70-xc90-genuine-volvo-9442190)
 
 <br>
