@@ -41,4 +41,6 @@ AWD cars, 2002-2004:Control module, all-wheel drive
 
 For more information see the [Volvo wiring manual PDF](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/), page 15
 
+For more information about the relays on the Rear Electronic Module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)).
+
 </div>
