@@ -7,8 +7,6 @@
 Last update 10-04-2024
 </div>
 
-
-
 <p align="center">
 <strong> Luggage Compartment Relay Box (2001-2004) <br>
 </strong>
@@ -58,7 +56,8 @@ RMI24 | Locking relay, RH rear 2/113 |  Yellow Y |   |  Red R |  Fuse n.8 [Cen
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_relay_rmi.jpeg"> 
 </p>
 
-The RMA Relay has 5 PINs.
+The RMA Relay has 5 PINs, Volvo Part number [9441161](https://www.volvopartswebstore.com/products/volvo/Relay/1167440/9441161.html) brand TYCO, VFM series,  reference A4001-X40 ([see datasheet](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/tyco_relay_vfm_series.pdf)). <br> 
+[Buy this relay on Aliexpress here](https://s.click.aliexpress.com/e/_DD4o5Jx).
 
 <br>
 
