@@ -46,7 +46,7 @@ For more information see the [Volvo wiring manual PDF](https://github.com/aeonSo
 
 # REM</p>
 Connector Pinout
-Below are the pinout assignments for the rear electronic module, models up to 2004.
+Below are the pinout assignments for the rear electronic module, models up to 2004. To view the OPEN REM hardware electronics [click this link](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)).
 
 ### Connector A
 
