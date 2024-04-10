@@ -48,8 +48,11 @@ To view which functions this module operates and which fuses it connects choose 
 
 The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).  To view the revision history of this OPEN REM [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM).
 
+<p align="center">
+   <img height="100px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_2004_rem_cem_connector_pinout.png"> 
+</p>
 
-For more information about wiring and connector pinout for this module [click here]().
+For more information about wiring and connector pinout for this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout).
 
 # Plastic Enclosure
 
