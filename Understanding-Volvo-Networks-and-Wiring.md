@@ -39,7 +39,7 @@ These control modules communicate with each other depending on the function appl
 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_2.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_2.jpg">
 </p>
 
 Using a network system can have many advantages, especially when adding or removing functions and programming function in certain control modules, such as when adjusting the interior light to stay on for different lengths of time. Being able to change and add functions can eliminate unnecessary wiring and components.
@@ -51,7 +51,7 @@ The network has two different data speeds:  250 Previous Page: The twisted wires
 Messages are transmitted from all modules in order of priority. The messages are available to all modules, and the module that needs the information uses it while the other modules ignore it.
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_3.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_3.jpg">
 </p>
 
 The example shown below shows the ECM transmitting three messages in order of priority — RPM, ECT, and fuel injection quantity.
@@ -66,7 +66,7 @@ In 2005, Volvo changed its network to a new version. The new version had faster 
 Modules containing microprocessors, relays, and fuses
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_4.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_4.jpg">
 </p>
 
 The difference is shown from the older electrical system to the new network system
@@ -91,17 +91,17 @@ The CEM communicates with other control modules and components via LIN and CAN c
   Low side transfer speed is 125 kbps.
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
 </p>
 
 Most functions on a P1 platform S40/ V50 are controlled through the CEM. The standard type of serial communication in the automotive family is the Local Interconnect Network (LIN). Volvo has used serial communication between Example of modules on the CAN network which a network is able to communicate for diagnosing problems with the vehicle. The control modules on the LIN bus communicate with the other networks via one of the modules connected to the CAN bus.
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
 </p>
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_6.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_6.jpg">
 </p>
 
 Local interconnect means that a number of control modules build a local network using their own data bus. Several LIN buses can be connected to a CAN control module. The CAN control module also controls diagnostic functions and stores all the diagnostic trouble codes. The network P1 platform S40 contains ten LIN buses and can cover up to 22 control modules when activated.
@@ -182,21 +182,15 @@ a red flag. Electrical red flags may include newly installed sound systems, elec
 Many circuits serve more than one accessory or function. Recently it was discovered that a burned brake light fuse was caused by a loose courtesy light in the ashtray. Without a good magnetic short detector 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_7.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_7.jpg">
 </p>
 
-Let's get back to wiring diagnostics. Before wasting hours of expensive diagnostic time, test all fuse circuits with a multimeter or approved test light. Remember that fuses can fail without showing signs of an obvious burnout. Since a loose or corroded fuse connector may also cause 
+Let's get back to wiring diagnostics. Before wasting hours of expensive diagnostic time, test all fuse circuits with a multimeter or approved test light. Remember that fuses can fail without showing signs of an obvious burnout. A loose or corroded fuse connector may also cause many intermittent circuit failures, thoroughly inspect and clean the fuse circuits before proceeding with your diagnosis.
 
-many intermittent circuit failures, thoroughly inspect and clean the fuse circuits before proceeding with your diagnosis.
-
-When diagnosing intermittent failures, remember that suspect 
-
-turn signal flashers, fuses, bulbs, and relays can be replaced more cheaply than they can be diagnosed. When diagnosing an intermittent lighting failure, for example, begin by cleaning the bulb sockets and installing new bulbs. This is much faster and easier than spending 
-
-a bunch of time diagnosing the problem, especially considering that a light bulb costs a couple dollars and is probably old and needs replacing any way. 
+When diagnosing intermittent failures, remember that suspect turn signal flashers, fuses, bulbs, and relays can be replaced more cheaply than they can be diagnosed. When diagnosing an intermittent lighting failure, for example, begin by cleaning the bulb sockets and installing new bulbs. This is much faster and easier than spending a bunch of time diagnosing the problem, especially considering that a light bulb costs a couple of dollars and is probably old and needs replacing anyway. 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_8.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_8.jpg">
 </p>
 
 Network with slave control units displayed on VIDA
@@ -223,7 +217,7 @@ LED-type test light
 An open circuit is the opposite of one that is shorted because it is similar to a cut wire that is not connected to anything. This can be tricky to find since, in an open circuit, there is no electricity flowing to help you locate the spot with a meter or short finder. 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_9.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_9.jpg">
 </p>
 
 This diagnostic trick uses the car's radio and any device with a large LCD display, like a calculator, to find an open circuit but only if the car's antenna mast is metal. Let's say the brake lights are not working due to an open positive feed from the brake light switch. You have already found the wire to be open somewhere by using an ohmmeter, but you don't know where and would like to shorten the search. 
@@ -231,10 +225,10 @@ This diagnostic trick uses the car's radio and any device with a large LCD displ
 Before you go ripping up the carpet and pulling interior trim out of the vehicle looking for the broken wire, grab your calculator. Start by disconnecting both ends of the line. Unplug the wiring at the light's end and also at the brake light switch, then consult a wiring diagram to make sure any other devices attached to that circuit are disconnected. 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_10.jpg">
+   <img width="90%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_10.jpg">
 </p>
 
-Connect an insulated jumper wire between the antenna mast and one end of the offending wire. Tune the car radio to a quiet unused AM channel. Turn on  the device you are using with the LCD display, like your calculator, and pass it down the offending wire. You will hear the Radio Frequency (RF) noise generated by the LCD display in the car's radio speakers as you pass the good sections of wire, and this noise will fade out  as you pass the break. You can demonstrate this test by tuning any radio to a quiet AM station and passing an LCD display device over the antenna.
+Connect an insulated jumper wire between the antenna mast and one end of the offending wire. Tune the car radio to a quiet unused AM channel. Turn on the device you are using with the LCD display, like your calculator, and pass it down the offending wire. You will hear the Radio Frequency (RF) noise generated by the LCD display in the car's radio speakers as you pass the good sections of wire, and this noise will fade out as you pass the break. You can demonstrate this test by tuning any radio to a quiet AM station and passing an LCD display device over the antenna.
 
 To say the least, troubleshooting networking and wiring problems can be very overwhelming, but stick 
 
@@ -242,7 +236,7 @@ To say the least, troubleshooting networking and wiring problems can be very ove
 
 
 <p align="center">
-   <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_11.jpg">
+   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_11.jpg">
 </p>
 
 
