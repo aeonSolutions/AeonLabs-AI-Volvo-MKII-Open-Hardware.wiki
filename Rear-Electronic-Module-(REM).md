@@ -72,7 +72,7 @@ For more information about wiring and connector pinout for this module [click he
 
 - Microcontroller running at 240MHz with 16MB of storage and 512Kb of RAM
 
-# Plastic Enclosure
+## Plastic Enclosure
 
 <p align="center">
 <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_enclosure_front.jpg">
