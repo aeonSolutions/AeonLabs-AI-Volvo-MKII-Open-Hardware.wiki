@@ -40,15 +40,12 @@ These control modules communicate with each other depending on the function appl
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_2.jpg">
+<br> <sup> Figure 2 - Wiring and fuses through the years </sup>
 </p>
 
-Using a network system can have many advantages, especially when adding or removing functions and programming function in certain control modules, such as when adjusting the interior light to stay on for different lengths of time. Being able to change and add functions can eliminate unnecessary wiring and components.
+Using a network system can have many advantages, especially when adding or removing functions and programming functions in certain control modules, such as when adjusting the interior light to stay on for different lengths of time. Being able to change and add functions can eliminate unnecessary wiring and components.
 
-In the above example the ECM, TCM, and BCM all Wiring and fuses control their own functions. through the years The other functions work off of these three modules. All are connected by two wires that are twisted together.
-
-The network has two different data speeds:  250 Previous Page: The twisted wires connecting each module and 125 kbps (kilobits per second). The faster speed is for the modules that require fast updating like the ECM, and the lower speed is for the electric windows. The CEM adapts the data speed between the two sections.
-
-Messages are transmitted from all modules in order of priority. The messages are available to all modules, and the module that needs the information uses it while the other modules ignore it.
+In the example below, the ECM, TCM, and BCM all Wiring and fuses control their own functions. through the years The other functions work off of these three modules. All are connected by two wires that are twisted together. The network has two different data speeds:  250 Previous Page: The twisted wires connecting each module and 125 kbps (kilobits per second). The faster speed is for the modules that require fast updating like the ECM, and the lower speed is for the electric windows. The CEM adapts the data speed between the two sections. Messages are transmitted from all modules in order of priority. The messages are available to all modules, and the module that needs the information uses it while the other modules ignore it.
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_3.jpg">
@@ -71,7 +68,6 @@ In 2005, Volvo changed its network to a new version. The new version had faster 
 
 The difference is shown from the older electrical system to the new network system
 
-
 # Controller Area Network (CAN) System
 Diagnostic communication through VIDA is now on the high-speed side through the CEM. The CEM now has two connectors — one from the engine compartment and one from the passenger compartment. 
 
@@ -79,37 +75,26 @@ Diagnostic communication through VIDA is now on the high-speed side through the 
 - The SWM and the SAS are now combined into one module.
 - The DDM and PDM now have new hardware, processors, and software. 
 
-The CAN System is divided into two systems — one is high speed that controls driveline and chassis functions, and one is lower speed for comfort and body functions.
-
-The granddaddy of all modules in the network is the CEM. This master module has two processors. One is connected to both the high and low side, and the other is only to the low side. The CEM is under the dash on the passenger side for P1 S40/V50 models, behind the glove compartment. This module contains the blueprint of the vehicle. 
-
-The CEM communicates with other control modules and components via LIN and CAN communications. The CEM is connected to the data link on both high and low sides and can communicate via VIDA.
+The CAN System is divided into two systems — one is high speed that controls driveline and chassis functions, and one is lower speed for comfort and body functions. The granddaddy of all modules in the network is the CEM. This master module has two processors. One is connected to both the high and low side, and the other is only to the low side. The CEM is under the dash on the passenger side for P1 S40/V50 models, behind the glove compartment. This module contains the blueprint of the vehicle. The CEM communicates with other control modules and components via LIN and CAN communications. The CEM is connected to the data link on both high and low sides and can communicate via VIDA.
 
 - SRS – Supplemental Restraint System![](Aspose.Words.f9906303-5fac-4a33-bb79-cd76e94fb008.009.png)
 - TRM – Trailer Module
 
-  The low-side transfer speed is 125 kbps.
+The low-side transfer speed is 125 kbps.
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
-<br> <sup> Figure 4 - </sup>
+<br> <sup> Figure 5 - </sup>
 </p>
 
 Most functions on a P1 platform S40/ V50 are controlled through the CEM. The standard type of serial communication in the automotive family is the Local Interconnect Network (LIN). Volvo has used serial communication between Example of modules on the CAN network which a network is able to communicate for diagnosing problems with the vehicle. The control modules on the LIN bus communicate with the other networks via one of the modules connected to the CAN bus.
 
 <p align="center">
-   <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
-<br> <sup> Figure 4 - </sup>
-</p>
-
-<p align="center">
    <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_6.jpg">
-<br> <sup> Figure 4 - </sup>
+<br> <sup> Figure 6 - </sup>
 </p>
 
-Local interconnect means that a number of control modules build a local network using their own data bus. Several LIN buses can be connected to a CAN control module. The CAN control module also controls diagnostic functions and stores all the diagnostic trouble codes. The network P1 platform S40 contains ten LIN buses and can cover up to 22 control modules when activated.
-
-Listed below are the slave modules. These units have a smaller computer capacity and only operate when told to by a master control unit. Each slave is matched up to a master control module.
+Local interconnect means that a number of control modules build a local network using their own data bus. Several LIN buses can be connected to a CAN control module. The CAN control module also controls diagnostic functions and stores all the diagnostic trouble codes. The network P1 platform S40 contains ten LIN buses and can cover up to 22 control modules when activated. Listed below are the slave modules. These units have a smaller computer capacity and only operate when told to by a master control unit. Each slave is matched up to a master control module.
 
 |Slave|Master|
 | - | - |
@@ -158,31 +143,17 @@ The communication speed between these modules is approximately 10 kbps.
 
 When using VIDA for diagnostics, it is critical that all control modules in the vehicle are connected and respond to the VIDA connection. When a vehicle 
  is read out, some of the control modules may not respond. In this case, you need to correct the issues with the control modules before proceeding with 
- the actual fault tracing. The Network page helps you identify issues on the network in the vehicle. Such an issue could be a connection issue, or it could be that the hardware itself is malfunctioning.
+ the actual fault tracing. The Network page helps you identify issues on the network in the vehicle. Such an issue could be a connection issue, or it could be that the hardware itself is malfunctioning. The Control Module panel in VIDA is set up in graph form. The graph reflects the vehicle's network with all control module status at the latest readout. The color of the control modules varies depending on the status.
 
-The Control Module panel in VIDA is set up in graph form. The graph reflects the vehicle's network with all control module status at the latest readout. The color of the control modules varies depending on the status.
+- Green means active and the control module is responsive to communication. 
+- Red means not responding, and no communication.
+- Gray means the control module is not part of this vehicle's configuration.
 
-Green means active and the control module is responsive to communication. 
-
-Red means not responding, and no communication.
-
-Gray means the control module is not part of this vehicle's configuration.
-
-All related documents for the selected control 
-
-module are listed in the Reference Information panel. Identification detail parameters are presented under the ECU Identification tab. These details are only accessible when selecting a control module that is responsive to communication in green. 
-
-Circuit failures are usually, but not always, due to corrosion at an electrical connection or a loose wire at a connector. Use a corrosion inhibitor to clean connections and replace the connector if wires are broken.
-
-Engine computers and body grounds should be checked first, especially if the vehicle has been in an accident. 
+All related documents for the selected control module are listed in the Reference Information panel. Identification detail parameters are presented under the ECU Identification tab. These details are only accessible when selecting a control module that is responsive to communication in green. Circuit failures are usually, but not always, due to corrosion at an electrical connection or a loose wire at a connector. Use a corrosion inhibitor to clean connections and replace the connector if wires are broken. Engine computers and body grounds should be checked first, especially if the vehicle has been in an accident. 
 
 Keep in mind that most electrical systems, when left untouched, perform very reliably. When they do fail the failure will be predictable, such as a bad current or ground connection. A blown fuse is often the problem. Most predictable failures can be solved within a couple of hours. Then, on the other hand, testing a fuel pump relay or a cooling fan switch can create multiple failures with unpredictable outcomes. 
 
-A burning wire within a wiring harness can be a problem. Obvious tampering should always create 
-
-a red flag. Electrical red flags may include newly installed sound systems, electrical accessories, trailer brakes, and auxiliary lighting.
-
-Many circuits serve more than one accessory or function. Recently it was discovered that a burned brake light fuse was caused by a loose courtesy light in the ashtray. Without a good magnetic short detector 
+A burning wire within a wiring harness can be a problem. Obvious tampering should always create a red flag. Electrical red flags may include newly installed sound systems, electrical accessories, trailer brakes, and auxiliary lighting. Many circuits serve more than one accessory or function. Recently it was discovered that a burned brake light fuse was caused by a loose courtesy light in the ashtray. Without a good magnetic short detector 
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_7.jpg">
@@ -226,16 +197,11 @@ Before you go ripping up the carpet and pulling interior trim out of the vehicle
 <br> <sup> Figure 10 - LED-type test light</sup>
 </p>
 
-Connect an insulated jumper wire between the antenna mast and one end of the offending wire. Tune the car radio to a quiet unused AM channel. Turn on the device you are using with the LCD display, like your calculator, and pass it down the offending wire. You will hear the Radio Frequency (RF) noise generated by the LCD display in the car's radio speakers as you pass the good sections of wire, and this noise will fade out as you pass the break. You can demonstrate this test by tuning any radio to a quiet AM station and passing an LCD display device over the antenna.
-
-To say the least, troubleshooting networking and wiring problems can be very overwhelming, but stick 
-
-• to the basics and try not to overthink them. 
-
+Connect an insulated jumper wire between the antenna mast and one end of the offending wire. Tune the car radio to a quiet unused AM channel. Turn on the device you are using with the LCD display, like your calculator, and pass it down the offending wire. You will hear the Radio Frequency (RF) noise generated by the LCD display in the car's radio speakers as you pass the good sections of wire, and this noise will fade out as you pass the break. You can demonstrate this test by tuning any radio to a quiet AM station and passing an LCD display device over the antenna. To say the least, troubleshooting networking and wiring problems can be very overwhelming, but stick to the basics and try not to overthink them. 
 
 <p align="center">
    <img width="50%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_11.jpg">
-<br> <sup> Figure 4 - </sup>
+<br> <sup> Figure 11 - A Digital multimeter</sup>
 </p>
 
 
