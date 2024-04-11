@@ -54,7 +54,7 @@ The KiCad footprints for this open hardware electronics can be found [here](http
 
 For more information about wiring and connector pinout for this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout).
 
-# Hardware Functionalities
+## Hardware Functionalities
 - Power management
  - Voltage sense in all relays
  - active power monitoring
