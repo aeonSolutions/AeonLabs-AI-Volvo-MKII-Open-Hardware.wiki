@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  Fuse Boxes
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  Wiring, Fuse Boxes and Relay Diagrams  >>  Fuse Boxes
 
 <div align="justify">
 
