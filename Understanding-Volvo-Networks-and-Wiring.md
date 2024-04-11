@@ -14,7 +14,7 @@ Last update 11-04-2024
 </p>
 
 
-# Introduction
+# Introduction <sup>(1) </ssup>
 Through the years, Volvo vehicles have changed not only in appearance and capabilities but also in the vehicles' computer communication and wiring systems. Electrical circuits have become more complex with the addition and interconnection of various systems in Volvos and other vehicles. In the early years, the electrical system was relatively simple with just a few functions. Most systems operated on a 12-volt system and were operated by a switch, by adding or removing 12 volts. You can imagine how complex the systems with wiring and control modules have become. There was a time when you could have a wiring diagram on one or two pages. Today each system is on one or two pages. The number of fuses, wires, and components has increased due to the variety of electrical functions in vehicles today.
 
 Control modules, sometimes called computers or even nodes, are used in the modern electrical system. Each function has a different module, such as alarm systems, cruise control, and other electrical functions. In a network, the various units are known as modules. Most functions don't have a separate control module but rather use the control module they are close to. There are slave modules that are of smaller capacity and only operate when told by a master module. Here are some of the control modules and their abbreviations. 
@@ -205,5 +205,8 @@ Connect an insulated jumper wire between the antenna mast and one end of the off
 <br> <sup> Figure 11 - A Digital multimeter</sup>
 </p>
 
+
+#### References and sources
+(1) Unknown author ; found on Google 
 
 </div>
