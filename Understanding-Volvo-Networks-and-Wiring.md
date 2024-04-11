@@ -5,8 +5,9 @@
 Last update 11-04-2024
 </div>
 
-<div align="justify">
+<br>
 
+<div align="justify">
 
 <p align="center">
    <img width="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_1.jpg">
