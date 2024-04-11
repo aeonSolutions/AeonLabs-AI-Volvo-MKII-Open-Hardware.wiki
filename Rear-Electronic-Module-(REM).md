@@ -54,6 +54,24 @@ The KiCad footprints for this open hardware electronics can be found [here](http
 
 For more information about wiring and connector pinout for this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout).
 
+# Hardware Functionalities
+- Power management
+ - Voltage sense in all relays
+ - active power monitoring
+
+- CANBUS FD communications
+  - Data Fingerprint ID for communications
+  - Independent microcontroller for communications
+- this REM allows adding more modules, it has a selectable CAN termination
+
+- USB-C connection 
+  - for firmware updates / upgrades 
+  - installation of Custom firmware possible ( tunning) 
+  - for local troubleshooting or errors on the module and on the CANBUS network 
+- Status RGB LED
+
+- Microcontroller running at 240MHz with 16MB of storage and 512Kb of RAM
+
 # Plastic Enclosure
 
 <p align="center">
