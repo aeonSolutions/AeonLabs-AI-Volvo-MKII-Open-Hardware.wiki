@@ -213,6 +213,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
   - Relay box in the cargo compartment
 
 - Wiring Harness
+  - ✓ 🟢 [Understanding Volvo Networks and Wiring](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Understanding-Volvo-Networks-and-Wiring)
   - ✓ 🟢 🆕 [Engine Bay Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Bay-Wiring-Harness)
   - 🟡 [Engine Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Wiring-Harness)
   - Passenger Compartment 
