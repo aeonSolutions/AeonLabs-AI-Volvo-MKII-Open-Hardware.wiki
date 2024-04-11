@@ -52,6 +52,7 @@ Messages are transmitted from all modules in order of priority. The messages are
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_3.jpg">
+<br> <sup> Figure 3 - Modules containing microprocessors, relays, and fuses</sup>
 </p>
 
 The example shown below shows the ECM transmitting three messages in order of priority — RPM, ECT, and fuel injection quantity.
@@ -63,10 +64,9 @@ The example shown below shows the ECM transmitting three messages in order of pr
 #Network Changes
 In 2005, Volvo changed its network to a new version. The new version had faster processors, higher quality, and lower production costs. There is higher speed on the high-speed network which is now 500 kbps instead of the previous 250.
 
-Modules containing microprocessors, relays, and fuses
-
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_4.jpg">
+<br> <sup> Figure 4 - </sup>
 </p>
 
 The difference is shown from the older electrical system to the new network system
@@ -75,7 +75,7 @@ The difference is shown from the older electrical system to the new network syst
 # Controller Area Network (CAN) System
 Diagnostic communication through VIDA is now on the high-speed side through the CEM. The CEM now has two connectors — one from the engine compartment and one from the passenger compartment. 
 
-- Alarm responsibility now goes through REM module and not through the CEM module.
+- Alarm responsibility now goes through the REM module and not through the CEM module.
 - The SWM and the SAS are now combined into one module.
 - The DDM and PDM now have new hardware, processors, and software. 
 
@@ -88,20 +88,23 @@ The CEM communicates with other control modules and components via LIN and CAN c
 - SRS – Supplemental Restraint System![](Aspose.Words.f9906303-5fac-4a33-bb79-cd76e94fb008.009.png)
 - TRM – Trailer Module
 
-  Low side transfer speed is 125 kbps.
+  The low-side transfer speed is 125 kbps.
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
+<br> <sup> Figure 4 - </sup>
 </p>
 
 Most functions on a P1 platform S40/ V50 are controlled through the CEM. The standard type of serial communication in the automotive family is the Local Interconnect Network (LIN). Volvo has used serial communication between Example of modules on the CAN network which a network is able to communicate for diagnosing problems with the vehicle. The control modules on the LIN bus communicate with the other networks via one of the modules connected to the CAN bus.
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_5.jpg">
+<br> <sup> Figure 4 - </sup>
 </p>
 
 <p align="center">
    <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_6.jpg">
+<br> <sup> Figure 4 - </sup>
 </p>
 
 Local interconnect means that a number of control modules build a local network using their own data bus. Several LIN buses can be connected to a CAN control module. The CAN control module also controls diagnostic functions and stores all the diagnostic trouble codes. The network P1 platform S40 contains ten LIN buses and can cover up to 22 control modules when activated.
@@ -183,6 +186,7 @@ Many circuits serve more than one accessory or function. Recently it was discove
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_7.jpg">
+<br> <sup> Figure 7 - Network with slave control units displayed on VIDA</sup>
 </p>
 
 Let's get back to wiring diagnostics. Before wasting hours of expensive diagnostic time, test all fuse circuits with a multimeter or approved test light. Remember that fuses can fail without showing signs of an obvious burnout. A loose or corroded fuse connector may also cause many intermittent circuit failures, thoroughly inspect and clean the fuse circuits before proceeding with your diagnosis.
@@ -191,13 +195,8 @@ When diagnosing intermittent failures, remember that suspect turn signal flasher
 
 <p align="center">
    <img width="80%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_8.jpg">
+<br> <sup> Figure 8 - The network page on VIDA!</sup>
 </p>
-
-Network with slave control units displayed on VIDA
-
-The network page on VIDA![](Aspose.Words.f9906303-5fac-4a33-bb79-cd76e94fb008.012.jpeg)
-
-
 
 the problem would have been difficult to solve since a relationship between a brake light and an ashtray light isn't immediately logical. In other unlikely cases, it was learned that an instrument cluster fuse also supplies field current to the alternator. The moral of the story is to never rule out the effect of one circuit on another.
 
@@ -209,15 +208,13 @@ For the technician working alone, this feature is a real-time saver, especially 
 
 You know how hard it is to find a pinched wire from a bolt or screw hidden under the dash. A good short detector will help you quickly locate concealed short-to-ground circuits. For about 60 dollars, it's a great time saver for you and your customers alike. 
 
-Frayed wires at connector![](Aspose.Words.f9906303-5fac-4a33-bb79-cd76e94fb008.013.jpeg)![](Aspose.Words.f9906303-5fac-4a33-bb79-cd76e94fb008.014.png)
-
-LED-type test light
 
 #Tips on Finding Open Circuits
 An open circuit is the opposite of one that is shorted because it is similar to a cut wire that is not connected to anything. This can be tricky to find since, in an open circuit, there is no electricity flowing to help you locate the spot with a meter or short finder. 
 
 <p align="center">
    <img width="50%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_9.jpg">
+<br> <sup> Figure 9 - Frayed wires at connector</sup>
 </p>
 
 This diagnostic trick uses the car's radio and any device with a large LCD display, like a calculator, to find an open circuit but only if the car's antenna mast is metal. Let's say the brake lights are not working due to an open positive feed from the brake light switch. You have already found the wire to be open somewhere by using an ohmmeter, but you don't know where and would like to shorten the search. 
@@ -226,6 +223,7 @@ Before you go ripping up the carpet and pulling interior trim out of the vehicle
 
 <p align="center">
    <img width="50%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_10.jpg">
+<br> <sup> Figure 10 - LED-type test light</sup>
 </p>
 
 Connect an insulated jumper wire between the antenna mast and one end of the offending wire. Tune the car radio to a quiet unused AM channel. Turn on the device you are using with the LCD display, like your calculator, and pass it down the offending wire. You will hear the Radio Frequency (RF) noise generated by the LCD display in the car's radio speakers as you pass the good sections of wire, and this noise will fade out as you pass the break. You can demonstrate this test by tuning any radio to a quiet AM station and passing an LCD display device over the antenna.
@@ -237,6 +235,7 @@ To say the least, troubleshooting networking and wiring problems can be very ove
 
 <p align="center">
    <img width="50%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Understanding_Volvo_Networks_and_Wiring_11.jpg">
+<br> <sup> Figure 4 - </sup>
 </p>
 
 
