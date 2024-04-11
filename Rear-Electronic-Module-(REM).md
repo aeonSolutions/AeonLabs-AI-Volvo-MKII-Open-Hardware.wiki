@@ -70,7 +70,7 @@ For more information about wiring and connector pinout for this module [click he
   - for local troubleshooting or errors on the module and on the CANBUS network 
 - Status RGB LED
 
-- Microcontroller running at 240MHz with 16MB of storage and 512Kb of RAM
+- Microcontroller running at 240MHz with 8MB of storage and 512Kb of RAM
 
 ## Plastic Enclosure
 
