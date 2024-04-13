@@ -77,6 +77,7 @@ RSH6 | Shunt, brake light REM 20/31 |  POS 1 Yellow Y | POS 2 2x Yellow
 
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_shunt_srh.png"> 
+<img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_CEM_shunt_dissassembled.fw.png">
 </p>
 
 The SHH Shunt resistor has 5 PINs, Volvo Part number [9442190A](). Brand Volvo Original. <br> 
