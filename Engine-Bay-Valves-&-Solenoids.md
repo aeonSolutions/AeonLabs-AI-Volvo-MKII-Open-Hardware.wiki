@@ -15,6 +15,6 @@ Last update 21-04-2024
 - ✓ 🟢 [HVAC Pressure Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/HVAC-Pressure-Switch)
 
 ### LPG
-- ✓ 🟢 LPG pipeline valve
+- ✓ 🟢 LPG pipeline valve (x2)
 
 </div>
