@@ -14,4 +14,7 @@ Last update 07-04-2024
 - [Camshaft Variable Timing Solenoid Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Variable-Timing-Solenoid-Valve)
 - ✓ 🟢 [HVAC Pressure Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/HVAC-Pressure-Switch)
 
+### LPG
+- ✓ 🟢 LPG pipeline valve
+
 </div>
