@@ -20,7 +20,7 @@ Last update 22-04-2024
   - [Gasoline Tank Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
   - [LPG Tank Level Sensor]()
 - Engine
-  - [Coolant Temperature sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Coolant-Temperature-sensor)
+  - ✓ 🟢 [Coolant Temperature sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Coolant-Temperature-sensor)
   - ✓ 🟢 [Sensor Level Coolant Tank ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Expansion-tank-‐-Coolant-tank)
   - ✓ 🟡 [Electronic Throttle control module (ETM)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Throttle-control-module-(ETM))
     - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
