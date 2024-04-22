@@ -11,18 +11,36 @@ Last update 22-04-2024
 </p>
 
 
-### Connector Pinout
-The coolant tank uses a 2-pin connector
+### Connector 10-pin connector
  
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
-|  1  | +12V Right side Light |   White                 |
-|  2  |    Right side Switch  |   Blue                  |
-|  3  |       Ground          |   Brown                 |
-|  4  |    Left side Switch   |   Blue                  |
-|  5  | +12V Left side light  |   White                 |
+|  1  |   |                   |
+|  2  |   |                    |
+|  3  |   |                    |
+|  4  |   |                    |
+|  5  |   |                    |
+|  5  |   |                    |
+|  5  |   |                    |
+|  5  |   |                    |
+|  5  |   |                    |
+|  5  |   |                    |
 
 <sup> PIN from top left to bottom right</sup>
 
+### Connector 7-pin connector
+ 
+| PIN |        Function       |  Wire colors            |
+|-----|-----------------------|-------------------------|
+|  1  |   |                    |
+|  2  |       |                    |
+|  3  |         |                    |
+|  4  |        |                     |
+|  5  |    |                    |
+|  6  |    |                    |
+|  7  |    |                   |
+
+
+<sup> PIN from top left to bottom right</sup>
 
 </div>
