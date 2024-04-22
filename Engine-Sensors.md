@@ -28,7 +28,6 @@ Last update 22-04-2024
 - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 - ✓ 🟢 [Air Conditioning HVAC Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Conditioning-HVAC-Sensor)
 - Oil Level Sensors
-  - Oil Level Sensors
   - ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
   - ✓ 🟢 [Brake Master Cylinder Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Brake-Master-Cylinder-Reservoir)
   - ✓ 🟢 [Engine Oil Level Sensor]()
