@@ -15,4 +15,16 @@ The washer fluid reservoir uses a magnetic sensor to detect the water level. Thi
    <img height="500" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_washer_fluid_reservoir.png"> 
 </p>
 
+### Connector Pinout
+The washer fluid reservoir uses a 4-pin connector. 2 wires are used for the level sensor and 2 wires are used for the washer motor.
+ 
+| PIN |        Function       |  Wire colors            |
+|-----|-----------------------|-------------------------|
+|  1  | unused                |                         |
+|  2  | +12V DC washer motor  | yellow w/ white stripe  |
+|  3  |  common ground        |         black           |
+|  4  |  sensor signal        |      yellow             |
+
+<sup> PIN from top left to bottom right</sup>
+
 </div>
