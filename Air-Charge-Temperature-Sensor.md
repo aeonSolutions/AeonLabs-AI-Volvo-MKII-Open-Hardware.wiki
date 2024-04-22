@@ -22,10 +22,10 @@ A failed intake air temperature Sensor or air charge sensor will often have no n
 </p>
 
 ### Connector Pinout
-| PIN | Function |  Wire colors            |
-|-----|----------|-------------------------|
-|  1  |          | brown w/ black stripe  |
-|  2  |          | green w/ red stripe   |
+| PIN | Function         |  Wire colors            |
+|-----|------------------|-------------------------|
+|  1  |   Ground         | brown w/ black stripe   |
+|  2  |  +5V signal data | green w/ red stripe     |
 
 <sup> PIN from left to right</sup>
 
