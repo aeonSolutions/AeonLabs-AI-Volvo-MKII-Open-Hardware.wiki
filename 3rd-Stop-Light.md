@@ -9,7 +9,8 @@ Last update 22-04-2024
 Part number 9178936. The replacement LED bulbs are sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DmppHhH).
 
 <p align="center">
-   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_3rd_stop_led_light_connector.png"> 
+   <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_3rd_stop_led_light_connector.png"> 
+<img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_3rd_break_light.jpg">
 </p>
 
 ### Connector Pinout
