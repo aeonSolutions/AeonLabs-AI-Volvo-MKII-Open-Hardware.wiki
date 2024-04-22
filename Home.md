@@ -283,12 +283,15 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  Confort </strong> <br>
+<details><summary> <strong> 🆕 Confort </strong> <br>
 <sup> not started </sup>
 </summary>
 
 - ⌛ [Climate Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Climate-Control-Module)
-
+- Habitable Illumination
+  - [Rear](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Habitable-Illumination)
+  - [Front](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-Habitable-Illumination)
+ 
 </details>
 
 <details><summary> <strong>  Car Media </strong> <br>
