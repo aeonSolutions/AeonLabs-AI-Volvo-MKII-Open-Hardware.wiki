@@ -10,12 +10,13 @@ Part number 9483350.
 
 This brake light has a total of 20 Piranha Superflux LED lights and is sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DFpguOL). Requires desoldering and soldering materials and equipment.
 
-If soldering is not your thing you can buy [here](HTTP://www.tindie.com/stores/aeonlabs) the PCB assembly with all 20 LEDs ready to be installed into the 3rd stop housing.
-
 <p align="center">
    <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_3rd_stop_led_light_connector.png"> 
 <img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_3rd_break_light.jpg">
 </p>
+
+**Buy ready to install** <br>
+If soldering is not your thing you can buy [here](HTTP://www.tindie.com/stores/aeonlabs) the PCB assembly with all 20 LEDs ready to be installed into the 3rd stop housing.
 
 ### Connector Pinout
 The Rear Passenger Illumination uses a 5-pin green connector
