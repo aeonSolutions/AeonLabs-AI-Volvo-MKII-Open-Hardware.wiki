@@ -174,7 +174,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Electronics Management System </strong> <br>
+<details><summary> <strong> Electronics Management System </strong> <br>
 <sup> not started</sup>
 </summary>
 
