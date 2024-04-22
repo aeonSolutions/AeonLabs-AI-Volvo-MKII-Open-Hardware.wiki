@@ -10,7 +10,7 @@ Last update 22-04-2024
 <sup> <a href="https://usparts.volvocars.com/p/Volvo__S60/Washer-Fluid-Reservoir/42827930/30649920.html"> Part Number: 30649920</a> </sup>
 
 <p align="center">
-   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_license_plate_trunk_lid_connector.png"> 
+   <img height="500" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_washer_fluid_reservoir.png"> 
 </p>
 
 </div>
