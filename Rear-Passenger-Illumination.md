@@ -6,7 +6,7 @@
 Last update 22-04-2024
 </div>
 
-Part number 9178936.
+Part number 9178936. The replacement LED bulbs are sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DmppHhH).
 
 <p align="center">
    <img height="400" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_rear_passenger_illumination.jpg"> 
