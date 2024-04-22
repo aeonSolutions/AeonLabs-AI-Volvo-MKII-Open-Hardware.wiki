@@ -32,7 +32,7 @@ Last update 22-04-2024
   - ✓ 🟢 [Brake Master Cylinder Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Brake-Master-Cylinder-Reservoir)
   - ✓ 🟢 [Engine Oil Level Sensor]()
 
-- ? 3 wire sensor
+
 - 1 wire red  w/ white stripe 
 - 1 wire green w/ red stripe / alternator
 - 1 wire light gay
