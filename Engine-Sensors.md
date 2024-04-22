@@ -12,6 +12,10 @@ Last update 22-04-2024
   - ✓ 🟢 [Mass Air Flow (MAF) Sensor & Inlet Air Temperature (IAT) sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Mass-Air-Flow-(MAF)-Sensor-&-Inlet-Air-Temperature-(IAT)-sensor)
   - ✓ 🟢 [Air Charge Temperature Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Charge-Temperature-Sensor)
   - ✓ 🟢 [Manifold Absolute Pressure (MAP) Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Manifold-Absolute-Pressure-(MAP)-Sensor)
+- Exhaust
+  - ✓ 🟢 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
+  - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
+
 - Fuel Level Sensors
   - [Gasoline Tank Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
   - [LPG Tank Level Sensor]()
@@ -25,8 +29,7 @@ Last update 22-04-2024
   - 🟡 [Camshaft Position Sensor (CMP)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Position-Sensor-(CMP))
   - ✓ 🟢 2x [Knock Ignition Sensor (KIS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Knock-Ignition-Sensor-(KIS))
   - ✓ 🟡 [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) / Accelerator Pedal Control / [Throttle Position Sensor (TPS)
-  - ✓ 🟢 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
-  - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
+
 - Oil Level Sensors
   - ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
   - ✓ 🟢 [Brake Master Cylinder Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Brake-Master-Cylinder-Reservoir)
