@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 07-04-2024
+Last update 22-04-2024
 </div>
 
 # Camshaft Position Sensor (CMP)
@@ -18,5 +18,16 @@ The Camshaft Position Sensor is an inductive 2-wire sensor with a typical perman
 <p align="center">
   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_cramshaft_sensor_connector.png">
 </p>
+
+### Connector Pinout
+The coolant tank uses a 3-pin connector
+ 
+| PIN |        Function       |  Wire colors            |
+|-----|-----------------------|-------------------------|
+|  1  |       +5V             |  Red                    |
+|  2  |   +5V signal data     |  Blue                   |
+|  3  |   Ground              |  Black                  |
+
+<sup> PIN from top left to bottom right</sup>
 
 </div>
