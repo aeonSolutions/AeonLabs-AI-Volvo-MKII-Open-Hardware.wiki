@@ -21,6 +21,7 @@ The coolant tank uses a 2-pin connector
 |  3  |       Ground          |   Brown                 |
 |  4  |    Left side Switch   |   Blue                  |
 |  5  | +12V Left side light  |   White                 |
+
 <sup> PIN from top left to bottom right</sup>
 
 </div>
