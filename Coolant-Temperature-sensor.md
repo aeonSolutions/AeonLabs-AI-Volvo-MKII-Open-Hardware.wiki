@@ -20,4 +20,14 @@ If your engine coolant temperature sensor has failed, you may notice one of seve
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_coolant_temp_sensor_connector.png">
 </p>
 
+### Connector Pinout
+The coolant temperature sensor uses a 2-pin connector
+ 
+| PIN |        Function       |  Wire colors                |
+|-----|-----------------------|-----------------------------|
+|  1  |       Ground          |  Brown w/ Black stripe      |
+|  2  |   +5V signal data     |  light gray w/ red stripe   |
+
+<sup> PIN from top left to bottom right</sup>
+
 </div>
