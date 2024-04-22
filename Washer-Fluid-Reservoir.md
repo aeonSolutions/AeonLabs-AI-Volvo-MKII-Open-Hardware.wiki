@@ -9,6 +9,8 @@ Last update 22-04-2024
 
 <sup> <a href="https://usparts.volvocars.com/p/Volvo__S60/Washer-Fluid-Reservoir/42827930/30649920.html"> Part Number: 30649920</a> </sup>
 
+The washer fluid reservoir uses a magnetic sensor to detect the water level. This is a 2-wire sensor with only two signal states: ON or OFF. On means there's water in the tank, OFF means low level or no water. 
+ 
 <p align="center">
    <img height="500" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_washer_fluid_reservoir.png"> 
 </p>
