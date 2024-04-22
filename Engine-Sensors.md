@@ -12,7 +12,9 @@ Last update 22-04-2024
 - ✓ 🟢 [Mass Air Flow (MAF) Sensor & Inlet Air Temperature (IAT) sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Mass-Air-Flow-(MAF)-Sensor-&-Inlet-Air-Temperature-(IAT)-sensor)
 - ✓ 🟢 [Air Charge Temperature Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Charge-Temperature-Sensor)
 - ✓ 🟢 [Manifold Absolute Pressure (MAP) Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Manifold-Absolute-Pressure-(MAP)-Sensor)
-- [Fuel Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
+- Fuel Level Sensors
+  - [Gasoline Tank Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
+  - [LPG Tank Level Sensor]()
 - Engine & Radiator Coolant
   - [Coolant Temperature sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Coolant-Temperature-sensor)
   - ✓ 🟢 [Sensor Level Coolant Tank ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Expansion-tank-‐-Coolant-tank)
@@ -24,8 +26,12 @@ Last update 22-04-2024
 - ✓ 🟡 [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) / Accelerator Pedal Control / [Throttle Position Sensor (TPS)
 - ✓ 🟢 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
 - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
-- ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
 - ✓ 🟢 [Air Conditioning HVAC Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Conditioning-HVAC-Sensor)
+- Oil Level Sensors
+  - Engine Oil Level Sensor
+  - ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
+  - Break Oil Level Sensor
+
 
 - ? 3 wire sensor
 - 1 wire red  w/ white stripe 
@@ -34,7 +40,5 @@ Last update 22-04-2024
 - 1 wire brown
 - 1 wire radiator fan / purple 
 
-### LPG
-- ✓ 🟢 Fuel Sensor
 
 </div>
