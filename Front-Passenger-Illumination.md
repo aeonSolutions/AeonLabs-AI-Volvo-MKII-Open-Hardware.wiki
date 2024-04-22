@@ -14,7 +14,8 @@ Last update 22-04-2024
 
 
 ### Connector 10-pin connector
- 
+ This is a green connector.
+
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
 |  1  |                       |    Brown
@@ -31,7 +32,7 @@ Last update 22-04-2024
 <sup> PIN from top left to bottom right</sup>
 
 ### Connector 7-pin connector
-This connector is for P2 Volvos with sunroof. 
+This is a green connector for P2 Volvos with a sunroof. 
  
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
