@@ -25,7 +25,7 @@ If the mass air flow sensor or MAF meter in your Volvo S60 is failing, you’ll 
 |  2  |          |  white w/ purple stripe      |
 |  3  |          |  Light gray w/ white stripe  |
 |  4  |          |  Green                       |
-|  5  |     #    |                              |
+|  5  |    #     |                              |
 
 <sup> pin from left to right </sup>
 
