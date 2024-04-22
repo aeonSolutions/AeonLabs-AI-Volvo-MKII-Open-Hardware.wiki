@@ -174,13 +174,13 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> Electronics Management System </strong> <br>
+<details><summary> <strong> 🆕 Electronics Management System </strong> <br>
 <sup> not started</sup>
 </summary>
 
 - ⌛ [Central Electronics Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Central-Electronics-Module-(CEM)) (CEM) (1998-2004)
   - 🟢 [Ignition Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Ignition-Switch)
-- 🟡 🆕 [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)) (REM) (1998-2004)
+- 🟡 [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)) (REM) (1998-2004)
 
 </details>
 
@@ -201,7 +201,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <sup> next: fabrication</sup>
 </summary>
 
-- ✓ 🟢 🆕 [Fuse Boxes Diagrams](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
+- ✓ 🟢 [Fuse Boxes Diagrams](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuse-Boxes)
   - Engine compartment fuse box
   - Fuse box in the passenger compartment within the sound barrier on the driver’s side
   - Fuse panel in the passenger compartment at dashboard end on driver’s side
@@ -239,7 +239,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 - windshield
-  - ✓ 🟢 🆕 [cleaning Water tank](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-cleaning-water-tank)
+  - ✓ 🟢 [cleaning Water tank](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-cleaning-water-tank)
   - ⌛ [rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
   - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
   - ✓ 🟢 [Left Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Left-Side-Rear-Mirror)
@@ -317,7 +317,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  Headlights, Backlights, Turn Signals and Fog Lights</strong> <br>
+<details><summary> <strong> 🆕 Headlights, Backlights, Turn Signals and Fog Lights</strong> <br>
 <sup> not started </sup>
 </summary>
 
