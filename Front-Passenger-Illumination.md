@@ -15,16 +15,16 @@ Last update 22-04-2024
  
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
-|  1  |   |                   |    Brown
-|  2  |   |                   |   
-|  3  |   |                   |   Blue
-|  4  |   |                   |   Yellow
-|  5  |   |                   |    
-|  6  |   |                   |   White
-|  7  |   |                   |   Green w/ yellow stripe
-|  8  |   |                   |   Light Gray
-|  9  |   |                   |   Purple w/ white stripe
-|  10  |   |                  |
+|  1  |                       |    Brown
+|  2  |                       |   
+|  3  |                       |   Blue
+|  4  |                       |   Yellow
+|  5  |                       |    
+|  6  |                       |   White
+|  7  |                       |   Green w/ yellow stripe
+|  8  |                       |   Light Gray
+|  9  |                       |   Purple w/ white stripe
+|  10 |                       |
 
 <sup> PIN from top left to bottom right</sup>
 
