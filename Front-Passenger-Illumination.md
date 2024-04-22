@@ -29,6 +29,7 @@ Last update 22-04-2024
 <sup> PIN from top left to bottom right</sup>
 
 ### Connector 7-pin connector
+This connector is for P2 Volvos with sunroof. 
  
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
