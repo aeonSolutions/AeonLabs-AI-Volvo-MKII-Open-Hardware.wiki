@@ -12,7 +12,6 @@ Last update 21-04-2024
 - [Engine Cooling Fan Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Cooling-Fan-Control-Module)
 - ✓ 🟢 2x [Boost Control Solenoid](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Boost-Control-Solenoid)
 - [Camshaft Variable Timing Solenoid Valve](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Variable-Timing-Solenoid-Valve)
-- ✓ 🟢 [HVAC Pressure Switch](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/HVAC-Pressure-Switch)
 
 ### LPG
 - ✓ 🟢 LPG pipeline valve (x2)
