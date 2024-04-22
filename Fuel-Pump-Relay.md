@@ -12,8 +12,8 @@ Last update 15-02-2024
 <br>
 
 <p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_fuel_pump_connector.png">
    <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_fuel_pump.jpg">
-   <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_2001_fuel_relay_box.jpg">
 </p>
 
 <br>
@@ -26,7 +26,7 @@ Video on YouTube showing the replacement of a fuel pump in a Volvo S60
 </p>
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_fuel_pump_connector.png">
+
 </p>
 
 
