@@ -12,7 +12,7 @@ Last update 22-04-2024
 
 
 ### Connector Pinout
-The Rear Passenger Illumination uses a 5-pin connector
+The Rear Passenger Illumination uses a 5-pin light gray connector
  
 | PIN |        Function       |  Wire colors            |
 |-----|-----------------------|-------------------------|
