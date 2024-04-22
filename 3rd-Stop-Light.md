@@ -6,7 +6,9 @@
 Last update 22-04-2024
 </div>
 
-Part number 9483350. This brake light has a total of 20 Piranha Superflux LED lights and is sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DFpguOL).
+Part number 9483350. 
+
+This brake light has a total of 20 Piranha Superflux LED lights and is sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DFpguOL). Requires desoldering and soldering materials and equipment.
 
 <p align="center">
    <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_3rd_stop_led_light_connector.png"> 
