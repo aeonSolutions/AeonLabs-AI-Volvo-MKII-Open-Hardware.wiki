@@ -23,7 +23,7 @@ The washer fluid reservoir uses a 4-pin connector. 2 wires are used for the leve
 |  1  | unused                |                         |
 |  2  | +12V DC washer motor  | yellow w/ white stripe  |
 |  3  |  common ground        |         black           |
-|  4  |  sensor signal        |      yellow             |
+|  4  | +5V DC sensor signal  |      yellow             |
 
 <sup> PIN from top left to bottom right</sup>
 
