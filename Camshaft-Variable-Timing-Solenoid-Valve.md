@@ -10,6 +10,7 @@ Last update 07-04-2024
 <sup><a href="https://s.click.aliexpress.com/e/_DEhW9g9"> Sold on AliExpress</a> </sup>
 
 <p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_vvt_vale_connector.png">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Volvo%20Intake%20VVT%20Engine%20Camshaft%20Variable%20Timing%20Solenoid%20Valve%20.png">
 </p>
 
@@ -20,9 +21,5 @@ Last update 07-04-2024
 |  2  |           |   yellow w/ red stripe  |
 
 <sup> from left to right</sup>
-
-<p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_vvt_vale_connector.png">
-</p>
 
 </div>
