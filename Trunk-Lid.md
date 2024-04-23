@@ -67,10 +67,10 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 |  4  |           #                   |                               |                     |                         |
 |  5  |           #                   |                               |                     |                         |
 |  6  |          #                    |                               |                     |                         |
-|  7  |                               | light gray                    |  License Plate      | light gray              |
-|  8  |                               | brown w/ blue stripe          |  Trunk Button       | Yellow                  |
+|  7  |          +12V DC              | light gray                    |  License Plate      | light gray              |
+|  8  |          +5V DC               | brown w/ blue stripe          |  Trunk Button       | Yellow                  |
 |  9  |          #                    |                               |                     |                         |
-|  10 |                               |  black w/ blue stripe         | Trunk lock & Button |   Black                 |
+|  10 |         GND                   |  black w/ blue stripe         | Trunk lock & Button |   Black                 |
 
 
 #### main rear wiring 10-pin female connector   
@@ -82,9 +82,9 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 |  4  |           #                   |                               |                     |                             |          |              |
 |  5  |           #                   |                               |                     |                             |          |              |
 |  6  |          #                    |                               |                     |                             |          |              |
-|  7  |                               | light gray                    |  License Plate      | light gray                  |  [RSH6](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))        |              |
-|  8  |                               | blue                          |  Trunk Button       | brown w/ blue stripe        |   [D7](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)     |              |
+|  7  |   +12V DC                     | light gray                    |  License Plate      | light gray                  |  [RSH6](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))        |              |
+|  8  |       +5V DC                  | blue                          |  Trunk Button       | brown w/ blue stripe        |   [D7](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)     |              |
 |  9  |          #                    |                               |                     |                             |          |              |
-|  10 |                               |  black                        | Trunk lock & Button | Black w/ white stripe       |          |   chassis ground           |
+|  10 |         GND                   |  black                        | Trunk lock & Button | Black w/ white stripe       |          |   chassis ground           |
 
 </div>
