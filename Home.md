@@ -321,13 +321,11 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <sup> not started </sup>
 </summary>
 
-- ⌛ [Control electronics for the front headlights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-headlights) , I'll be adding a "cargo load" sensor to automatically adjust the headlight beam angle
-- ⌛ [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Back-lights) (REM) - Control electronics for the backlights
-- ✓ 🟢 [Rear Left HeadLight](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Left-Headlight)
-- ✓ 🟢 [Rear Right HeadLight](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Right-Headlight)
+- Front Headlights 
+- ✓ 🟢 [Rear / Tail Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear---Tail-Lights)
 - ✓ 🟢 [3rd stop light](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/3rd-Stop-Light)
 - ✓ 🟢 [Turn Signals](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Turn-Signals-(Blinkers))
-- ✓ 🟢 [Fog Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fog-Lights)
+- ✓ 🟢 [Fog Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fog-Lights) (front)
 
 </details>
 
