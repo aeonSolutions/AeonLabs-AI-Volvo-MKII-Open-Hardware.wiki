@@ -35,11 +35,23 @@ The tail lights use two separate connectors. A 6-pin light gray male connector f
 <br>
 
 ### Position & Turn signal and reverse Lights
+**Left side** <br>
 | PIN |            Function                 |  Wire colors               | connected to (wire color)             |
-|-----|-------------------------------------|--------------------------|-----------------------------------------|
-|  1  |  +12V DC Position Light Bulb        |    Light gray              |                                       |
-|  2  |  +12V DC Turn signal                |    Green                   |                                       |
-|  3  |  +12V DC reverse light              |    Blue                    |                                       |
+|-----|-------------------------------------|----------------------------|---------------------------------------|
+|  1  |  +12V DC Position Light Bulb        |    Light gray              |  right side 13-pin CEM male connector |
+|  2  |  +12V DC Turn signal                |    Green                   |  left side 13-pin CEM male connector; trailer 11-pin male connector |
+|  3  |  +12V DC reverse light              |    Blue                    |  trailer 11-pin male connector; [REM RM4 Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)); [Fuse n.4](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))  |
 |  4  |         GND                         |    Black                   |                                       |
+
+<br>
+
+**Right side** <br>
+| PIN |            Function                 |  Wire colors               | connected to (wire color)             |
+|-----|-------------------------------------|----------------------------|---------------------------------------|
+|  1  |  +12V DC Position Light Bulb        |    Light gray              |  right side 13-pin CEM male connector |
+|  2  |  +12V DC Turn signal                | Green w/ white stripe      |  right side 13-pin CEM male connector; trailer 11-pin male connector |
+|  3  |  +12V DC reverse light              |    Blue                    |  trailer 11-pin male connector; [REM RM4 Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)); [Fuse n.4](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004))  |
+|  4  |         GND                         |    Black                   |                                       |
+
 
 </div>
