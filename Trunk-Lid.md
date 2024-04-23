@@ -11,7 +11,7 @@ Last update 23-04-2024
 </p>
 
 ### Connector Pinout
-The Trunk locking Buuton and license plate lights use a 4-pin light gray connector. See also the Trunk wiring below.
+The Trunk locking Buuton and license plate lights use a 4-pin light gray female connector. See also the Trunk wiring below.
  
 | PIN |            Function           |  Wire colors            | connected to (wire color) |
 |-----|-------------------------------|-------------------------|---------------------------|
@@ -24,7 +24,7 @@ The Trunk locking Buuton and license plate lights use a 4-pin light gray connect
 
 <br>
 
-The Trunk locking uses a 4-pin light gray connector. See also the Trunk wiring below.
+The Trunk locking uses a 4-pin light gray male connector. See also the Trunk wiring below.
  
 | PIN |            Function           |  Wire colors                  | connected to (wire color)     |
 |-----|-------------------------------|-------------------------------|-------------------------------|
@@ -38,7 +38,7 @@ The Trunk locking uses a 4-pin light gray connector. See also the Trunk wiring b
 ### Trunk Wiring Connectors Pinout
 The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin. 
 
-#### 4-pin connector to trunk button and license plate lights 
+#### 4-pin male connector to trunk button and license plate lights 
 | PIN |            Function           |  Wire colors            | connected to (wire color) |
 |-----|-------------------------------|-------------------------|---------------------------|
 |  1  |       +5V DC Trunk Button     |   Blue w/ Brown stripe  |          Yellow           |
@@ -48,7 +48,7 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 
 <sup> PIN from top left to bottom right</sup>
 
-#### 4-pin connector to trunk lock  
+#### 4-pin female connector to trunk lock  
 | PIN |            Function           |  Wire colors                  | connected to (wire color) |
 |-----|-------------------------------|-------------------------------|---------------------------|
 |  1  |                               |   Brown w/ red stripe         |  Blue w/ brown stripe     |
@@ -58,7 +58,7 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 
 <br>
 
-#### 10-pin connector to main rear wiring  
+#### 10-pin male connector to main rear wiring  
 | PIN |            Function           |  Wire colors                  | connected to        |      wire colors        |
 |-----|-------------------------------|-------------------------------|---------------------|-------------------------|
 |  1  |                               | Brown w/ red stripe           |   Trunk lock        |  blue w/ brown stripe   |
@@ -72,5 +72,19 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 |  9  |          #                    |                               |                     |                         |
 |  10 |                               |  black w/ blue stripe         | Trunk lock & Button |   Black                 |
 
+
+#### main rear wiring 10-pin female connector   
+| PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  |
+|-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|
+|  1  |                               | purple                        |   Trunk lock        |  brown w/ red stripe        |          |
+|  2  |            #                  |                               |                     |                             |          |
+|  3  |                               |  light gray w/ white stripe   |   Trunk Lock        |  light gray w/ white stripe |          |
+|  4  |           #                   |                               |                     |                             |          |
+|  5  |           #                   |                               |                     |                             |          |
+|  6  |          #                    |                               |                     |                             |          |
+|  7  |                               | light gray                    |  License Plate      | light gray                  |          |
+|  8  |                               | blue                          |  Trunk Button       | brown w/ blue stripe        |   D7     |
+|  9  |          #                    |                               |                     |                             |          |
+|  10 |                               |  black                        | Trunk lock & Button | Black w/ white stripe       |          |
 
 </div>
