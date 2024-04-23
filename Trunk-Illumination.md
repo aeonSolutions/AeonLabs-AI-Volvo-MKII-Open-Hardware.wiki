@@ -10,4 +10,21 @@ Last update 07-04-2024
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_rear_headlights_connector.png"> 
 </p>
 
+### Connector Pinout
+The 2x trunk lateral lights use a 5-pin green male connector.
+
+**right-side** <br>
+
+| PIN |            Function           |  Wire colors            | connected to (wire color) |
+|-----|-------------------------------|-------------------------|---------------------------|
+|  1  |                               |                         |                           |
+|  2  |          GND                  |     Black               |                           |
+|  3  |                               |                         |                           |
+|  4  |          +12V DC              |     White               |     [REM PIN E2](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)        |
+|  5  |                               |                         |                           |
+
+<sup> PIN from top left to bottom right</sup>
+
+<br>
+
 </div>
