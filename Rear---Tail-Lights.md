@@ -10,9 +10,26 @@ Last update 23-04-2024
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_tail_lights_connector.png"> 
 </p>
 
+### Position & Brake Lights
+ 
 <p align="center">
    <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo-s60-tail-light-bulb-bracket_normal.jpg"> 
 </p>
 
+How to Replace The Tail Light Bulb on a Volvo S60
+
+https://howtune.com/articles/265-replace-the-tail-light-bulb-on-a-volvo-s60
+
+**Connector Pinout** <br>
+The tail lights use two separate connectors. A 6-pin light gray male connector for the position and break lights.
+ 
+| PIN |            Function           |  Wire colors               | connected to (wire color) |
+|-----|-------------------------------|----------------------------|---------------------------|
+|  1  |     position bulbs            | light gray w/ white stripe |                           |
+|  2  |     break bulbs               | pink                       |                           |
+|  3  |                               | light gray w/ white stripe |                           |
+|  4  |         GND                   | Yellow                     |                           |
+|  5  |             #                 |                            |                           |
+|  6  |         GND                   | Black                      |                           |
 
 </div>
