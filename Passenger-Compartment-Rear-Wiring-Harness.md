@@ -28,7 +28,7 @@ Last update 23-04-2024
 |  8  |                               |                               |                     |                             |          |              |
 |  9  |                               |                               |                     |                             |          |              |
 |  10 |                               |                               |                     |                             |          |              |
-|  11 |       |     |   |   |   |   |
+|  11 |    [Trunk Lock](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk)  |  pink   |          |    |              |
 |  12 |       |     |   |   |   |   |
 |  13 |       |     |   |   |   |   |
 |  14 |       |     |   |   |   |   |
