@@ -310,7 +310,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 - 🟡 [Front Doors locking](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
 - Trunk
-  - ✓ 🟢 [Trunk Lid](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk-Lid)
+  - ✓ 🟢 [Trunk](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk)
   - ✓ 🟢 [Trunk Illumination](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk-Illumination)
 - Back doors locking
   - ✓ 🟢 [LED retro illumination factory Mod](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors))
