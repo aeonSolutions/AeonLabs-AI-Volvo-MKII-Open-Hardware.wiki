@@ -321,11 +321,14 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <sup> not started </sup>
 </summary>
 
-- Front Headlights 
-- ✓ 🟢 [Rear / Tail Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear---Tail-Lights)
-- ✓ 🟢 [3rd stop light](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/3rd-Stop-Light)
-- ✓ 🟢 [Turn Signals](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Turn-Signals-(Blinkers))
-- ✓ 🟢 [Fog Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fog-Lights) (front)
+- Front Lights
+  - Front Headlights 
+  - ✓ 🟢 [Front Fog Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fog-Lights) (front)
+- Back / Tail Lights
+  - ✓ 🟢 [Rear / Tail Lights](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear---Tail-Lights)
+  - ✓ 🟢 [3rd Stop light](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/3rd-Stop-Light)
+- Lateral /side lights
+  - ✓ 🟢 [Lateral Turn Signals](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Turn-Signals-(Blinkers))
 
 </details>
 
