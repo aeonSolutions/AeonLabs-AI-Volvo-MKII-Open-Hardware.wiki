@@ -1,4 +1,4 @@
-[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  Doors  >>  Trunk
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  Doors  >>  Fuel Door Latch
 <div align="justify">
 
 <div align="right">
@@ -13,12 +13,11 @@ Last update 23-04-2024
 ### Connector Pinout
 The Trunk locking Buuton and license plate lights use a 4-pin light gray female connector. See also the Trunk wiring below.
  
-| PIN |            Function           |  Wire colors            | connected to (wire color) |
-|-----|-------------------------------|-------------------------|---------------------------|
-|  1  |       +5V DC Trunk Button     |   yellow                |  Blue w/ Brown stripe     |
-|  2  | +12V DC License plate lights  |   2x light gray         |  1x light gray            |
-|  3  |         DC Ground             |   Black                 |  Black                    | 
-|  4  |                  #            |                         |                           |
+| PIN |            Function           |  Wire colors            | connected to (wire color)    |
+|-----|-------------------------------|-------------------------|------------------------------|
+|  1  |       +12V DC / GND           |   blue                  |  [REM RM22 Relay[(https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))  ; [Fuse n.3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) |
+|  2  |       +12V DC / GND           |   yellow                |  [REM RM21 Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))  ; [Fuse n.3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) |
+
 
 <sup> PIN from top left to bottom right</sup>
 
