@@ -25,7 +25,7 @@ Last update 23-04-2024
 |  5  |                               |                               |                     |                             |          |              |
 |  6  |                               |                               |                     |                             |          |              |
 |  7  |  Right side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
-|  8  |                               |                               |                     |                             |          |              |
+|  8  |            ???                |  blue                         |    REM              |                             | [RM13](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) |              |
 |  9  |                               |                               |                     |                             |          |              |
 |  10 |                               |                               |                     |                             |          |              |
 |  11 |    [Trunk Lock](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk)  |  pink   |          |    |              |
