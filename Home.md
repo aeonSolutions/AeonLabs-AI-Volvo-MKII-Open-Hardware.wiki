@@ -224,7 +224,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
     - ⌛ [Sun roof wiring harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Sun-roof-wiring-harness)
   - Baggage Compartment Wiring Harness
      - ⌛[Baggage Compartment Wiring Harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Baggage-Compartment-Wiring-Harness)
-     - ⌛ [Trunk Lid Wiring harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk-Lid-Wiring-harness)
+     - ✓ 🟢 [Trunk Lid Wiring harness](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk-Lid-Wiring-harness)
 
   
 
