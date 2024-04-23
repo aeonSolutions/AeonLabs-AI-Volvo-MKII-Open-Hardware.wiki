@@ -20,7 +20,7 @@ Last update 23-04-2024
 |-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
 |  1  |                               |                               |                     |                             |          |              |
 |  2  |                               |                               |                     |                             |          |              |
-|  3  |                               |                               |                     |                             |          |              |
+|  3  | unlocking Relay RH rear door  |     light gray                |    REM              |                             |   [RM23](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |              |
 |  4  |                               |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |   left-side rear door    |
 |  5  |                               |                               |                     |                             |          |              |
 |  6  |                               |                               |                     |                             |          |              |
