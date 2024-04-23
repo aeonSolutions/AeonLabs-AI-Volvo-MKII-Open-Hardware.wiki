@@ -28,7 +28,7 @@ The tail lights use two separate connectors. A 6-pin light gray male connector f
 |  1  |  +12V DC position bulbs             | light gray w/ white stripe |  right side 13-pin CEM male connector |
 |  2  |  +12V DC break bulb                 | pink                       |  [REM RM6 Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))                 |
 |  3  |                                     | light gray w/ white stripe |  connected to pin 1             |
-|  4  |  +12V DC fog bulb                   | Yellow                     |  [REM RSH6 Shunt ; RM5](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) ; [Fuse n.3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) |
+|  4  |  +12V DC fog bulb                   | Yellow                     |  [REM RSH6 Shunt ; RM5 Relay](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) ; [Fuse n.3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Fuse-Box-(2001%E2%80%902004)) |
 |  5  |             #                       |                            |                                 |
 |  6  |         GND                         | Black                      |                                 |
 
