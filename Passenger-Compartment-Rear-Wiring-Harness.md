@@ -43,15 +43,15 @@ Last update 23-04-2024
 |  2  | locking Relay LH rear door    |     yellow                    |    REM              |                             |   [RM1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))       |              |
 |  3  | unlocking Relay LH rear door  |     light gray                |    REM              |                             |   [RM2](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |              |
 |  4  |  Relay, deadlock, rear doors  |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |       |
-|  5  |                               |                               |                     |                             |          |              |
-|  6  |                               |                               |                     |                             |          |              |
-|  7  |  Left side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
-|  8  |            ???                |  blue                         |    REM              |                             | [RM13](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) |              |
-|  9  |                               |                               |                     |                             |          |              |
-|  10 |                               |                               |                     |                             |          |              |
-|  11 |                               |  pink   |          |    |              |
-|  12 |       |     |   |   |   |   |
-|  13 |       |     |   |   |   |   |
-|  14 |       |     |   |   |   |   |
+|  5  |         CANBUS                |   green                       |      REM            |                             |   [A16](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)  |              |
+|  6  |         CANBUS                |   white                       |      REM            |                             |   [A14](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)  |              |
+|  7  |  Left side Tail Lights       |  green                         |                     |                             |          |              |
+|  8  |                              |  light gray                    |                     |                             |          |              |
+|  9  |                              |                                |                     |                             |          |              |
+|  10 |                              |  green                         |                     |                             |          |              |
+|  11 |                              |  brown                         |                     |    |              |
+|  12 |                              |  blue                          |                     |   |   |   |
+|  13 |                              |  green w/ yellow stripe        |                     |   |   |   |
+|  14 |                              |                                |                     |   |   |   |
 
 </div>
