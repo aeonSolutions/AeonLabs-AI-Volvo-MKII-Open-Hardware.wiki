@@ -6,8 +6,9 @@
 Last update 23-04-2024
 </div>
 
+Part number: [30612856](https://parts.rileyvolvocarsstamford.com/p/Volvo__S60/Fuel-Door-Latch/42897442/30612856.html) . Sold on [AliExpress here](https://s.click.aliexpress.com/e/_Dm1ITyj).
 <p align="center">
-   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_license_plate_trunk_lid_connector.png"> 
+   <img height="300" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_fuel_door_latch.jpg"> 
 </p>
 
 ### Connector Pinout
