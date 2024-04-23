@@ -107,6 +107,13 @@ Partial Sponsorships <br>
     </a>
 </p>
 
+### Join us on social media
+
+<p align="center">
+  <a href="https://www.facebook.com/groups/1377365273664934"> <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white"></a>
+  <a href="https://discord.gg/hw3j3RwfJf"> <img src="https://dcbadge.vercel.app/api/server/hw3j3RwfJf"></a>
+</p>
+
 <br>
 
 ## 🔸 Send me your old Hardware [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
