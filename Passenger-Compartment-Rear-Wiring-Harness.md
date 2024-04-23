@@ -21,7 +21,7 @@ Last update 23-04-2024
 |  1  |                               |                               |                     |                             |          |              |
 |  2  | locking Relay RH rear door    |     yellow                    |    REM              |                             |   [RM24](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))       |              |
 |  3  | unlocking Relay RH rear door  |     light gray                |    REM              |                             |   [RM23](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |              |
-|  4  |                               |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |   left-side rear door    |
+|  4  |  Relay, deadlock, rear doors  |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |       |
 |  5  |                               |                               |                     |                             |          |              |
 |  6  |                               |                               |                     |                             |          |              |
 |  7  |  Right side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
@@ -39,17 +39,17 @@ Last update 23-04-2024
 #### main rear wiring 14-pin male connector   (left-side)
 | PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
 |-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
-|  1  |                               |                               |                     |                             |          |              |
-|  2  |                               |                               |                     |                             |          |              |
-|  3  |                               |                               |                     |                             |          |              |
-|  4  |                               |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |   left-side rear door    |
+|  1  |  Shunt, parking light         |     white                     |    REM              |                             | [RSH4](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) |              |
+|  2  | locking Relay LH rear door    |     yellow                    |    REM              |                             |   [RM1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))       |              |
+|  3  | unlocking Relay LH rear door  |     light gray                |    REM              |                             |   [RM2](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |              |
+|  4  |  Relay, deadlock, rear doors  |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |       |
 |  5  |                               |                               |                     |                             |          |              |
 |  6  |                               |                               |                     |                             |          |              |
-|  7  |  left side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
-|  8  |                               |                               |                     |                             |          |              |
+|  7  |  Left side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
+|  8  |            ???                |  blue                         |    REM              |                             | [RM13](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004)) |              |
 |  9  |                               |                               |                     |                             |          |              |
 |  10 |                               |                               |                     |                             |          |              |
-|  11 |                               |      |          |    |              |
+|  11 |                               |  pink   |          |    |              |
 |  12 |       |     |   |   |   |   |
 |  13 |       |     |   |   |   |   |
 |  14 |       |     |   |   |   |   |
