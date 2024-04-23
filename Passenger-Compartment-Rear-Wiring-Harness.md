@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 07-04-2024
+Last update 23-04-2024
 </div>
 
 <p align="center">
@@ -13,7 +13,21 @@ Last update 07-04-2024
 <sup> Figure 1 - Factory original rear wire hardness for the passenger compartment (see <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/Documentation">wiring diagrams manual</a>, page 118) </sup>
 </p>
 
-
 <br>
+
+#### main rear wiring 14-pin male connector   
+| PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
+|-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
+|  1  |                               | pink                          |   Trunk lock        |  brown w/ red stripe        |          |  14-pin light gray male connector - front wiring             |
+|  2  |            #                  |                               |                     |                             |          |              |
+|  3  |                               |  light gray w/ white stripe   |   Trunk Lock        |  light gray w/ white stripe |   [RM20]()       |              |
+|  4  |           #                   |                               |                     |                             |          |              |
+|  5  |           #                   |                               |                     |                             |          |              |
+|  6  |          #                    |                               |                     |                             |          |              |
+|  7  |   +12V DC                     | light gray                    |  License Plate      | light gray                  |  [RSH6]()        |              |
+|  8  |       +5V DC                  | blue                          |  Trunk Button       | brown w/ blue stripe        |   [D7]()     |              |
+|  9  |          #                    |                               |                     |                             |          |              |
+|  10 |         GND                   |  black                        | Trunk lock & Button | Black w/ white stripe       |          |   chassis ground           |
+
 
 </div>
