@@ -23,13 +23,13 @@ https://howtune.com/articles/265-replace-the-tail-light-bulb-on-a-volvo-s60
 **Connector Pinout** <br>
 The tail lights use two separate connectors. A 6-pin light gray male connector for the position and break lights.
  
-| PIN |            Function           |  Wire colors               | connected to (wire color) |
-|-----|-------------------------------|----------------------------|---------------------------|
-|  1  |     position bulbs            | light gray w/ white stripe |                           |
-|  2  |     break bulbs               | pink                       |                           |
-|  3  |                               | light gray w/ white stripe |                           |
-|  4  |         GND                   | Yellow                     |                           |
-|  5  |             #                 |                            |                           |
-|  6  |         GND                   | Black                      |                           |
+| PIN |            Function                 |  Wire colors               | connected to (wire color) |
+|-----|-------------------------------------|----------------------------|---------------------------|
+|  1  |  +12V DC position bulbs             | light gray w/ white stripe |                           |
+|  2  |  +12V DC break bulb                 | pink                       |                           |
+|  3  |                                     | light gray w/ white stripe |                           |
+|  4  |  +12V DC fog bulb                   | Yellow                     |                           |
+|  5  |             #                       |                            |                           |
+|  6  |         GND                         | Black                      |                           |
 
 </div>
