@@ -11,7 +11,7 @@ Last update 23-04-2024
 </p>
 
 ### Connector Pinout
-The Trunk locking  uses a 5-pin light gray connector
+The Trunk locking Buuton and license plate lights use a 4-pin light gray connector. See also the Trunk wiring below.
  
 | PIN |            Function           |  Wire colors            | connected to (wire color) |
 |-----|-------------------------------|-------------------------|---------------------------|
@@ -22,5 +22,38 @@ The Trunk locking  uses a 5-pin light gray connector
 
 <sup> PIN from top left to bottom right</sup>
 
+<br>
+
+The Trunk locking uses a 4-pin light gray connector. See also the Trunk wiring below.
+ 
+| PIN |            Function           |  Wire colors                  | connected to (wire color)     |
+|-----|-------------------------------|-------------------------------|-------------------------------|
+|  1  |                               |     Blue w/ brown stripe      |  Brown w/ red stripe          |
+|  2  |                               |    purple w/ black stripe     | light gray  w/ white stripe   |
+|  3  |         #                     |                               |                               | 
+|  4  |       Ground                  |   Orange + Black              | Black +  Black w/ blue stripe |
+
+<sup> PIN from top left to bottom right</sup>
+
+### Trunk Wiring Connectors Pinout
+The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 12-pin. 
+
+#### 4-pin connector to trunk button and license plate lights 
+| PIN |            Function           |  Wire colors            | connected to (wire color) |
+|-----|-------------------------------|-------------------------|---------------------------|
+|  1  |       +5V DC Trunk Button     |   Blue w/ Brown stripe  |          Yellow           |
+|  2  | +12V DC License plate lights  |   1x light gray         |  2x light gray            |
+|  3  |         DC Ground             |   Black                 |  Black                    | 
+|  4  |                  #            |                         |                           |
+
+<sup> PIN from top left to bottom right</sup>
+
+#### 4-pin connector to trunk lock  
+| PIN |            Function           |  Wire colors                  | connected to (wire color) |
+|-----|-------------------------------|-------------------------------|---------------------------|
+|  1  |                               |   Brown w/ red stripe         |  Blue w/ brown stripe     |
+|  2  |                               |   light gray  w/ white stripe |  purple w/ black stripe   |
+|  3  |         #                     |                               |                           | 
+|  4  |       Ground                  | Black +  Black w/ blue stripe | Orange + Black            |
 
 </div>
