@@ -48,10 +48,10 @@ Last update 23-04-2024
 |  7  |  Left side Tail Lights       |  green                         |                     |                             |          |              |
 |  8  |                              |  light gray                    |                     |                             |          |              |
 |  9  |                              |                                |                     |                             |          |              |
-|  10 |                              |  green                         |                     |                             |          |              |
-|  11 |                              |  brown                         |                     |    |              |
-|  12 |                              |  blue                          |                     |   |   |   |
-|  13 |                              |  green w/ yellow stripe        |                     |   |   |   |
-|  14 |                              |                                |                     |   |   |   |
+|  10 |                              |                                |                     |   |   |   |
+|  11 |          ????                |  green                         |     REM             |                             |    [A2](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)      |              |
+|  12 |                              |  brown                         |                     |    |              |
+|  13 |                              |  blue                          |                     |   |   |   |
+|  14 |                              |  green w/ yellow stripe        |                     |   |   |   |
 
 </div>
