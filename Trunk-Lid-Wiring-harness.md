@@ -57,7 +57,7 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin.
 #### main rear wiring 10-pin female connector   
 | PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
 |-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
-|  1  |                               | pink                          |   Trunk lock        |  brown w/ red stripe        |          |  14-pin light gray male connector - front wiring             |
+|  1  |                               | pink                          |   Trunk lock        |  brown w/ red stripe        |          |  14-pin light gray male connector - front right-side wiring             |
 |  2  |            #                  |                               |                     |                             |          |              |
 |  3  |                               |  light gray w/ white stripe   |   Trunk Lock        |  light gray w/ white stripe |   [RM20](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))       |              |
 |  4  |           #                   |                               |                     |                             |          |              |
