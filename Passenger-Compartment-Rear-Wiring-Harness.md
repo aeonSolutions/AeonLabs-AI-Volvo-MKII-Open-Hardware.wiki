@@ -15,20 +15,41 @@ Last update 23-04-2024
 
 <br>
 
-#### main rear wiring 14-pin male connector   
+#### main rear wiring 14-pin male connector   (right-side)
 | PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
 |-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
 |  1  |                               |                               |                     |                             |          |              |
 |  2  |                               |                               |                     |                             |          |              |
 |  3  |                               |                               |                     |                             |          |              |
-|  4  |                               |                               |                     |                             |          |              |
+|  4  |                               |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |   left-side rear door    |
 |  5  |                               |                               |                     |                             |          |              |
 |  6  |                               |                               |                     |                             |          |              |
-|  7  |                               |                               |                     |                             |          |              |
+|  7  |  Right side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
 |  8  |                               |                               |                     |                             |          |              |
 |  9  |                               |                               |                     |                             |          |              |
 |  10 |                               |                               |                     |                             |          |              |
 |  11 |    [Trunk Lock](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk)  |  pink   |          |    |              |
+|  12 |       |     |   |   |   |   |
+|  13 |       |     |   |   |   |   |
+|  14 |       |     |   |   |   |   |
+
+
+<br>
+
+#### main rear wiring 14-pin male connector   (left-side)
+| PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
+|-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
+|  1  |                               |                               |                     |                             |          |              |
+|  2  |                               |                               |                     |                             |          |              |
+|  3  |                               |                               |                     |                             |          |              |
+|  4  |                               |      purple                   |                     |                             |    [RM3](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Luggage-Compartment-Relay-Box-(2001‐2004))   |   left-side rear door    |
+|  5  |                               |                               |                     |                             |          |              |
+|  6  |                               |                               |                     |                             |          |              |
+|  7  |  left side Tail Lights       |  green w/ white stripe        |                     |                             |          |              |
+|  8  |                               |                               |                     |                             |          |              |
+|  9  |                               |                               |                     |                             |          |              |
+|  10 |                               |                               |                     |                             |          |              |
+|  11 |                               |      |          |    |              |
 |  12 |       |     |   |   |   |   |
 |  13 |       |     |   |   |   |   |
 |  14 |       |     |   |   |   |   |
