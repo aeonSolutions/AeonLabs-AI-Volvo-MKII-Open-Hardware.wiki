@@ -36,7 +36,7 @@ The Trunk locking uses a 4-pin light gray connector. See also the Trunk wiring b
 <sup> PIN from top left to bottom right</sup>
 
 ### Trunk Wiring Connectors Pinout
-The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 12-pin. 
+The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 10-pin. 
 
 #### 4-pin connector to trunk button and license plate lights 
 | PIN |            Function           |  Wire colors            | connected to (wire color) |
@@ -55,5 +55,22 @@ The Wiring has 3 light gray connectors: 2x with 4-pin and 1x with 12-pin.
 |  2  |                               |   light gray  w/ white stripe |  purple w/ black stripe   |
 |  3  |         #                     |                               |                           | 
 |  4  |       Ground                  | Black +  Black w/ blue stripe | Orange + Black            |
+
+<br>
+
+#### 10-pin connector to main rear wiring  
+| PIN |            Function           |  Wire colors                  | connected to        |      wire colors        |
+|-----|-------------------------------|-------------------------------|---------------------|-------------------------|
+|  1  |                               | Brown w/ red stripe           |   Trunk lock        |  blue w/ brown stripe   |
+|  2  |            #                  |                               |                     |                         |
+|  3  |                               |  light gray w/ white stripe   |   Trunk Lock        |  purple w/ black stripe |
+|  4  |           #                   |                               |                     |                         |
+|  5  |           #                   |                               |                     |                         |
+|  6  |          #                    |                               |                     |                         |
+|  7  |                               | light gray                    |  License Plate      | light gray              |
+|  8  |                               | brown w/ blue stripe          |  Trunk Button       | Yellow                  |
+|  9  |          #                    |                               |                     |                         |
+|  10 |                               |  black w/ blue stripe         | Trunk lock & Button |   Black                 |
+
 
 </div>
