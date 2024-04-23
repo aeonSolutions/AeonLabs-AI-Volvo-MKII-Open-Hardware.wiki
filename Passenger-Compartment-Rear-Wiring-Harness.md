@@ -50,8 +50,8 @@ Last update 23-04-2024
 |  9  |                              |                                |                     |                             |          |              |
 |  10 |                              |                                |                     |   |   |   |
 |  11 |          ????                |  green                         |     REM             |                             |    [A2](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)      |              |
-|  12 |                              |  brown                         |                     |    |              |
-|  13 |                              |  blue                          |                     |   |   |   |
-|  14 |                              |  green w/ yellow stripe        |                     |   |   |   |
+|  12 |          ????                |  brown                         |      REM            |                             |    [A10](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)          |
+|  13 |          ????                |  blue                          |      REM            |                             | [A8](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout)  |   |
+|  14 |           ????               |  green w/ yellow stripe        |      REM            |                             |  [A4](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout) |   |
 
 </div>
