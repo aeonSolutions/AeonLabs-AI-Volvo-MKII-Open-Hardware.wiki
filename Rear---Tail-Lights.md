@@ -32,4 +32,14 @@ The tail lights use two separate connectors. A 6-pin light gray male connector f
 |  5  |             #                       |                            |                                 |
 |  6  |         GND                         | Black                      |                                 |
 
+<br>
+
+### Position & Turn signal and reverse Lights
+| PIN |            Function                 |  Wire colors               | connected to (wire color)             |
+|-----|-------------------------------------|--------------------------|-----------------------------------------|
+|  1  |  +12V DC Position Light Bulb        |    Light gray              |                                       |
+|  2  |  +12V DC Turn signal                |    Green                   |                                       |
+|  3  |  +12V DC reverse light              |    Blue                    |                                       |
+|  4  |         GND                         |    Black                   |                                       |
+
 </div>
