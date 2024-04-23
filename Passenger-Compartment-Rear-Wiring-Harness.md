@@ -18,16 +18,19 @@ Last update 23-04-2024
 #### main rear wiring 14-pin male connector   
 | PIN |            Function           |  Wire colors                  | connected to        |      wire colors            | REM PIN  | connected to |
 |-----|-------------------------------|-------------------------------|---------------------|-----------------------------|----------|--------------|
-|  1  |                               | pink                          |   Trunk lock        |  brown w/ red stripe        |          |  14-pin light gray male connector - front wiring             |
-|  2  |            #                  |                               |                     |                             |          |              |
-|  3  |                               |  light gray w/ white stripe   |   Trunk Lock        |  light gray w/ white stripe |   [RM20]()       |              |
-|  4  |           #                   |                               |                     |                             |          |              |
-|  5  |           #                   |                               |                     |                             |          |              |
-|  6  |          #                    |                               |                     |                             |          |              |
-|  7  |   +12V DC                     | light gray                    |  License Plate      | light gray                  |  [RSH6]()        |              |
-|  8  |       +5V DC                  | blue                          |  Trunk Button       | brown w/ blue stripe        |   [D7]()     |              |
-|  9  |          #                    |                               |                     |                             |          |              |
-|  10 |         GND                   |  black                        | Trunk lock & Button | Black w/ white stripe       |          |   chassis ground           |
-
+|  1  |                               |                               |                     |                             |          |              |
+|  2  |                               |                               |                     |                             |          |              |
+|  3  |                               |                               |                     |                             |          |              |
+|  4  |                               |                               |                     |                             |          |              |
+|  5  |                               |                               |                     |                             |          |              |
+|  6  |                               |                               |                     |                             |          |              |
+|  7  |                               |                               |                     |                             |          |              |
+|  8  |                               |                               |                     |                             |          |              |
+|  9  |                               |                               |                     |                             |          |              |
+|  10 |                               |                               |                     |                             |          |              |
+|  11 |       |     |   |   |   |   |
+|  12 |       |     |   |   |   |   |
+|  13 |       |     |   |   |   |   |
+|  14 |       |     |   |   |   |   |
 
 </div>
