@@ -304,7 +304,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  Doors </strong> <br>
+<details><summary> <strong>  🆕 Doors </strong> <br>
 <sup> next: fabrication </sup>
 </summary>
 
