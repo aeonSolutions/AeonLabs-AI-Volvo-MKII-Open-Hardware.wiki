@@ -67,13 +67,13 @@ For more information about wiring and connector pinout for this module [click he
  - active power monitoring
 
 - CANBUS FD network communications are managed by a dedicated microcontroller, the ESP32 C3 with a clock speed of 160MHz
-  - Data Fingerprint ID for communications
+  - Data Fingerprint ID for communications ([learn more here]())
   - Independent microcontroller for communications
   - this REM allows adding more modules, it has a selectable CAN termination
   - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
 
 - USB-C connection 
-  - for firmware updates / upgrades 
+  - for firmware updates/upgrades 
   - installation of Custom firmware possible ( tunning) 
   - for local troubleshooting of errors on the module and on the CANBUS network 
 - Status RGB LED
