@@ -11,4 +11,14 @@ Part number: 31272730. Sold on [AliExpress here](https://s.click.aliexpress.com/
 
 [Datasheet](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/bosch_fuel_pressure_sensor_datasheet.pdf)
 
+
+### Connector pinout
+
+| PIN   | Function           |   Electrical Data  |
+|-------|--------------------|--------------------|
+| Pin 1 | Ground             |     GND            |
+| Pin 2 | Temperature Signal |    0.4V-4.65V DC   |
+| Pin 3 | Power Supply       |      +5V DC        |
+| Pin 4 | Pressure Signal    |    0.4V - 4.65V DC |
+
 </div>
