@@ -17,6 +17,6 @@ An important feature of all hardware electronics being designed and prototyped i
 
 This security feature allows adding hardware electronics and modules only by the owner of the car and with the access key. A mandatory requirement for those who love their cars and also "Do it Yourself" #DIY type of electronics. The nano sim card can be programmed using the "CAR Key" Device connected to a smartphone, tablet, or Laptop computer. (more information about this soon). All control modules need to have installed a nano sim card with a "Car Key" defined by the owner of the car or else the module won't work. Any installation of unauthorized hardware electronics and modules will not be able to execute commands on the communications network and can disable normal operation and running of the car. 
 
-
+It is not possible to update/ change a "Car Key" remotely or using the vehicle's communications network. The only way possible to update or change a "Car Key" is by physically removing the nano sim card from each module and then programming it using a compatible "Car Key Device" and software App. 
 
 </div>
