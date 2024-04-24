@@ -63,7 +63,7 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
  - active power monitoring
 
 - CANBUS FD network communications are managed by a dedicated microcontroller, the ESP32 C3 with a clock speed of 160MHz
-  - Data Fingerprint ID for communications ([learn more here]())
+  - Data Fingerprint ID for communications ([learn more here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain%E2%80%90like-Fingerprint-ID-to-a-Data-Repository))
   - Independent microcontroller for communications
   - this REM allows adding more modules, it has a selectable CAN termination
   - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
