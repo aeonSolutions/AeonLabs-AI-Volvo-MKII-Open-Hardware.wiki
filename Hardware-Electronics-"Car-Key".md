@@ -19,6 +19,6 @@ This security feature allows adding hardware electronics and modules only by the
 
 It is not possible to update/ change a "Car Key" remotely or using the vehicle's communications network. The only way possible to update or change a "Car Key" is by physically removing the nano sim card from each module and then programming it using a compatible "Car Key Device" and software App. 
 
-Another important function of this "Car Key" is in the ability of a car owner to change frequently wireless access to his/her vehicle. This nano sim card is also installed on the "Key Fob" that opens and starts the vehicle and is frequently subject to wireless attacks and hacking. By having an easy-to-replace customizable access key, the owner is able to change how the vehicle is wirelessly connected, making like harder for thieves and curious people. 
+Another important function of this "Car Key" is in the ability of a car owner to change, frequently, for instance, it can change every day, how radio frequency operates and wireless access happens to his/her vehicle when using the Key Fob to open or start the car. This nano sim card is also installed on the "Key Fob" that opens and starts the vehicle and is frequently subject to wireless attacks and hacking. By having an easy-to-replace customizable access key, the owner is able to change how the vehicle is wirelessly connected, making life harder for thieves and curious unauthorized people looking to get inside the car.
 
 </div>
