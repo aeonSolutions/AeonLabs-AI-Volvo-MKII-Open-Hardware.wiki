@@ -7,6 +7,7 @@
 Last update 24-04-2024
 </div>
 
+Part number: 31272730. Sold on [AliExpress here](https://s.click.aliexpress.com/e/_Dmru90j)
 
 [Datasheet](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/Documentation/bosch_fuel_pressure_sensor_datasheet.pdf)
 
