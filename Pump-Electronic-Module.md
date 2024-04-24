@@ -7,6 +7,7 @@
 Last update 24-04-2024
 </div>
 
+<br>
 
 Only the 2003-up cars have a PEM, and some also have an FPS at the rail.  These are the two main problems with fuel pressure issues - fuel pumps on these cars are very durable (unless it was already replaced with a cheap one). Also, check the FPS sensor at the rail as well as the fuel pump relay as shown here: https://www.volvoforums.org.uk/showthread.php?t=116617
 
