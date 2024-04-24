@@ -48,7 +48,7 @@ To view which functions this module operates and which fuses it connects choose 
 
 &nbsp; To run the electronics for CAN communications I'll be using [EspressIF Systems](https://www.espressif.com) [ESP32 C3 microcontroller](https://www.espressif.com/en/products/socs/esp32-c3) a single core Xtensa LX7 Core Processor running at 160MHz with 400Kb RAM and of 4MB PSRAM. This microcontroller is intended for communication with other hardware electronics in a vehicle and relays validated data to the main microcontroller. It has wireless radio capabilities that are disabled on the hardware electronics itself for safety concerns. Instead, the hardware includes a USB-C port for direct connectivity with the ECU. <br>
 
-Another important feature of this hardware electronics is the personal "CAR KEY". This is a customizable and programmable nano sim card that has stored a custom token access key up to 256 bytes. This access key is also present on any other module of the car and is constantly verified and checked for changes. Any unauthorized change disables running of the car.  (more info soon!)
+Another important feature of this hardware electronics is the personal "CAR KEY". This is a customizable and programmable nano sim card that has stored a custom token access key up to 256 bytes. This access key is also present on any other module of the car and is constantly verified and checked for changes. Any unauthorized change disables running of the car.  ([learn more here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Hardware-Electronics-"Car-Key")).
 
 The KiCad footprints for this open hardware electronics can be found [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Footprint).  To view the revision history of this OPEN REM [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM).
 
@@ -70,7 +70,7 @@ For more information about wiring and connector pinout for this module [click he
   - Data Fingerprint ID for communications ([learn more here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain%E2%80%90like-Fingerprint-ID-to-a-Data-Repository))
   - Independent microcontroller for communications
   - this REM allows adding more modules, it has a selectable CAN termination
-  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
+  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Hardware-Electronics-"Car-Key")) 
 
 - USB-C connection 
   - for firmware updates/upgrades 
