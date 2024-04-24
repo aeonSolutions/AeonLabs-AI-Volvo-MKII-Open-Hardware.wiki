@@ -15,8 +15,8 @@ An important feature of all hardware electronics being designed and prototyped i
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/SIM-Card-Size.jpg">
 </p>
 
-This security feature allows adding hardware electronics and modules only by the owner of the car and with the access key. A mandatory requirement to those who love their cars and also "Do it Yourself" #DIY type of electronics. 
+This security feature allows adding hardware electronics and modules only by the owner of the car and with the access key. A mandatory requirement for those who love their cars and also "Do it Yourself" #DIY type of electronics. The nano sim card can be programmed using the "CAR Key" Device connected to a smartphone, tablet, or Laptop computer. (more information about this soon). All control modules need to have installed a nano sim card with a "Car Key" defined by the owner of the car or else the module won't work. Any installation of unauthorized hardware electronics and modules will not be able to execute commands on the communications network and can disable normal operation and running of the car. 
 
-Any installation of unauthorized hardware electronics and modules will not be able to execute commands on the communications network and can disable normal operation and running of the car. 
+
 
 </div>
