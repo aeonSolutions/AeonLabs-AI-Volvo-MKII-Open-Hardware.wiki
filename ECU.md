@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 22-04-2024
+Last update 24-04-2024
 </div>
 
 <br>
@@ -58,7 +58,21 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 - Engine management powered by the ESP32 S3 microcontroller with a clock speed of 240MHz
   - 512kb of RAM
   - 8MB of flash storage
+- Power management
+ - Voltage sense in all relays
+ - active power monitoring
+
 - CANBUS FD network communications are managed by a dedicated microcontroller, the ESP32 C3 with a clock speed of 160MHz
+  - Data Fingerprint ID for communications ([learn more here]())
+  - Independent microcontroller for communications
+  - this REM allows adding more modules, it has a selectable CAN termination
+  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
+
+- USB-C connection 
+  - for firmware updates/upgrades 
+  - installation of Custom firmware possible ( tunning) 
+  - for local troubleshooting of errors on the module and on the CANBUS network 
+- Status RGB LED
 - Compatible with petrol engines up to 12 cylinders 
 - Compatible with bi-fuel engines up to 6 cylinders
 - Fully compatible with sensors found on P2 petrol engines ( it can connect a total of 16 sensors)
