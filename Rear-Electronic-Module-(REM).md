@@ -58,15 +58,19 @@ The KiCad footprints for this open hardware electronics can be found [here](http
 
 For more information about wiring and connector pinout for this module [click here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/REM-Connector-Pinout).
 
-## Hardware Functionalities
+### Summary of the Hardware Capabilities
+- REM management powered by the ESP32 S3 microcontroller with a clock speed of 240MHz
+  - 512kb of RAM
+  - 8MB of flash storage
 - Power management
  - Voltage sense in all relays
  - active power monitoring
 
-- CANBUS FD communications
+- CANBUS FD network communications are managed by a dedicated microcontroller, the ESP32 C3 with a clock speed of 160MHz
   - Data Fingerprint ID for communications
   - Independent microcontroller for communications
   - this REM allows adding more modules, it has a selectable CAN termination
+  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
 
 - USB-C connection 
   - for firmware updates / upgrades 
@@ -74,7 +78,6 @@ For more information about wiring and connector pinout for this module [click he
   - for local troubleshooting of errors on the module and on the CANBUS network 
 - Status RGB LED
 
-- Microcontroller running at 240MHz with 8MB of storage and 512Kb of RAM
 
 ## Plastic Enclosure
 
