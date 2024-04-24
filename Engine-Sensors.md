@@ -17,6 +17,7 @@ Last update 22-04-2024
   - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 
 - Fuel Level Sensors
+  - ✓ 🟢 [Fuel Pressure Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pressure-Sensor)
   - [Gasoline Tank Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
   - [LPG Tank Level Sensor]()
 - Engine
