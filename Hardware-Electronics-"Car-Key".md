@@ -9,6 +9,8 @@ Last update 24-04-2024
 
 <br>
 
-Another important feature of this hardware electronics is the personal "CAR KEY". This is a customizable and programmable nano sim card that has stored a custom token access key up to 256 bytes. This access key is also present on any other module of the car and is constantly verified and checked for changes. Any unauthorized change disables running of the car. 
+An important feature of all hardware electronics being designed and prototyped is the personal "CAR KEY". This is a customizable and programmable nano sim card that has stored a custom token access key up to 256 bytes. This access key is also present on any other module of the car and is constantly verified and checked for changes. This security feature allows adding hardware electronics and modules only by the owner of the car and with the access key. Any installation of unauthorized hardware electronics and modules will not be able to execute commands on the communications network.  
+
+Any unauthorized change disables running of the car. 
 
 </div>
