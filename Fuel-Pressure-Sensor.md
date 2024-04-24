@@ -49,4 +49,13 @@ Part number: 31272730. BOSCH 0 261 230 238. Sold on [AliExpress here](https://s.
 | 120   |   112.7   |
 | 130   |   89.28   |
 
+### How to
+Tutorial Video for replacement of this sensor (by FCP Euro)
+
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=j_xlUn1TIzo" target="_blank">
+    <img width="30%" src="http://img.youtube.com/vi/j_xlUn1TIzo/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a>
+</p>
+
 </div>
