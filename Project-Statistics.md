@@ -16,7 +16,7 @@ Last change 26-02-2024
 **Unique Visits** <br>
 <sup> <a href="https://www.freecounterstat.com/geozoom.php?c=sn8mzc14d51mhkdxbh1bq7162wpqzwsd&base=counter8&type_clic=1">click here</a> to view a detailed page with statistics</sup> <br>
 <a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a> &nbsp;
-<a href="https://www.freecounterstat.com" title="hit counter"><img src="https://counter11.optistats.ovh/private/freecounterstat.php?c=sn8mzc14d51mhkdxbh1bq7162wpqzwsd" height="20px" border="0" title="hit counter" alt="hit counter"></a>
+<a href="https://www.freecounterstat.com/geozoom.php?c=sn8mzc14d51mhkdxbh1bq7162wpqzwsd&base=counter8&type_clic=1"><img src="https://counter11.optistats.ovh/private/freecounterstat.php?c=sn8mzc14d51mhkdxbh1bq7162wpqzwsd" height="20px" border="0" ></a>
 
 **Project Forks** <br>
 [![GitHub Forks](https://img.shields.io/github/forks/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?style=social&label=Fork&maxAge=2592000)](https://www.github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/fork)
