@@ -66,7 +66,7 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
   - Data Fingerprint ID for communications ([learn more here](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain%E2%80%90like-Fingerprint-ID-to-a-Data-Repository))
   - Independent microcontroller for communications
   - this REM allows adding more modules, it has a selectable CAN termination
-  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here]()) 
+  - Hardware electronics protected by a 256-bit security sim card "Car Key" ([learn more here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Hardware-Electronics-%22Car-Key%22)) 
 
 - USB-C connection 
   - for firmware updates/upgrades 
