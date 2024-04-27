@@ -32,6 +32,13 @@ Collaborative research project between Volvo Cars USA & Sweden, UC Berkeley, and
 ### [VOLVO LIN BUS READER](https://github.com/laurynas/volvo_linbus)
 Simple Arduino + MCP2004 based reader. Reads steering wheel keys via LIN bus.
 
+### [VOLVO Driver Distraction Display](https://github.com/vtl/volvo-ddd)
+Firmware for Arduino Due is connected to the car's CAN bus (both high-speed and low-speed) and a small 2.4" LCD display, which fills in an empty space on aftermarket 2DIN fascia.
 
+### [Volvo CEM pin cracker via OBD](https://github.com/vtl/volvo-cem-cracker)
+A research project grew out of curiosity. Cracks 6 bytes of pin code via High-Speed CAN-bus in under 20 minutes.
+
+### [B230FK-FT](https://github.com/Supermagnum/B230FK-FT)
+Stock ignition map for Volvo B230 FT/FK engines with the 148 EZK ignition box. The timing map from the 148 EZK box: It seems that it is based on MAF load %, so 255 Kpa is 100%. 30 Kpa is 0%.
 
 </div>
