@@ -61,7 +61,8 @@ For more information about wiring and connector pinout for this module [click he
 ### Summary of the Hardware Capabilities
 - REM management powered by the ESP32 S3 microcontroller with a clock speed of 240MHz
   - 512kb of RAM
-  - 8MB of flash storage
+  - 8MB of SRAM
+  - 16MB of flash storage
 - Power management
   - Voltage sense in all relays
   - active power monitoring
