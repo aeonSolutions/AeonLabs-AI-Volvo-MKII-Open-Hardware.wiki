@@ -29,4 +29,9 @@ This is a plugin for [Homebridge](https://homebridge.io/), allowing you to contr
 ### [Unified Framework for Pedestrian Detection & Intention Classification](https://github.com/mjpramirez/Volvo-DataX)
 Collaborative research project between Volvo Cars USA & Sweden, UC Berkeley, and Chalmers University.
 
+### [VOLVO LIN BUS READER](https://github.com/laurynas/volvo_linbus)
+Simple Arduino + MCP2004 based reader. Reads steering wheel keys via LIN bus.
+
+
+
 </div>
