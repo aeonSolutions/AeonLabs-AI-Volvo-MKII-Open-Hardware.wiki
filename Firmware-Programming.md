@@ -29,5 +29,6 @@ To see a list of other Volvo related open projects [click here](https://github.c
 
 ## Other projects
 - [CANBus Traffic Anomaly Detection with LSTM and Autoencoders](https://github.com/nhorro/can-anomaly-detection) by [Nicolás Eduardo Horro](https://github.com/nhorro)
+- [VolvoP2_CAN](https://github.com/martonn98/VolvoP2_CAN) by [martonn98](https://github.com/martonn98) from Budapest 
 
 <br>
