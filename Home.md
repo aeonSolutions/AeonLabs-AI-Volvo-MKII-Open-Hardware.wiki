@@ -31,7 +31,7 @@ Last update 24-04-2024
 
 # 🔸 Open Hardware Electronics for the Volvo P2 platform
 <sup> 💬 There are new 🆕 comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions). Go check`em out. 🆕 There's a new Discord Server for this and all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
-**This project currently has 7 open hardware electronics solutions ready to be installed on any Volvo P2**. The total number of HW PCBs to be prototyped is 23.
+**This project currently has 8 open hardware electronics solutions ready to be installed on any Volvo P2**. The total number of HW PCBs to be prototyped is 23.
 </sup>
 
 **The problem** <br>
@@ -81,6 +81,26 @@ In one sentence:
 Read more about ...
 - [Open Hardware Design Considerations](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Open-Hardware-Design-Considerations)
 - [Firmware Programming](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Firmware-Programming)
+
+<br>
+
+There are now 2 ways to navigate my hardware electronics catalog. The icon below, to the left, will take you  to another page where this catalog is displayed using a conventional landing page design & styling. This option is suited to all those users who are only looking for a solution to a problem and not into the real technical details. If you like code and more technical information, browse this page instead.  The icon below to the right will take you directly to a webpage with all hardware electronics currently at the [M.V.P. stage](https://en.wikipedia.org/wiki/Minimum_viable_product). If you're not into technical information and are here only to buy, this is the option for you. 
+
+<p align="center">
+ <a href="https://aeonsolutions.github.io/portfolio/hardware_electronics/automotive/">
+ <img alt="View this repository in a conventional landing page" height="100" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/diy_icon.png"></a>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+  <a href="https://aeonsolutions.github.io/products/">
+  <img alt="View all open hardware solutions ready to buy, install and use" height="100" src="https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/blob/main/media/pcb_icon.png">
+ </a> <br>
+ <sup>View this repository in a conventional landing page</sup>
+  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+ <sup> View all open hardware solutions ready to buy, install, and use</sup>
+</p>
+
+Make sure you also view my **Open Source Software Catalogue** [here](https://github.com/aeonSolutions/aeonlabs-open-software-catalogue). 
+
+<br>
 
 ### Sponsors
 
