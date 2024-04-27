@@ -14,7 +14,7 @@ Last change 25-04-2024
 ![](https://views.whatilearened.today/views/github/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg)
 
 **Unique Visits** <br>
-<sup> <a href="https://www.freecounterstat.com/geozoom.php?c=sn8mzc14d51mhkdxbh1bq7162wpqzwsd&base=counter8&type_clic=1">click here</a> to view a detailed page with statistics</sup> <br>
+<sup> <a href="https://www.freecounterstat.com/geozoom.php?c=lpkxg8capf0t6hv9cqrl&base=counter8&type_clic=1">click here</a> to view a detailed page with statistics</sup> <br>
 <a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a> &nbsp;
 <a href="https://www.freecounterstat.com" title="website counter"><img src="https://counter11.optistats.ovh/private/freecounterstat.php?c=u7tmrzuabcylwrjfjw3s7eqe5ehh47da" border="0" title="website counter" alt="website counter"></a>
 
