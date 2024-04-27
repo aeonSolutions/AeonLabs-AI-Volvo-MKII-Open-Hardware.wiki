@@ -1,3 +1,12 @@
+[Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >>  Other Automotive Projects
+
+<div align="justify">
+
+<div align="right">
+ <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
+Last update 27-04-2024
+</div>
+
 ### [Volvo2Mqtt](https://github.com/Dielee/volvo2mqtt)
 This component establishes a connection between the newer AAOS Volvo cars and Home Assistant via MQTT.
 
@@ -20,4 +29,4 @@ This is a plugin for [Homebridge](https://homebridge.io/), allowing you to contr
 ### [Unified Framework for Pedestrian Detection & Intention Classification](https://github.com/mjpramirez/Volvo-DataX)
 Collaborative research project between Volvo Cars USA & Sweden, UC Berkeley, and Chalmers University.
 
-### 
+</div>
