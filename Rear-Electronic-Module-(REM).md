@@ -82,7 +82,9 @@ For more information about wiring and connector pinout for this module [click he
 
 - Status RGB LED
 - this REM allows adding more modules, it has a selectable CAN termination
+- Electronic components delimited and well identified for easier identification and repair
 
+<br>
 
 ## Plastic Enclosure
 
