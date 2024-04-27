@@ -41,4 +41,7 @@ A research project grew out of curiosity. Cracks 6 bytes of pin code via High-Sp
 ### [B230FK-FT](https://github.com/Supermagnum/B230FK-FT)
 Stock ignition map for Volvo B230 FT/FK engines with the 148 EZK ignition box. The timing map from the 148 EZK box: It seems that it is based on MAF load %, so 255 Kpa is 100%. 30 Kpa is 0%.
 
+### [VolvoDIM](https://github.com/andrewgabler/VolvoDIM?tab=readme-ov-file#volvodim)
+Arduino project to power a volvo DIM outside of the car. Tested on a 2007 S60R DIM Tested on a 2005 S80 DIM
+
 </div>
