@@ -387,7 +387,14 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 <br>
 
+<p align="center">
+   <img height="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/iced_volvo.jpg"> <br>
+<strong><em>Volvo For Life</em></strong>
+</p>
+
 ## 🔸 Autonomous Driving Capabilities
+<sup> More soon! come back later </sup> <br>
+The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving. 
 
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
@@ -396,7 +403,9 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <br>
 
 ## 🔸 EV Conversion
-<sup> More soon! come back later </sup>
+<sup> More soon! come back later </sup> <br>
+The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom.   
+
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ev_battery_structure.jpg"> <br>
 <sup> Batteries and structure from an Etron GT/Taycan</sup>
