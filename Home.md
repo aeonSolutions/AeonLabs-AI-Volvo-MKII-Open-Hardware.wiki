@@ -47,7 +47,7 @@ Last update 29-04-2024
 </p>
 
 **Summary** <br>
-The overall objective of this open project aims to extend the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded **Auto RFTI™** (refurbishment, facelift, and technology improvements) goes a step further than just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
+The overall objective of this open project aims to extend the life of vehicles by means of updating them to current EU standards namely safety regulations and emission pollutants. As so vehicles undergo a process of refurbishment service and full-featured overhaul of technology updates from mechanical key components to the interior habitacle, comfort, and safety of a vehicle. Branded [Auto RFTI™](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI) (refurbishment, facelift, and technology improvements) goes a step further than just a vehicle facelift and will differentiate by offering simple & easy hardware electronics and components for extending vehicle utilization life by means of technology upgrades to improve safety while at the same time reduce vehicle emissions. 
 - [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 - [Milestones to Achieve for the Open Hardware Electronics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Milestones-to-Achieve--for-the-Open-Hardware-Electronics)
 
@@ -394,7 +394,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 ## 🔸 Autonomous Driving Capabilities
 <sup> More soon! come back later </sup> <br>
-The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into RFTI products. 
+The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
 
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
@@ -404,7 +404,7 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 
 ## 🔸 EV Conversion
 <sup> More soon! come back later </sup> <br>
-The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom. Charging of the battery needs to happen also from the bottom. The conventional charging cable exists only for an emergency situation. On this milestone will be reverse-engineered, designed, and prototyped OPEN EV technological solutions that will be later turned into RFTI products. 
+The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom. Charging of the battery needs to happen also from the bottom. The conventional charging cable exists only for an emergency situation. On this milestone will be reverse-engineered, designed, and prototyped OPEN EV technological solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ev_battery_structure.jpg"> <br>
