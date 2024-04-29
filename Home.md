@@ -414,6 +414,8 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 <br>
 
 ## 🔸 Software for Volvo P2
+<sup> Not started. Come back later</sup>
+
   - ⌛ [EMS Setup & Configuration Tools](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device)
   - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
