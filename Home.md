@@ -154,7 +154,7 @@ It is planned to have all hardware electronics prototyped and ready to start ini
 ## 🔸 Hardware electronics being conceptualized, prototyped and tested <img height="20px" src="https://badges.frapsoft.com/os/v1/open-source.svg?v=103">
 <sup>legend at the bottom</sup>
 
-The first milestone to achieve for this open hardware electronics project is to design and prototype automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
+The first milestone to achieve for this open hardware electronics project, is to reverse engineer, design, and prototype OPEN automotive solutions classified as [SAE Level 1](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy). This is the lowest level of automation. The vehicle features a single automated system for driver assistance, such as steering or accelerating (cruise control). Adaptive cruise control, where the vehicle can be kept at a safe distance behind the next car, qualifies as Level 1 because the human driver monitors the other aspects of driving such as steering and braking.
 
 <p align="center">
   <img width="50%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_control_units_schematic.png">
