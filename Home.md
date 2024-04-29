@@ -413,9 +413,11 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 
 <br>
 
-## Software for Volvo P2
+## 🔸 Software for Volvo P2
   - ⌛ [EMS Setup & Configuration Tools](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU-Diagnostics-,-programming-and-Tunning-Tablet-device)
   - ⌛ [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
+
+<br>
 
 **Made by other Makers / Enterprises** <br>
 **Tuner Studio** <br>
@@ -424,7 +426,9 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 **VDASH** <br>
 [VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is a sophisticated software designed for Windows Vista / 7 / 8 / 10 / 11 operating systems, requiring an internet connection to function. Its primary purpose is the diagnosis and software update of personal Volvo vehicles through the OBD II connector. For full compatibility, [VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is designed for use with the Volvo DiCE cable, based on the [J2534](https://d5t5.com/superj2534) chipset – either the original cable or a proven clone from China. Alternatively, you can use Super [J2534](https://d5t5.com/superj2534) or Mongoose JLR cable, instead of DiCE.
 
-### 🔸 Compatibility
+<br>
+
+### Compatibility
 
 <p align="center">
  <a href"https://www.apple.com/ios/carplay/">
@@ -442,7 +446,7 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
  </a>
 </p>
   
-# 
+<br>
 
 ## 🔸 FAQ - Frequently Asked Questions
 Read [here](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/FAQ-‐-Frequently-Asked-Questions) the answers to the most frequently asked questions.
