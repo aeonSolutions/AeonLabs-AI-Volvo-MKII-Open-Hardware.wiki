@@ -1,3 +1,7 @@
+<p align="center">
+   <img height="100%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/iced_volvo.jpg">
+</p>
+
  [Main Page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki)  >> The 6 Levels of Vehicle Autonomy
 
 <div align="right">
