@@ -404,7 +404,7 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 
 ## 🔸 EV Conversion
 <sup> More soon! come back later </sup> <br>
-The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom.   
+The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom. Charging of the battery needs to happen also from the bottom. The conventional charging cable exists only for an emergency situation.
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ev_battery_structure.jpg"> <br>
