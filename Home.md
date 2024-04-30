@@ -75,7 +75,7 @@ In one sentence:
 
 <div align="center">
 
-***"Still.... even if it is not easily possible ...it will definitely going to be AWESOME running a car <br> that will meet the latest EURO emissions except on the pink slip"*** <br>
+***"Still.... even if it is not easily possible ...it will definitely going to be AWESOME running a [old] car <br> that will meet the latest EURO emissions except on the pink slip"*** <br>
 <sup> <a href="https://discordapp.com/channels/879495735912071269/937480820594208808/1203010918833721446">Discord Server of Speeduino 02-02-2024 </a> </sup>
 </div>
 
