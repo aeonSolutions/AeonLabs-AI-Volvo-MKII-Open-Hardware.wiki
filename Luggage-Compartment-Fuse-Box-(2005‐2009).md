@@ -21,9 +21,9 @@ The fuses in the cargo area are located behind the panel on the driver’s side 
 -- | -- | --
 1 | Reversing lamp | 10
 2 | 2005-2007: Parking lamps, fog lamps, cargo compartment lighting, number plate lighting, LEDs in brake lighting | 15
-2008-2009: Position lamps, fog lamps, cargo area lighting, number plate lighting, lamps in brake lighting | 20
+. | 2008-2009: Position lamps, fog lamps, cargo area lighting, number plate lighting, lamps in brake lighting | 20
 3 | 2005-2007: Accessories (AEM) | 20
-2008-2009: Accessories (AEM) | 15
+. | 2008-2009: Accessories (AEM) | 15
 4 | Reserve | -
 5 | REM electronics | 10
 6 | CD changer, TV, RTI | 7.5
