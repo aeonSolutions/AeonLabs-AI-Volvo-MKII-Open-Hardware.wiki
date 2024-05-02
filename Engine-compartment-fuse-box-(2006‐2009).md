@@ -26,19 +26,19 @@ Diagram (2006-2009)
 6 | Starter motor relay | 35
 7 | Windscreen wipers | 25
 8 | 2006-2007: Transmission control module (TCM), diesel, R-models | 15
-2008-2009: Fuel pump | 15
+. | 2008-2009: Fuel pump | 15
 9 | 2006-2007: Fuel pump | 15
-2008-2009: Transmission control module (TCM), diesel | 15
+. | 2008-2009: Transmission control module (TCM), diesel | 15
 10 | Ignition coils (petrol), engine control module (ECM), injection valves (diesel) | 20
 11 | Accelerator pedal sensor (APM), AC compressor, fan electronics box | 10
 12 | Petrol: Engine control module (ECM), injection valves, mass air flow sensor | 15
-Diesel: Mass air flow sensor | 5
+. | Diesel: Mass air flow sensor | 5
 13 | Petrol: Electronic throttle module (ETM) | 10
-Diesel: Electronic throttle module (ETM), air mixing valve, fuel pressure regulator, solenoid valve | 15
+. | Diesel: Electronic throttle module (ETM), air mixing valve, fuel pressure regulator, solenoid valve | 15
 14 | Petrol: Lambda-sond | 20
-Diesel: Lambda-sond | 10
+. | Diesel: Lambda-sond | 10
 15 | Petrol: Crankcase ventilation heater, solenoid valves | 10
-Diesel: Solenoid valves, glow plugs | 15
+. | Diesel: Solenoid valves, glow plugs | 15
 16 | Dipped beam, left | 20
 17 | Dipped beam, right | 20
 18 | - | -
