@@ -45,5 +45,7 @@ soon. Come back later.
 **[Arduino-Tachometer-Controller](https://github.com/T-622/Arduino-Tachometer-Controller)** by [Arduino-Tachometer-Controller](https://github.com/T-622/Arduino-Tachometer-Controller) <br>
 "*Project that can control a 6 cylinder automotive tachometer without code modification. This uses the fact that modern day automotive tachometer is controlled by frequencies with a 50% duty cycle. We use a 12V transistor controlled by a tone pin on the arduino to modulate frequencies at 12V for the tachometer. This can be used in conjunction with other sensors to mimick a car dashboard or for simracing. This is also how the popular racing software "SimHub" does this control. Soon to be released is code for a Project Cars 2 UDP telemetry interpeter that is a fully functional digital racing dashboard.*"
 
+**[Tachometer](https://github.com/Ogurezzz/Tachometer)** by [Oleg Gurev](https://github.com/Ogurezzz)<br>
+"* Simple tachometer, based on arduino nano. 7 digit display based on ULN2003 and 74HC595 3 buttons...*"
 
 </div>
