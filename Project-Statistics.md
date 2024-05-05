@@ -31,4 +31,8 @@ Last change 25-04-2024
 **Followers** <br>
 [![GitHub followers](https://img.shields.io/github/followers/aeonSolutions.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/aeonSolutions?tab=followers) 
 
+**Discussions** <br>
+![GitHub Discussions](https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware)
+
+
 <br>
