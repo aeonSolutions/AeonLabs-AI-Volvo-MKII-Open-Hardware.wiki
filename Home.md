@@ -162,7 +162,7 @@ The first milestone to achieve for this open hardware electronics project, is to
 Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/List-of-all-Control-Units-in-a-Volvo-S60"> Click here</a> to view a list of each control unit found in a Volvo 
 </p>
 
-<details><summary> 🆕 <strong>Engine Management System (EMS)</strong> <br>
+<details><summary>  <strong>Engine Management System (EMS)</strong> <br>
 <sup>Next: fabrication</sup>
 </summary>
 
@@ -210,7 +210,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Electronics Management System </strong> <br>
+<details><summary> <strong>  Electronics Management System </strong> <br>
 <sup> not started</sup>
 </summary>
 
@@ -235,7 +235,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Wiring, Fuse Boxes and Relay Diagrams</strong> <br>
+<details><summary> <strong>  Wiring, Fuse Boxes and Relay Diagrams</strong> <br>
 <sup> next: fabrication</sup>
 </summary>
 
@@ -268,7 +268,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>🆕 Safety </strong> <br>
+<details><summary> <strong> Safety </strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -300,7 +300,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  Instruments Cluster </strong> <br>
+<details><summary> <strong> 🆕 Instruments Cluster </strong> <br>
 <sup> next: fabrication </sup>
 </summary>
 
@@ -309,7 +309,8 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
     - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
 
     - ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster)
-      - with LED illumination and LCD TFT Color Display
+         - ✓ [Programming the Instruments Cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Instruments-Cluster)
+- with LED illumination and LCD TFT Color Display
         - ⌛ [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
         - ⌛ [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
 
@@ -321,7 +322,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Confort </strong> <br>
+<details><summary> <strong>  Confort </strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -342,7 +343,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong>  🆕 Doors </strong> <br>
+<details><summary> <strong>   Doors </strong> <br>
 <sup> next: fabrication </sup>
 </summary>
 
@@ -359,7 +360,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Headlights, Backlights, Turn Signals and Fog Lights</strong> <br>
+<details><summary> <strong>  Headlights, Backlights, Turn Signals and Fog Lights</strong> <br>
 <sup> not started </sup>
 </summary>
 
@@ -374,7 +375,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> 🆕 Security to Theft  </strong> <br>
+<details><summary> <strong>  Security to Theft  </strong> <br>
 <sup> not started </sup>
 </summary>
 
