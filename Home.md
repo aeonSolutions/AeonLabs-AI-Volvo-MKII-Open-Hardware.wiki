@@ -277,11 +277,13 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - ⌛ [Programming the ABS module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ABS-module)
 
 <br>
+
 **Airbag Control Module** <br>
 - ⌛ [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
 - ⌛ [Programming the Airbag module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Airbags-Module)
 
 <br>
+
 **Electronic Stability Control Modules** <br>
 - ⌛ [Electronic Stability Control STC](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
 - ⌛ [Programming the STC module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-STC-module)
@@ -292,11 +294,13 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
 
 <br>
+
 **Windshield** <br>
 - ✓ 🟢 [Washer Fluid Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Washer-Fluid-Reservoir)
 - ⌛ [rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
 
 <br>
+
 ⌛ **[Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)**
 - ✓ 🟢 [Left Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Left-Side-Rear-Mirror)
 - ✓ 🟢 [Right Side Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Right-Side-Rear-Mirror)
