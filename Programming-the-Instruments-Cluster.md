@@ -6,5 +6,20 @@
 Last update 05-05-2024
 </div>
 
+soon. Come back later.
+
+
+### Made by other makers
+[DIM Library](https://github.com/andrewgabler/VolvoDIMLib) made by [Andrew Gabler](https://github.com/andrewgabler). <br>
+"Enjoy tinkering with cars and learning more C/C++. Currently employed as a full stack web dev."
+
+**Youtube channel** <br>
+
+<p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=wLj1aOPjB_4" target="_blank">
+    <img width="30%" src="http://img.youtube.com/vi/wLj1aOPjB_4/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a>
+</p>
+
 
 </div>
