@@ -38,5 +38,7 @@ soon. Come back later.
    <img src="https://user-images.githubusercontent.com/30388414/45233427-0108d600-b2d3-11e8-978f-0932cf2c5d5f.gif">
 </p>
 
+**[bldc_tachometer](https://github.com/rjehangir/bldc_tachometer)** by [Rustom Jehangir](https://github.com/rjehangir) <br>
+"*An Arduino based brushless motor tachometer that uses one of the three motor wires as a signal. ...*"
 
 </div>
