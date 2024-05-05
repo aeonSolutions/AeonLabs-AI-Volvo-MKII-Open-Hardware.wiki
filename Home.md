@@ -304,20 +304,22 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <sup> next: fabrication </sup>
 </summary>
 
-  - ⌛ [Instruments cluster]() (models from 2005 and above, soon!) 
-  - Instrument cluster (models up to 2004)
-    - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
+⌛ **[Instruments cluster]() (models from 2005 and above)** <br>
+soon. <br>
 
-    - ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster)
-        - ✓ [Programming the Instruments Cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Instruments-Cluster)
-  - with LED illumination and LCD TFT Color Display
-    - ⌛ [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
-    - ⌛ [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
-  - LED illumination factory retrofit / Mod
-    -  ✓ 🟢 [Fuel Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
-    -  ✓ 🟢 [Temperature Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
-    -  ✓ 🟢 [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
-    -  ✓ 🟢 [Speed Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
+✓ 🟡 **Instrument cluster (models up to 2004)** <br>
+- ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
+
+- ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster)
+- ✓ [Programming the Instruments Cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Instruments-Cluster)
+- with LED illumination and LCD TFT Color Display
+  - ⌛ [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
+  - ⌛ [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
+- LED illumination factory retrofit / Mod
+  -  ✓ 🟢 [Fuel Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Gauge-LED-retro-illumination)
+  -  ✓ 🟢 [Temperature Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Temperature-Gauge-LED-retro-illumination)
+  -  ✓ 🟢 [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination)
+  -  ✓ 🟢 [Speed Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination)
 
 </details>
 
