@@ -24,6 +24,19 @@ soon. Come back later.
 **Arduino car tachometer** by [Viktor Kirilov](https://github.com/deepsyx) <br>
 "*I'm currently driving an old Opel Astra without tachometer. I had a spare arduino and few LEDs, so I made a simple tachometer. I started by cut a 5cm x 1.5cm piece of an old credit cart, drilled 4 holes in it, painted it black and glued 4 LED diods to it. Then I soldered a 220ohm resistors to each positive LED pin and used a common ground. I connected them to arduino via 5x30cm jumpers and hid the arduino in a hole under the wheel. I connected the arduino data pin via voltage divider to the signal pin of the coil and used an old phone charger to power the arduino. In order to work I shared the phone charger and arduino's grounds.*"
 
+**[Tachometer](https://github.com/carneeki/Tachometer)** by [carneeki
+ Adam](https://github.com/carneeki) <br>
+"*This will display the RPM count on 4x 7 segment displays as well as print RPM to serial port at 250 ms intervals.*"
+
+**[ArduinoTachometer](https://github.com/rtbaker/ArduinoTachometer)** by [Richard Baker](https://github.com/rtbaker) <br>
+"*This is a basic Tachometer, it uses a Hall effect sensor to detect a magnet on the shaft of the device you are measuring the speed of. Output is to a LCD screen in RPM. The screen brightness can be adjusted with the potentiometer.*"
+
+
+**[Arduino-Tachometer](https://github.com/PCrnjak/Arduino-Tachometer)** by [Source robotics](https://github.com/PCrnjak) <br>
+"*This is open source tachometer project that is focused on making small ,compact and precise tachometer. In this github repository you will find everything needed to build this , from code to the STL files and building instructions. There are 2 design versions that use same code but cases are slightly different , but that will be discussed elsewhere in this repository.YouTube [link](https://www.youtube.com/watch?v=HuFqqmQe_AE) of device in action.*"
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/30388414/45233427-0108d600-b2d3-11e8-978f-0932cf2c5d5f.gif">
+</p>
 
 
 </div>
