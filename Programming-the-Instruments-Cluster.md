@@ -11,7 +11,7 @@ soon. Come back later.
 
 ### Made by other makers
 [DIM Library](https://github.com/andrewgabler/VolvoDIMLib) made by [Andrew Gabler](https://github.com/andrewgabler) a.k.a. [Flybrick_S60R](https://linktr.ee/flybrick_s60r?fbclid=PAZXh0bgNhZW0CMTEAAaYqlY0wvddbtoYNiGYLIqCO9eDgtzHIWOSK-OTze3kSHRtXwGOykvrUO3M_aem_ASi7imkOjfNcYdZGInf210O4p9BUARyU11NHDL1HnuVxnbVdgZt3R46pu1djCnFray2PRuJxVWFuPmboyyHp9kwM)<br>
-"Enjoy tinkering with cars and learning more C/C++. Currently employed as a full stack web dev."
+" *Enjoy tinkering with cars and learning more C/C++. Currently employed as a full stack web dev.* "
 
 **Youtube channel** <br>
 
