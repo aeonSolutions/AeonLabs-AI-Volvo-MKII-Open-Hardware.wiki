@@ -51,4 +51,28 @@ soon. Come back later.
 **[TachFive](https://github.com/jlz3008/TachFive)** by [jlz3008](https://github.com/jlz3008)<br>
 "* Arduino library. Precision tachometer using timer/counter 5*"
 
+**[Tachometer](https://github.com/dickverbunt/Tachometer)** by [Dick Verbunt](https://github.com/dickverbunt) <br>
+"* A small reference of my tachometer project for my Volvo 340. This project uses the raw ignition signal and displays the rpm on the screen. The arduino code has 5 screens (splash, RPM, short time graph, long time graph, highest rpm).*"
+
+
+**[Tachometer](https://github.com/brucemack/Tachometer)** by [brucemack](https://github.com/brucemack)<br>
+"* Arduino program for a Go Kart engine tachometer. Analog input comes from a capacitive pick-up on the spark plug wire (one cylinder engine).*"
+
+
+**** by <br>
+"* *"
+
+
+**** by <br>
+"* *"
+
+
+**** by <br>
+"* *"
+
+
+**** by <br>
+"* *"
+
+
 </div>
