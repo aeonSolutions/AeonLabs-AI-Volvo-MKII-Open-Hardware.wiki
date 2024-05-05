@@ -30,9 +30,15 @@ Last update 05-05-2024
 <div align="justify">
 
 # 🔸 Open Hardware Electronics for the Volvo P2 platform
-<sup> 💬 There are new 🆕 comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions). Go check`em out. 🆕 There's a new Discord Server for this and all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
-**This project currently has 8 open hardware electronics solutions ready to be installed on any Volvo P2**. The total number of HW PCBs to be prototyped is 23.
-</sup>
+ 💬 There are new 🆕 comments on the [discussions page](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/discussions). Go check`em out. 🆕 There's a new Discord Server for this and all other projects. To join [click here](https://discord.gg/czYK5pXA).<br>
+
+<p align="center">
+<img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware">
+</p>
+
+This project currently has 8 open hardware electronics solutions ready to be installed on any Volvo P2. The total number of HW PCBs to be prototyped is 23.
+
+<br>
 
 **current project Total: > 1200 work.h** <br>
 <sup>Status: Ongoing Project </sup> <br>
