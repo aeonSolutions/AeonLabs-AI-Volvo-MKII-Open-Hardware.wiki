@@ -48,4 +48,7 @@ soon. Come back later.
 **[Tachometer](https://github.com/Ogurezzz/Tachometer)** by [Oleg Gurev](https://github.com/Ogurezzz)<br>
 "* Simple tachometer, based on arduino nano. 7 digit display based on ULN2003 and 74HC595 3 buttons...*"
 
+**[TachFive](https://github.com/jlz3008/TachFive)** by [jlz3008](https://github.com/jlz3008)<br>
+"* Arduino library. Precision tachometer using timer/counter 5*"
+
 </div>
