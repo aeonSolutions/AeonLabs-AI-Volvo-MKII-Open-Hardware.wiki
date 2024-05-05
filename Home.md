@@ -169,7 +169,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - ✓ 🟡 Electronic Control Module
   - [Revision History](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-ECU)
   -  [Electronic Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ECU) (ECM), in all similar to the one sold by the Australians [HalTech](https://www.haltech.com) and the well known [Speeduino](https://speeduino.com/home/) with the most recent hardware requirements capable of improving carbon emissions of the engine (spite its age).
-  - [Programming the ECM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ECM)
+  - ⌛ [Programming the ECM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ECM)
 
 <br>
 
@@ -177,7 +177,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
   - ✓ 🟢 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) (direct replacement & factory compatible)
   - ✓ 🟡 [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM-with-CANBUS) (direct factory replacement plus CAN connectivity)
   - ⌛ [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
-  - [Programming the ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ETM)
+  - ⌛ [Programming the ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ETM)
 <br>
 
 - ✓ 🟢 [Engine Bay Sensors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-Sensors)
@@ -220,7 +220,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 - 🟡 Rear Electronic Module
   - [Revision History](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM)
   - [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)) (REM) (1998-2004)
-  - [Programming the REM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-REM)
+  - ⌛ [Programming the REM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-REM)
 
 </details>
 
@@ -272,16 +272,34 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 <sup> not started </sup>
 </summary>
 
+**ABS Control Module** <br>
 - ⌛ [ABS control modile](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ABS-Control-Module)
+- ⌛ [Programming the ABS module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-ABS-module)
+
+<br>
+**Airbag Control Module** <br>
 - ⌛ [Airbags control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Airbags-control-module)
-- ⌛ [Electronic Stability Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
+- ⌛ [Programming the Airbag module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Airbags-Module)
+
+<br>
+**Electronic Stability Control Modules** <br>
+- ⌛ [Electronic Stability Control STC](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Stability-Control)
+- ⌛ [Programming the STC module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-STC-module)
+- ⌛ [Programming the DSTC module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-DSTC-module)
+
+<br>
+
 - ⌛ [Tire Pressure Monitor & Flat tire detection](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Tire-Pressure-Monitoring-System)
-- **Windshield**
-  - ✓ 🟢 [Washer Fluid Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Washer-Fluid-Reservoir)
-  - ⌛ [rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
-  - ⌛ [Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)
-  - ✓ 🟢 [Left Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Left-Side-Rear-Mirror)
-  - ✓ 🟢 [Right Side Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Right-Side-Rear-Mirror)
+
+<br>
+**Windshield** <br>
+- ✓ 🟢 [Washer Fluid Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Washer-Fluid-Reservoir)
+- ⌛ [rain sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Windshield-rain-sensor)
+
+<br>
+⌛ **[Rear-view mirror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-View-Mirror)**
+- ✓ 🟢 [Left Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Left-Side-Rear-Mirror)
+- ✓ 🟢 [Right Side Side Rear Mirrror](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Right-Side-Rear-Mirror)
 
 </details>
 
@@ -311,7 +329,7 @@ soon. <br>
 - ⌛ [Instrument cluster With full LCDs TFT on the 4 gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instrument-cluster-With-full-LCDs-TFT-on-the-4-gauges) 
 
 - ⌛ [Instrument cluster with needle gauges](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Instruments-Cluster)
-- ✓ [Programming the Instruments Cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Instruments-Cluster)
+- ✓ ⌛ [Programming the Instruments Cluster](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Instruments-Cluster)
 - with LED illumination and LCD TFT Color Display
   - ⌛ [Engine RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Engine-RPM-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
   - ⌛ [Speed RPM Gauge](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Speed-Gauge-LED-retro-illumination-with-LCD-TFT-Display)
@@ -328,7 +346,7 @@ soon. <br>
 </summary>
 
 - ⌛ [Climate Control module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Climate-Control-Module)
-- [Programming the Climate Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Climate-Control-Module)
+- ⌛ [Programming the Climate Control Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-Climate-Control-Module)
 - Habitacle Illumination
   - ✓ 🟢 [Rear](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Passenger-Illumination)
   - ✓ 🟢 [Front](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Front-Passenger-Illumination)
@@ -351,9 +369,9 @@ soon. <br>
 
 - Front Doors
   - 🟡 [DDM Control Unit right-side door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
-  - [Programming the DDM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-DDM)
+  - ⌛ [Programming the DDM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-DDM)
   - 🟡 [PDM Control Unit left-side door](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Door-Locking)
-  - [Programming the PDM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-PDM)
+  - ⌛ [Programming the PDM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-PDM)
 
 - Trunk
   - ✓ 🟢 [Trunk](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Trunk)
