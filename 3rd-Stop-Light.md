@@ -13,7 +13,19 @@ This brake light has a total of 20 Piranha Superflux LED lights and is sold on [
 <p align="center">
    <img width="60%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_3rd_stop_led_light_connector.png"> 
 <img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_3rd_break_light.jpg">
+<br>
+<sup> Figure 1 - 3rd Light Stop Schematic (left) and housing (right)</sup>
 </p>
+
+<br>
+
+<p align="center">
+<img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_3rd_stop_light.jpg">
+<br>
+<sup> Figure 2 - Factory original PCB of the 3rd light stop</sup>
+</p>
+
+<br>
 
 # OPEN PCB
  <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing</sup> >> ON SALE NOW ! <br>
@@ -24,7 +36,7 @@ This is a PCB made to fit the 3rd stop light on the rear of a Volvo P2. It is co
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_tail_light_3rd_stop_pcb_front.jpg">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_tail_light_3rd_stop_pcb_back.jpg">
 <br>
-<sup> Figure 1 - 3D rendering of the PCB</sup>
+<sup> Figure 3 - 3D rendering of the PCB</sup>
 </p>
 
 ### On Sale Now
