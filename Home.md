@@ -36,7 +36,7 @@ Last update 08-05-2024
 <img src="https://img.shields.io/github/discussions/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware">
 </p>
 
-This project currently has 8 open hardware electronics solutions ready to be installed on any Volvo P2. The total number of HW PCBs to be prototyped is 23.
+This project currently has 9 open hardware electronics solutions ready to be installed on any Volvo P2. The total number of HW PCBs to be prototyped is 23.
 
 <br>
 
