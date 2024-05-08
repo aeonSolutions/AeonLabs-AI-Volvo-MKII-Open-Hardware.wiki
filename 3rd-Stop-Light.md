@@ -39,6 +39,12 @@ This is a PCB made to fit the 3rd stop light on the rear of a Volvo P2. It is co
 <sup> Figure 3 - 3D rendering of the PCB</sup>
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/center_back_break_light/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/center_back_break_light/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 ### On Sale Now
 If soldering is not your thing you can buy [here](HTTP://www.tindie.com/stores/aeonlabs) the PCB assembly with all 20 LEDs ready to be installed into the 3rd stop housing. This 3rd stop replacement PCB is also sold as a kit, meaning, the buyer will have to do soldering and component assembly.   
 
