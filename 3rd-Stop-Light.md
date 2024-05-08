@@ -3,7 +3,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 22-04-2024
+Last update 08-05-2024
 </div>
 
 Part number 9483350. 
@@ -15,8 +15,31 @@ This brake light has a total of 20 Piranha Superflux LED lights and is sold on [
 <img width="25%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_3rd_break_light.jpg">
 </p>
 
-**Buy ready to install** <br>
-If soldering is not your thing you can buy [here](HTTP://www.tindie.com/stores/aeonlabs) the PCB assembly with all 20 LEDs ready to be installed into the 3rd stop housing.
+# OPEN PCB
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing</sup> >> ON SALE NOW ! <br>
+  
+This is a PCB made to fit the 3rd stop light on the rear of a volvo P2. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
+
+<p align="center">
+   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_tail_light_3rd_stop_pcb_front.jpg">
+<br>
+<sup> Figure 1 - 3D rendering of the PCB</sup>
+</p>
+
+### On Sale Now
+If soldering is not your thing you can buy [here](HTTP://www.tindie.com/stores/aeonlabs) the PCB assembly with all 20 LEDs ready to be installed into the 3rd stop housing. This 3rd stop replacement PCB is also sold as a kit, meaning, the buyer will have to do soldering and component assembly.   
+
+To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/instruments-cluster-led-upgrade-kit-for-volvo-p2/). <br>
+For technical support during installation send me a message on WhatsApp +32 471 632 520.
+Thank you 🙏.
+
+To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DdnpwSr) ). These LEDs are a direct fit and replacement of the original Volvo red LED lights. For detailed instructions on how to do the LED retrofitting and also technical assistance send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
+
+<p align="center">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_piranha_led_red.jpg">
+</p>
+
+<br>
 
 ### Connector Pinout
 The Rear Passenger Illumination uses a 5-pin green connector
@@ -30,5 +53,19 @@ The Rear Passenger Illumination uses a 5-pin green connector
 |  5  |        +12V           |  yellow w/ red stripe   |
 
 <sup> PIN from top left to bottom right</sup>
+
+
+<br>
+
+### Compatibility
+
+<p align="center">
+ <a href"https://www.apple.com/ios/carplay/">
+<img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/AppleCarPlay-Logo.jpg" height="50">
+ </a>
+<a href="https://www.android.com/intl/en_be/auto/"> 
+ <img src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/android_auto_logo.jpg" height="50">
+ </a>
+</p>
 
 </div>
