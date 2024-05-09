@@ -11,7 +11,12 @@ Last update 09-05-2024
 <br>
 
 With the availability of electric and electronic devices everywhere, it is mandatory to monitor EMI and EMF when traveling in a vehicle. 
-The hardware electronics to prototype will address this safety & health concern, by enabling the metal body of a vehicle to act as a giant sensor detector not only of static electricity but also of electromagnetics in the surrounding outside environment while traveling a road.   
+The hardware electronics to prototype will address this safety & health concern, by enabling the metal body of a vehicle to act as a giant sensor detector not only of static electricity but also of electromagnetics in the surrounding outside environment while traveling a road.
+
+Functionalities to prototype include:   
+- Detection of any EMI and EMF abnormal activity while traveling
+- safely discharge excess amounts of accumulated electricity while traveling
+- protect a vehicle's hardware electronics from EMI & EMF types of damage
 
 Soon. Come back later.
 
