@@ -274,7 +274,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> Safety </strong> <br>
+<details><summary> <strong> 🆕 Safety </strong> <br>
 <sup> not started </sup>
 </summary>
 
