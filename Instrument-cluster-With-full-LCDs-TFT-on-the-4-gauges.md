@@ -12,6 +12,10 @@ For the Instruments cluster with full LCD displays, I'll be using 2x 4" round TF
 
 <p align="center">
   <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/4inch_display.png">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=CtsGSvPrHLI" target="_blank">
+    <img height="250px" src="http://img.youtube.com/vi/CtsGSvPrHLI/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a> <br>
+<sup> Click to View on Youtube </sup>
 </p>
 
 &nbsp; In regards to safety against theft the electronics will include a cryptographic IC that will be used to match the car owner's VIN number and with all other open hardware electronic components installed on a vehicle. In practical terms, this means, that in the event of theft, to make a specific open hardware work on another vehicle, will require the replacement of the main microcontroller processing unit without the need for specialized tools and equipment.  More information about safety and sensor data validation on this sci. research paper titled "[Validation of Experimental Data Origins: A Swarm of DAQ devices able to Deliver Unique Experimental Data using Blockchain‐like Fingerprint ID to a Data Repository](https://github.com/aeonSolutions/openScience-Smart-DAQ-to-Upload-Live-Experimental-Data-to-a-Data-Repository/wiki/Validation-of-Experimental-Data-Origins:-A-Swarm-of-DAQ-devices-able-to-Deliver-Unique-Experimental-Data-using-Blockchain‐like-Fingerprint-ID-to-a-Data-Repository)".
