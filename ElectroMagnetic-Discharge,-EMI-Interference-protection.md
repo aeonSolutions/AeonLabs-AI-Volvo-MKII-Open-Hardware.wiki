@@ -17,7 +17,7 @@ Functionalities to prototype include:
 - Detection of any EMI and EMF abnormal activity while traveling
 - safely discharge excess amounts of accumulated electricity while traveling
 - protect a vehicle's hardware electronics from EMI & EMF types of damage
-- Inform the driver and its occupants of abnormal EMI and EMF abnormal activity through the vehicle's infoTainment system
+- Inform the driver and its occupants of abnormal EMI and EMF activity through the vehicle's infotainment system
 
 <br>
 
