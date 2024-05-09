@@ -18,6 +18,8 @@ Functionalities to prototype include:
 - safely discharge excess amounts of accumulated electricity while traveling
 - protect a vehicle's hardware electronics from EMI & EMF types of damage
 
-Soon. Come back later.
+<br>
+
+More soon. Come back later.
 
 </div>
