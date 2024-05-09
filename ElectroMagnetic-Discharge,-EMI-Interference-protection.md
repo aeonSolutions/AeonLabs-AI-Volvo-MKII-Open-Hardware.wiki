@@ -8,6 +8,8 @@
 Last update 09-05-2024
 </div>
 
+With the availability of electric and electronic devices everywhere, it is mandatory to monitor EMI and EMF when travelling in a vehicle.  
+
 Soon. Come back later.
 
 </div>
