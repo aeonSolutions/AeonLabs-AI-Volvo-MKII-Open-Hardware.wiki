@@ -8,7 +8,10 @@
 Last update 09-05-2024
 </div>
 
-With the availability of electric and electronic devices everywhere, it is mandatory to monitor EMI and EMF when travelling in a vehicle.  
+<br>
+
+With the availability of electric and electronic devices everywhere, it is mandatory to monitor EMI and EMF when traveling in a vehicle. 
+The hardware electronics to prototype will address this safety & health concern, by enabling the metal body of a vehicle to act as a giant sensor detector not only of static electricity but also of electromagnetics in the surrounding outside environment while traveling a road.   
 
 Soon. Come back later.
 
