@@ -3,7 +3,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 05-05-2024
+Last update 13-05-2024
 </div>
 
 soon. Come back later.
@@ -16,6 +16,9 @@ soon. Come back later.
 **Youtube channel** <br>
 
 <p align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=d4Ssp-XOB1Q" target="_blank">
+    <img width="30%" src="http://img.youtube.com/vi/d4Ssp-XOB1Q/mqdefault.jpg" alt="Watch the video"  border="10" />
+  </a>
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=wLj1aOPjB_4" target="_blank">
     <img width="30%" src="http://img.youtube.com/vi/wLj1aOPjB_4/mqdefault.jpg" alt="Watch the video"  border="10" />
   </a>
