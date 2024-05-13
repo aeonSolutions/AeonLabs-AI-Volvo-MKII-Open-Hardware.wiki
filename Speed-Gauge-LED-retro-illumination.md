@@ -18,6 +18,12 @@ This is a PCB made to fit the Speed gauge in the instruments cluster to replace 
 <sup> Figure 1 - 3D rendering of the PCB add-on</sup>
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/cluster_led_mod/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/cluster_led_mod/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
+
 ### On Sale Now
 The gauge dials are being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's dashboard dials. Don't forget to view the LED add-on for the [rear back doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors)).  
 
