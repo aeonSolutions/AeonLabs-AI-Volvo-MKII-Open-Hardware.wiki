@@ -227,6 +227,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
   - [Revision History](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM)
   - [Rear Electronic Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM)) (REM) (1998-2004)
   - ⌛ [Programming the REM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Programming-the-REM)
+- ⌛ [Car Data Logging Module]() (soon !)
 
 </details>
 
