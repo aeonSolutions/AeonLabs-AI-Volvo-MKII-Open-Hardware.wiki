@@ -28,7 +28,7 @@ This center 3rd brake light has a PCB with a total of 20 Piranha Superflux LED l
 <br>
 
 # OPEN PCB
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing</sup> >> ON SALE NOW ! <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing  >> </sup> **Completed** , buy on Tindie.com, link below <br>
   
 This is a PCB made to fit the 3rd stop light on the rear of a Volvo P2. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
 
