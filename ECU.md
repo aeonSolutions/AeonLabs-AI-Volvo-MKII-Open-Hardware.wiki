@@ -49,8 +49,8 @@ View the PCB revision history, [here](https://github.com/aeonSolutions/AeonLabs-
 </p>
 
 <p align="center">
-<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/etm/">Interactive view of the PCB Layout</a> </strong> &nbsp;
-  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/etm/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/ecu/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/ecu/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
  <sup>Click to view the latest revision</sup>
 </p>
 
