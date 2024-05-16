@@ -69,7 +69,7 @@ For DIY fans, this PCB is compatible with any open-source ECU such as Speeduino 
 
 
 ### Technical Support
-For technical support during installation send me a message on WhatsApp/Telegram +32 471 632 520.
+All options above include technical support on WhatsApp, Telegram, or Discord (+32 471 632 520.)
 
 
 <br>
