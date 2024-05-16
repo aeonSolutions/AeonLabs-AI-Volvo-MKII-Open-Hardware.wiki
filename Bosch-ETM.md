@@ -33,7 +33,7 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
   
 <p align="center">
    <img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ETM_Bosch_pcb.png">
-<img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic.jpg">
+<img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ETM_bosh_magnetic_pcb_1.jpg">
    <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM (to the left); replacement PCB already installed on the Bosch ETM (to the right)</sup>
 </p>
 
@@ -63,8 +63,8 @@ For DIY fans, this PCB is compatible with any open-source ECU such as Speeduino 
 - 1x round magnet
 
 <p align="center">
-   <img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic_body.jpg">
-<img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic_body3.jpg">
+   <img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ETM_bosh_magnetic_pcb_mounted_2.jpg">
+<img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_ETM_bosh_magnetic_pcb_mounted_case_1.jpg">
    <br> <sup>Direct Replacement of the Hardware Electronics in a Factory Original Bosch ETM</sup>
 </p>
 
