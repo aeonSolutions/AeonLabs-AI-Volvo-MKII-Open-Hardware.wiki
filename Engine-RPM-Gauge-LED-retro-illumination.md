@@ -30,6 +30,7 @@ The gauge dials are being sold as a kit, meaning, the buyer will have to do sold
 
 <p align="center">
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_big_dial.jpg">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_big_dial_installed.jpg">
 <br>
 <sup> Figure 2 - the PCB installed on the back of the Fuel Gauge</sup>
 </p>
