@@ -37,6 +37,11 @@ This OHE is a direct fit and direct replacement of the factory hardware electron
    <br> <sup>3D rendering of the open hardware electronics for the Bosch ETM (to the left); replacement PCB already installed on the Bosch ETM (to the right)</sup>
 </p>
 
+<p align="center">
+<strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/etm/">Interactive view of the PCB Layout</a> </strong> &nbsp;
+  <strong> <a href="https://aeonsolutions.github.io/sponsor/open_automotive/etm/circuit_schematic.html">Interactive view of the circuit schematic</a> </strong> <br>
+ <sup>Click to view the latest revision</sup>
+</p>
 
 ### NOW ON SALE
 This Open Hardware Electronics is a direct fit and direct replacement of the factory hardware electronics found on Bosch ETMs and factory electronics of the car. It has the simplest electronics and it uses 2 hall sensors that output a PWM analog +5V DC signal. Click here to [buy on Tindie.com](https://www.tindie.com/products/aeonlabs/magnetic-upgrade-for-volvo-p2-etm-bosch/)
