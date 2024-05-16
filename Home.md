@@ -24,7 +24,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 09-05-2024
+Last update 16-05-2024
 </div>
 
 <div align="justify">
@@ -168,7 +168,7 @@ The first milestone to achieve for this open hardware electronics project, is to
 Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/List-of-all-Control-Units-in-a-Volvo-S60"> Click here</a> to view a list of each control unit found in a Volvo 
 </p>
 
-<details><summary>  <strong>Engine Management System (EMS)</strong> <br>
+<details><summary> 🆕 <strong>Engine Management System (EMS)</strong> <br>
 <sup>Next: fabrication</sup>
 </summary>
 
