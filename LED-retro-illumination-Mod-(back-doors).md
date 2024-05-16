@@ -7,13 +7,13 @@ Last change 07-04-2024
 
 <br>
 
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing >>  </sup> ON SALE NOW !</sup> <br>
+ <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing >> </sup> **Completed** , buy on Tindie.com, link below <br>
   
 This is a PCB made to fit the window switch on the back doors to replace the traditional filament bulb with LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2009.
 
 <p align="center">
-  <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on.jpg">
-<img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on_dissassembled.jpg">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on.jpg">
+<img height="300px"" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_back_door_switch_led_on_dissassembled.jpg">
 <br>
 <sup> Figure 1 - 3D rendering of the PCB add-on (left) and the PCB next to the door's switch (right)</sup>
 </p>
@@ -38,6 +38,10 @@ This PCB add-on is being sold as a kit, meaning, the buyer will have to do solde
 To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/back-doors-led-upgrade-for-volvo-p2-models/). Available in different LED colors for your car. <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520. <br>
 Thank you 🙏.
+
+#
+
+### Schematics 
 
 <p align="center">
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s60_schematic_rear_door_connector.png">
