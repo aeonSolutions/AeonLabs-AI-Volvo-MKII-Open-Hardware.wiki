@@ -52,14 +52,15 @@ For DIY fans, this PCB is compatible with any open-source ECU such as Speeduino 
 
 ### What are you buying
 **Option 1** <br>
-1x PCB add-on without any electronic components
+- 1x PCB add-on without any electronic components
 
 **Option 2** <br>
-1x PCB add-on fully assembled, requires programming before installation on a Bosch ETM (with programming instructions)
+- 1x PCB add-on fully assembled, requires programming before installation on a Bosch ETM (with programming instructions)
+- 1x round magnet
 
 **Option 3** <br>
-1x PCB add-on, fully assembled ready to be installed on a factory Bosch ETM (with installation instructions)
-
+- 1x PCB add-on, fully assembled ready to be installed on a factory Bosch ETM (with installation instructions)
+- 1x round magnet
 
 <p align="center">
    <img height="200pc" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_etm_bosch_pcb_magnetic_body.jpg">
