@@ -36,7 +36,7 @@ To view which functions this module operates and which fuses it connects choose 
    <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_pcb_layout.jpg">
    <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/REM_current_state_proto.jpg">
 <br>
-<sup> Figure 3 - Current work status on the design of the REM hardware Electronics </sup>
+<sup> Figure 3 - To the left, 3D rendering in KiCad of the current PCB revision; To the right, the current PCB revision being tested </sup>
 </p>
 
 <p align="center">
