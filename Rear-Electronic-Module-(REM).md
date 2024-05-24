@@ -29,8 +29,8 @@ To view which functions this module operates and which fuses it connects choose 
 ## Hardware Electronics
 ![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** <sup> PCB Design </sup>  >>  PCB fabrication >> <sup> Component assembly >> Testing</sup> <br>
 
-**revision 05-2024** <br>
-&nbsp; The main REM microcontroller is the [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processor running at 240MHz with 512Kb RAM and of 8MB PSRAM. This is the main MCU that is responsible for doing real-time engine management of a vehicle. This hardware revision is a totally new PCB design and a direct replacement of the factory REM found on P2 Volvos. Currently is being fabricated the first prototype boards for later testing. <br>
+**revision 06-2024** <br>
+&nbsp; The main REM microcontroller is the [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processor running at 240MHz with 512Kb RAM and of 8MB PSRAM. This is the main MCU that is responsible for doing real-time engine management of a vehicle. This hardware revision is a totally new PCB design and a direct replacement of the factory REM found on P2 Volvos. The prototype boards are being fabricated for later testing. <br>
 
 <p align="center">
    <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_pcb_layout.jpg">
