@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 29-03-2024
+Last change 24-05-2024
 </div>
 
 <br>
@@ -13,7 +13,7 @@ This is a PCB made to fit the Engine RPM gauge in the instruments cluster to rep
 
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/speed_rpm_gauge_led.png">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/speed_rpm_gauge_led.jpg">
 <br>
 <sup> Figure 1 - 3D rendering of the PCB add-on</sup>
 </p>
