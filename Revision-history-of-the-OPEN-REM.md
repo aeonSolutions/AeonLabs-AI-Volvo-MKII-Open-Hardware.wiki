@@ -14,7 +14,7 @@ Last update 24-05-2024
 
 &nbsp; Corrections made to the placements of through holes, and also the hole size to facilitate installation into the plastic enclosure. 
 
-This PCB is being fabricated for later testing. 
+The prototype boards are being fabricated for later testing. 
 
 <br>
 
