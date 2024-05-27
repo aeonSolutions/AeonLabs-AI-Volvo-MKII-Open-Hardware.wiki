@@ -6,8 +6,10 @@
 Last update 27-05-2024
 </div>
 
-ToDo List
+**ToDo List**
 - cylinder selective turn-off, for improved fuel efficiency  
+
+<br>
 
 more soon. <br>
 Come back later.
