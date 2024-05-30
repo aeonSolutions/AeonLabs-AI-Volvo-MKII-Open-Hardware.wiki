@@ -24,7 +24,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 16-05-2024
+Last update 30-05-2024
 </div>
 
 <div align="justify">
@@ -44,7 +44,7 @@ This project currently has 9 open hardware electronics solutions ready to be ins
 <sup>Status: Ongoing Project </sup> <br>
 
 **The problem** <br>
-&nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using used components from other vehicles. Since this type of component is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer pose additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle. Furthermore, recurrently found good, fully functional cars, with the highest safety classification rating on their chassis, the [Euro NCAP 5 star rating](https://www.euroncap.com/en/about-euro-ncap/how-to-read-the-stars/) being sent to the scrap yard due to outdated electronics and components and a too low insurance valuation that limits repairability of the vehicle.    
+&nbsp; Nowadays, repairing hardware electronics is impossible or almost impossible. Current practice forces a car owner to replace instead of repair. This has a really high cost and pushes owners to seek other less trustworthy solutions using components used in other vehicles. Since this type of component is nowadays heavily protected, maintenance and repair outside the official car manufacturer authorized dealer pose additional risks every time a piece of hardware electronics or firmware requires reverse engineering and modification just to enable it and make it work in another vehicle. Furthermore, recurrently found good, fully functional cars, with the highest safety classification rating on their chassis, the [Euro NCAP 5 star rating](https://www.euroncap.com/en/about-euro-ncap/how-to-read-the-stars/) being sent to the scrap yard due to outdated electronics and components and a too low insurance valuation that limits repairability of the vehicle.    
 
 <p align="center">
    <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/2015-06-19%2015.52.08.jpg">
@@ -442,6 +442,15 @@ In one sentence:
 
 </div>
 
+
+To get there, I'll prototyping hardware electronics that are fully compatible with [comma.ai](https://www.comma.ai) autonomous driving solutions. Openpilot is an [open source](http://github.com/commaai/openpilot) advanced driver assistance system that works on 250+ car models of Toyota, Hyundai, Honda, and many other brands.
+- Automated Lane Centering
+- Adaptive Cruise Control
+- Lane Change Assist
+- Driver Monitoring (no wheel nags)
+- can drive for hours without intervention
+- open source and developed on GitHub
+
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 - ⌛ [Steering Wheel angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
@@ -472,7 +481,7 @@ The main objective of this milestone is to do a technology upgrade to a Volvo P2
 [TunerStudio](https://www.tunerstudio.com/index.php/tuner-studio) brings a whole new level of refinement to tuning software. For far too long tuners have had to settle for whatever the controller manufacturer provided, far more often than you would think this means a clunky user interface and minimal feature set. Top dollar EFI controllers are no different, the tuning software is typically lacking in feature and refinement, making configuration confusing and overly complex. There are several versions of TunerStudio available depending on your controller and support for more Controllers is underway along. If you have a controller you would like to see supported by TunerStudio, let the manufacturer know!
 
 **VDASH** <br>
-[VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is a sophisticated software designed for Windows Vista / 7 / 8 / 10 / 11 operating systems, requiring an internet connection to function. Its primary purpose is the diagnosis and software update of personal Volvo vehicles through the OBD II connector. For full compatibility, [VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is designed for use with the Volvo DiCE cable, based on the [J2534](https://d5t5.com/superj2534) chipset – either the original cable or a proven clone from China. Alternatively, you can use Super [J2534](https://d5t5.com/superj2534) or Mongoose JLR cable, instead of DiCE.
+[VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is a sophisticated software designed for Windows Vista / 7 / 8 / 10 / 11 operating systems, requiring an internet connection to function. Its primary purpose is to diagnose and update software for personal Volvo vehicles through the OBD II connector. For full compatibility, [VDASH](https://d5t5.com/article/vdash-volvo-diagnostic) is designed for use with the Volvo DiCE cable, based on the [J2534](https://d5t5.com/superj2534) chipset – either the original cable or a proven clone from China. Alternatively, you can use Super [J2534](https://d5t5.com/superj2534) or Mongoose JLR cable, instead of DiCE.
 
 **[volvo-monitor](https://github.com/lukaszradziak/volvo-monitor)** by [Łukasz Radziak](https://github.com/lukaszradziak)<br>
 "*Tool for logging Volvo parameters (MY2000-2009). Engine speed, boost, AFR etc.*"
@@ -524,7 +533,7 @@ A yellow circle means the hardware electronics or the firmware programming code 
 A red circle means the hardware electronics or the firmware programming code was fully tested, and found some kind of critical error or fault. This means the electronics or firmware code cannot be used in a vehicle. 
 
 ⌛ **Hardware Design/firmware programming not started.** <br>
-The hourglass means the hardware electronics or the firmware programming hasn't started. Most likely because it is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
+The hourglass means the hardware electronics or the firmware programming hasn't started. This is most likely because it is waiting for the necessary test components needed for reverse engineering and also engineering of the new open solution. 
 
 🆕 **New updated contents** <br>
 The new icon means the link next to it was recently updated with new content. A reset is made at the end of each week when adding new content.
