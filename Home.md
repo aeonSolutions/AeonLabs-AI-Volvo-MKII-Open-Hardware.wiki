@@ -449,7 +449,26 @@ To get there, I'll prototyping hardware electronics that are fully compatible wi
 - Lane Change Assist
 - Driver Monitoring (no wheel nags)
 - can drive for hours without intervention
-- open source and developed on GitHub
+- open source and developed on [GitHub](http://github.com/commaai/openpilot) 
+
+**makes driving chill** <br>
+Currently, openpilot performs the functions of Adaptive Cruise Control (ACC) and Automated Lane Centering (ALC). openpilot can accelerate, brake automatically for other vehicles, and steer to follow the road/lane.
+
+When openpilot is enabled, a driver monitoring system watches the driver and ensures the driver is attentive and ready to take over at all times.
+
+When used correctly, these features reduce your workload as a driver, and can make long drives relaxing instead of tedious.
+
+
+**connects to your car** <br>
+openpilot works by connecting to your car's CAN network. Modern cars accept electronic steering, gas, and brake commands to allow for ADAS features. openpilot can use these commands to provide much better ADAS features than the car manufacturers can provide.
+
+
+**modern machine learning** <br>
+openpilot contains a state-of-the-art neural network that understands the road scene and predicts where to drive. This neural network has learned to drive by watching the millions of miles of driving data openpilot has recorded. This makes openpilot exceptionally good at nuanced situations such as driving in areas with faded lanelines, different countries, and more.
+
+
+**open source and community supported** <br>
+openpilot is developed by comma and by users like you. We welcome both pull requests and issues on [GitHub](http://github.com/commaai/openpilot). Bug fixes and new car ports are strongly encouraged. Check out [the contributing docs](https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md).
 
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
