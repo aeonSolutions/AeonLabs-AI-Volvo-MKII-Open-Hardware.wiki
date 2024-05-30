@@ -432,7 +432,7 @@ soon. <br>
 </p>
 
 ## 🔸 Autonomous Driving Capabilities
-<sup> More soon! come back later </sup> <br>
+<sup> Expected Start Date: November 2024 </sup> <br>
 The main objective of this milestone is to upgrade the technology of a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
 
 In one sentence: 
