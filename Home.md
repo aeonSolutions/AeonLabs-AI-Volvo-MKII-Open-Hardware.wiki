@@ -474,6 +474,10 @@ openpilot contains a state-of-the-art neural network that understands the road s
 **open source and community supported** <br>
 openpilot is developed by comma and by users like you. We welcome both pull requests and issues on [GitHub](http://github.com/commaai/openpilot). Bug fixes and new car ports are strongly encouraged. Check out [the contributing docs](https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md).
 
+Continue to read more about openpilot on [comma.ai](https://www.comma.ai) website...
+
+<br>
+
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
 - ⌛ [Steering Wheel angle sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Wheel-angle-sensor)
