@@ -451,6 +451,10 @@ To get there, I'll prototyping hardware electronics that are fully compatible wi
 - can drive for hours without intervention
 - open source and developed on [GitHub](http://github.com/commaai/openpilot) 
 
+<p align="center">
+   <img height="250px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Comma.ai-3X-front-shop-1680x1260.jpg">
+</p>
+
 **makes driving chill** <br>
 Currently, openpilot performs the functions of Adaptive Cruise Control (ACC) and Automated Lane Centering (ALC). openpilot can accelerate, brake automatically for other vehicles, and steer to follow the road/lane.
 
