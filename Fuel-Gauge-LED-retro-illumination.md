@@ -38,13 +38,26 @@ To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products
 For technical support during installation send me a message on WhatsApp +32 471 632 520.
 Thank you 🙏.
 
+### Other parts needed
+
+#### LEDs for the hardware electronics
+
 To buy the LEDs compatible with the factory hardware electronics I recommend the ones sold on AliExpress ( [click here](https://s.click.aliexpress.com/e/_DC09V8t) ). These LEDs are a direct fit and replacement of the original Volvo light bulbs. For detailed instructions on how to do the LED retrofitting and also technical assistance send me a message on WhatsApp +32 471 632 520. Thank you 🙏.
 
 <p align="center">
   <img height="100px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/instrument_cluster_replacement_led.png">
 </p>
 
+#### Enclosure with backlit LED
+The full upgrade is completed with the installation of the front enclosure, one with a backlit LED built into it at the top. You will find one on newer models 2005 onwards and also on the R models 2004 onwards. 
+
+<p align="center">
+   <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_intruments_cluster_backlit_led.jpg">
+</p>
+
 <br>
+
+### How it looks
 
 <p align="center">
 <img height="250" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_led_upgrade2.jpg">
