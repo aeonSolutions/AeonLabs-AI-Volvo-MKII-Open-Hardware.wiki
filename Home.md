@@ -433,7 +433,14 @@ soon. <br>
 
 ## 🔸 Autonomous Driving Capabilities
 <sup> More soon! come back later </sup> <br>
-The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
+The main objective of this milestone is to upgrade the technology of a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
+
+In one sentence: 
+<div align="center">
+
+***"The first P2 Volvo to have fully autonomous drive capabilities"*** <br>
+
+</div>
 
 ### SAE Level 1: Driver Assistance
 - ⌛ [Steering Cruise Control](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-wheel-Cruise--Controls)
