@@ -24,7 +24,7 @@ Last update 22-04-2024
   - ✓ 🟢 [Coolant Temperature sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Coolant-Temperature-sensor)
   - ✓ 🟢 [Sensor Level Coolant Tank ](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Expansion-tank-‐-Coolant-tank)
   - ✓ 🟡 [Electronic Throttle control module (ETM)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Electronic-Throttle-control-module-(ETM))
-    - [Bosch ETB](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETB) 
+    - [Bosch ETB](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM) 
     - [Magneti Marelli ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Magneti-Marelli-ETM) 
   - ✓ 🟢 [Clutch Starter Safety Switch. Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Clutch-Starter-Safety-Switch-Position-Sensor)
   - 🟡 [Camshaft Position Sensor (CMP)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Camshaft-Position-Sensor-(CMP))
