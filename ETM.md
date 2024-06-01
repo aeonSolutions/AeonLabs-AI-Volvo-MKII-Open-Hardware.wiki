@@ -12,14 +12,14 @@ Last change 22-03-2024
 
 <br />
 
-## Bosch ETM
+## Bosch ETB
 <p align="center">
    <img height="200px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/image_2024-01-06_172314912.png"> <br>
 <sup> Figure 1 -  Bosch ETM </sup>
 </p>
 
 **Open Hardware Electronics (OHE)** <br>
-  - [Bosch ETM](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETM) 
+  - [Bosch ETB](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Bosch-ETB) 
   - [ETM Programmer](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/ETM-Programmer)
 
 ## Magneti Marelli ETM
