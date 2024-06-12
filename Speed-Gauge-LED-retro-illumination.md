@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 24-05-2024
+Last change 11-06-2024
 </div>
 
 <br>
@@ -28,7 +28,7 @@ This is a PCB made to fit the Speed gauge in the instruments cluster to replace 
 The gauge dials are being sold as a kit, meaning, the buyer will have to do soldering and component assembly, and there's also the option of fully assembled and ready to be installed on the buyer's dashboard dials. Don't forget to view the LED add-on for the [rear back doors](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LED-retro-illumination-Mod-(back-doors)).  
 
 <p align="center">
-  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_big_dial.jpg">
+  <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_big_dials.jpg">
   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_instruments_cluster_big_dial_installed.jpg">
 <br>
 <sup> Figure 2 - the PCB installed on the back of the Fuel Gauge</sup>
