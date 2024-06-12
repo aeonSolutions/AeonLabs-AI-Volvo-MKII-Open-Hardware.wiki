@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 24-05-2024
+Last update 11-06-2024
 </div>
 
 
@@ -27,14 +27,14 @@ To view which functions this module operates and which fuses it connects choose 
 <br>
 
 ## Hardware Electronics
-![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** <sup> PCB Design </sup>  >>  PCB fabrication >> <sup> Component assembly >> Testing</sup> <br>
+![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_yellow.png)  **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> </sup> Testing <br>
 
 **[revision 06-2024](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Revision-history-of-the-OPEN-REM)** <br>
 &nbsp; The main REM microcontroller is the [EspressIF Systems](https://www.espressif.com) [ESP32 S3 microcontroller](https://www.espressif.com/en/products/socs/esp32-s3) a dual core Xtensa LX7 Core Processor running at 240MHz with 512Kb RAM and of 8MB PSRAM. This is the main MCU that is responsible for doing real-time engine management of a vehicle. This hardware revision is a totally new PCB design and a direct replacement of the factory REM found on P2 Volvos. The prototype boards are being fabricated for later testing. <br>
 
 <p align="center">
    <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_pcb_layout.jpg">
-   <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/REM_current_state_proto.jpg">
+   <img width="48%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_pcb_testing.png">
 <br>
 <sup> Figure 3 - To the left, 3D rendering in KiCad of the current PCB revision; To the right, the current PCB revision being tested </sup>
 </p>
@@ -90,6 +90,7 @@ For more information about wiring and connector pinout for this module [click he
 ## Plastic Enclosure
 
 <p align="center">
+<img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_pcb_inside_enclosure.png">
 <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_enclosure_front.jpg">
 <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_REM_enclosure_back.jpg">
 <br>
