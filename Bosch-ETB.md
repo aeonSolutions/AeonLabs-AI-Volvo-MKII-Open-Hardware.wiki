@@ -6,7 +6,7 @@ Last change 01-06-2024
 </div>
 
 # Bosch ETB
-<sup> NOW on SALE !!!</sup> <br>
+<sup> <img height="15" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png">  **status: <a href="https://en.wikipedia.org/wiki/Minimum_viable_product">M.V.P.</a>** NOW SELLING on <a href="https://www.tindie.com/stores/aeonlabs/">Tindie.com</a>  </sup> <br>
 [Read on Hackter.io](https://www.hackster.io/mtpsilva/etm-electronic-throttle-module-for-volvo-p2-72dc89)  
 
 Anyone, living in Europe, and available to ~~donate an ETB  throttle body~~ send me a message to [mtpsilva@gmail.com](mailto:mtpsilva@gmail.com). <br>
