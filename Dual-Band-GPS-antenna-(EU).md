@@ -40,6 +40,11 @@ The KiCad Project files for the second revision (rev. 03-2024) of this open hard
 ### ON Sale Now
 This dual-band antenna is sold as a direct PCB replacement of the factory original, the buyer will have to do soldering and component assembly. There's also the option of fully assembled and ready-to-be-installed on the buyer's Volvo. 
 
+<p align="center">
+   <a href="https://www.tindie.com/products/aeonlabs/magnetic-upgrade-for-volvo-p2-etm-bosch/"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-smalls.png" alt="I sell on Tindie" width="200" height="55"></a> <br>
+<sup> Click above to Buy on Tindie.com </sup>
+</p>
+
 To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products/aeonlabs/dual-band-gps-antenna-eu-for-volvo-p2-cars/). <br>
 For technical support during installation send me a message on WhatsApp +32 471 632 520.
 Thank you 🙏.
