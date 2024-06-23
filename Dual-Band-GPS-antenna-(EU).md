@@ -16,7 +16,7 @@ Last update 07-04-2024
 </p>
 
 ## Hardware Electronics <sup>factory direct replacement </sup>
-![](https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png)  **Status:** <sup> PCB Design  >>  PCB fabrication >> Component assembly >> Testing  >> </sup> **Completed** , buy on Tindie.com, link below <br>
+<sup> <img height="15" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png">  **status: <a href="https://en.wikipedia.org/wiki/Minimum_viable_product">M.V.P.</a>** NOW SELLING on <a href="https://www.tindie.com/stores/aeonlabs/">Tindie.com</a>  </sup> <br>
 
 The KiCad Project files for the second revision (rev. 03-2024) of this open hardware electronics is now available! Find it in the folder "[KiCad Dual Band Antenna](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/tree/main/KiCad%20Dual%20Band%20Antenna)".
 
