@@ -7,7 +7,7 @@ Last change 11-06-2024
 
 <br>
 
- <img height="20px" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png"> **status:**<sup> PCB Design  >> PCB fabrication >> Component assembly >> Testing >> </sup> **Completed** , buy on Tindie.com, link below <br>
+<sup> <img height="15" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png">  **status: <a href="https://en.wikipedia.org/wiki/Minimum_viable_product">M.V.P.</a>** NOW SELLING on <a href="https://www.tindie.com/stores/aeonlabs/">Tindie.com</a>  </sup> <br>
   
 This is a PCB made to fit the Speed gauge in the instruments cluster to replace the traditional filament bulb with LED retro illumination. It is compatible with Volvo S60, S80, V70, XC70 and XC90 from 1998 to 2005.
 
