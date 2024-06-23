@@ -6,6 +6,7 @@
 Last update 10-06-2024
 </div>
 
+<sup> <img height="15" src="https://github.com/aeonSolutions/AeonLabs-WIFI-BLE-RFID-NFC-Desk-Contacless-Reader-Writer/blob/main/designs/working_green.png">  **status: <a href="https://en.wikipedia.org/wiki/Minimum_viable_product">M.V.P.</a>** NOW SELLING on <a href="https://www.tindie.com/stores/aeonlabs/">Tindie.com</a>  </sup> <br>
 Part number 9483350. 
 
 This center 3rd brake light has a PCB with a total of 20 Piranha Superflux LED lights( sold on [Aliexpress here](https://s.click.aliexpress.com/e/_DFpguOL) ) that can be repaired or replaced without the need to replace all of it (black housing + PCB; see photo below to the right).
