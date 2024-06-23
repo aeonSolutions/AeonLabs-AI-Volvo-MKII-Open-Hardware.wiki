@@ -38,6 +38,11 @@ To order and buy, go to my [store on Tindie.com](https://www.tindie.com/products
 For technical support during installation send me a message on WhatsApp +32 471 632 520.
 Thank you 🙏.
 
+<p align="center">
+   <a href="https://www.tindie.com/products/aeonlabs/magnetic-upgrade-for-volvo-p2-etm-bosch/"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-smalls.png" alt="I sell on Tindie" width="200" height="55"></a> <br>
+<sup> Click above to Buy on Tindie.com </sup>
+</p>
+
 ### Other parts needed
 
 #### LEDs for the hardware electronics
