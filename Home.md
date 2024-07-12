@@ -40,6 +40,10 @@ This project currently has 9 open hardware electronics solutions ready to be ins
 
 <br>
 
+**⚠️This project is delayed because all my tools and equipment including all the Volvo P2 modules and wiring got stolen from my workplace and apartment.⚠️** If you like this project and want to see it grow, consider supporting it with a donation or a sponsorship. Thank you 🙏
+
+<br>
+
 **current project Total: > 1350 work.h** <br>
 <sup>Status: Ongoing Project </sup> <br>
 
