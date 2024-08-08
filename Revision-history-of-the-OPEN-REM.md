@@ -14,7 +14,7 @@ Last update 08-08-2024
 - Corrections made to the placements of through holes and the hole size to facilitate installation into the plastic enclosure. 
 - Added DC-DC power Isolation 
 
-The prototype boards are being fabricated for later testing. 
+⚠️ The prototype boards are being fabricated for later testing. 
 
 <br>
 
