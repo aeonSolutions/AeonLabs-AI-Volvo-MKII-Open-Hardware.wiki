@@ -7,7 +7,7 @@
 Last update 08-08-2024
 </div>
 
-**[revision 09-2024](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM))** <br>
+ ~~revision 09-2024~~ **[revision 09-2024](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Electronic-Module-(REM))** ( ⚠️ delayed 4 months ⚠️  <br>
 &nbsp; This revision of the REM has a redesigned power management & supply with new functionality of being able to be programmed without the need to be connected to a  Volvo P2. This is useful for all those who are into DIY and customization of their Volvos. 
 
 - A dip switch also replaced the CAN Termination jumper.
