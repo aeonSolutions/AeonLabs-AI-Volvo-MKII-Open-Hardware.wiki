@@ -493,8 +493,9 @@ Continue to read more about openpilot on [comma.ai](https://www.comma.ai) websit
 The main objective of this milestone is to do a technology upgrade to a Volvo P2 vehicle. Remove the old combustion engine and install an "old" electric motor. Safety first, battery storage and location cannot be at the front nor at the back, as in any new EV vehicle, the battery pack needs to be installed at the bottom. Charging of the battery needs to happen also from the bottom. The conventional charging cable exists only for an emergency situation. On this milestone will be reverse-engineered, designed, and prototyped OPEN EV technological solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI). 
 
 <p align="center">
-   <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/ev_battery_structure.jpg"> <br>
-<sup> Batteries and structure from an Etron GT/Taycan</sup>
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s80_ev.jpg">
+   <img width="45%" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_s80_ev2.jpg"> <br>
+<sup> Volvo S80 EV</sup>
 </p>
 
 <br>
