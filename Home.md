@@ -440,7 +440,7 @@ soon. <br>
 
 ## 🔸 Autonomous Driving Capabilities
 <sup> Expected Start Date: November 2024 </sup> <br>
-The main objective of this milestone is to upgrade the technology of a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI).  Read more about how [Connected Cars Communicate](https://github.com/emqx/blog/blob/main/en/202304/connected-cars-and-automotive-connectivity-all-you-need-to-know.md).
+The main objective of this milestone is to upgrade the technology of a Volvo P2 vehicle to meet SAE Level 5 for autonomous driving.  Between SAE Level 1 and Level 5, will be reverse-engineered, designed, and prototyped OPEN "autonomous driving" technology solutions that will be later turned into [RFTI products](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Auto-RFTI).  Read more about how [Connected Cars Communicate](https://github.com/emqx/blog/blob/main/en/202304/connected-cars-and-automotive-connectivity-all-you-need-to-know.md). Read about [Collaborative Perception](https://github.com/Little-Podi/Collaborative_Perception).
 
 In one sentence: 
 <div align="center">
