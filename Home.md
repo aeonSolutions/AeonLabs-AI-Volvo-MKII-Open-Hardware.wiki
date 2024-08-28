@@ -25,7 +25,7 @@
 <div align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 11-06-2024 
+Last update 28-06-2024 
 </div>
 
 <div align="justify">
@@ -41,7 +41,7 @@ This project currently has 9 open hardware electronics solutions ready to be ins
 
 <br>
 
-**⚠️This project is delayed because all my tools and equipment including all the Volvo P2 modules and wiring got stolen from my workplace and apartment.⚠️** If you like this project and want to see it grow, consider supporting it with a donation or a sponsorship. Thank you 🙏
+**🔥Until the end of 2024, I will be making all hardware electronics available for S60! All open hardware and open firmware.🔥** If you like this project and want to see it grow, consider supporting it with a donation or a sponsorship. Thank you 🙏
 
 <br>
 
