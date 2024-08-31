@@ -483,6 +483,9 @@ openpilot is developed by comma and by users like you. We welcome both pull requ
 
 Continue to read more about openpilot on [comma.ai](https://www.comma.ai) website...
 
+### Made by other makers
+- [Driver Drowsiness Alert System with Lane Detection](https://github.com/noran97/Driver-Drowsiness-Alert-System-with-Lane-Detection)
+
 <br>
 
 ### SAE Level 1: Driver Assistance
