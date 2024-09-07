@@ -19,12 +19,32 @@ This security feature allows adding hardware electronics and modules only by the
 
 It is not possible to update/ change a "Car Key" remotely or using the vehicle's communications network. The only way possible to update or change a "Car Key" is by physically removing the nano sim card from each module and then programming it using a compatible "Car Key Device" and software App. 
 
+<p align="center">
+  <img height="200" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/car_key_lcd_ad.jpg"> <br>
+<sub> Figure 2 - Universal Key I'll be using to lock and unlock a Volvo P2</sub>
+</p>
+<p align="center">
+  <a href="https://s.click.aliexpress.com/e/_DFpK82n">Buy a conventional universal Car Key </a>
+</p>
+
 Another important function of this "Car Key" is in the ability of a car owner to change, frequently, for instance, it can change every day, how radio frequency operates and wireless access happens to his/her vehicle when using the Key Fob to open or start the car. This nano sim card is also installed on the "Key Fob" that opens and starts the vehicle and is frequently subject to wireless attacks and hacking. By having an easy-to-replace customizable access key, the owner is able to change how the vehicle is wirelessly connected, making life harder for thieves and curious unauthorized people looking to get inside.
+
+#### Powered by Flipper Zero Technology
+Flipper Zero is a portable multi-tool for pen-testers and geeks in a toy-like body. It loves hacking digital stuff, such as radio protocols, access control systems, hardware, and more. It's fully open-source and customizable, so you can extend it in whatever way you like.
+
+Ready to ditch the bulky keyring? <br>
+Flipper Zero is your new access solution, enabling you to copy and store all your key fobs and access cards digitally. Tap, store, and go—it's that simple. Perfect for tech enthusiasts and professionals who value efficiency and security. Unlock a lighter, smarter way to move through your day.
+
+<p align="center">
+  <a href="https://shop.flipperzero.one/">Buy a flipper Zero</a>
+</p>
+
+I'll be designing custom hardware electronics made to fit a universal car key fob (see Figure 2 above) capable of running a modified firmware of the Flipper Zero device. This means the owner of a Volvo P2 is able to store all electronic and digital keys in the custom-made key fob, decluttering your pockets of unnecessary bulky keyrings.  
 
 ### summary
 - the ability of a car owner to change, at the end of the day, how the radio frequency operates and wireless access is made when using a Key Fob
 - Enables installation of custom control modules and even DIY control modules only by the owner of a vehicle
-- The "Car Key" cannot be updated, or change, using the control module where is installed   
+- The "Car Key" cannot be updated, or changed, using the control module where is installed   
 
 
 </div>
