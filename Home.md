@@ -43,7 +43,7 @@ This project currently has 9 open hardware electronics solutions ready to be ins
 
 <br>
 
-**current project Total: > 1350 work.h** <br>
+**current project Total: > 1353 work.h** <br>
 <sup>Status: Ongoing Project </sup> <br>
 
 **The problem** <br>
