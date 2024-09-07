@@ -49,7 +49,7 @@ I'll be designing custom hardware electronics made to fit a universal car key fo
 
 ### summary
 - the ability of a car owner to change, at the end of the day, how the radio frequency operates and wireless access is made when using a Key Fob
-- Enables installation of custom control modules and even DIY control modules only by the owner of a vehicle
+- Enables installation of custom control modules and even DIY control modules only by the owner of a vehicle, alternatively, the owner can order fabrication of custom hardware electronics specific to his\her vehicle 🚑.
 - The "Car Key" cannot be updated, or changed, using the control module where is installed   
 
 
