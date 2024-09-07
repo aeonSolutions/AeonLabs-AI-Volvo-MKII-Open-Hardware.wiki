@@ -32,6 +32,10 @@ Another important function of this "Car Key" is in the ability of a car owner to
 #### Powered by Flipper Zero Technology
 Flipper Zero is a portable multi-tool for pen-testers and geeks in a toy-like body. It loves hacking digital stuff, such as radio protocols, access control systems, hardware, and more. It's fully open-source and customizable, so you can extend it in whatever way you like.
 
+<p align="center">
+  Go to <a href="https://github.com/flipperdevices"> the Flipper Devices Project  </a> here on Github
+</p>
+
 Ready to ditch the bulky keyring? <br>
 Flipper Zero is your new access solution, enabling you to copy and store all your key fobs and access cards digitally. Tap, store, and go—it's that simple. Perfect for tech enthusiasts and professionals who value efficiency and security. Unlock a lighter, smarter way to move through your day.
 
