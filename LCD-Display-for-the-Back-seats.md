@@ -11,7 +11,7 @@ Last change 11-09-2024
 
 <div align="justify">
 
-Prototyping of a custom LCD display for the backseat using open hardware electronics and 3D-printed plastic.  <br>
+Prototyping a custom LCD display for the backseat using open hardware electronics and 3D-printed materials.  <br>
 For more information on this, come back later.
 
 <div align="center">
