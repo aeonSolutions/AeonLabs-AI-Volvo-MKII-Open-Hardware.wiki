@@ -381,7 +381,7 @@ soon. <br>
 
 - ⌛ [Car Media Audio](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Car-Media-Audio)
 - ⌛ [RTI Display](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/RTI-Display)
-- ⌛ [LCD Display for the Back seats](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/LCD-Display-for-the-Back-seats)
+- ⌛ [Rear Seat Entertainment](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Rear-Seat-Entertainment)
 </details>
 
 <details><summary> <strong>   Doors </strong> <br>
