@@ -153,12 +153,12 @@ Partial Sponsorships <br>
 <br>
 
 ## 🔸 Send me your old Hardware [![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat&label=Contributions&colorA=red&colorB=black	)](#)
-**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so I can design better new open hardware and make it available here for anyone to use.  To know more about how and where to send a package, send me an email at mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+**Want to help this project grow faster?** Send me your Volvo's old hardware electronics so I can design better new open hardware and make it available here for anyone to use.  To know more about how and where to send a package, send me an email at mtpsilva@gmail.com or a message on [Facebook](https://www.facebook.com/groups/1377365273664934) or [Discord](https://discord.gg/hw3j3RwfJf).
 
 <br>
 
 **Volvo P2 car for testing purposes** <br>
-It is planned to have all hardware electronics prototyped and ready to start initial tests on a real Volvo P2 sometime around July 2004. Until then, I'm looking for someone willing to donate (or sponsor) a Volvo P2 car to this project. To know more about how to donate a Volvo or sponsor one, send me an email at mtpsilva@gmail.com or a message on [WhatsApp +32 471 632 520](https://wa.me/32471632520).
+It is planned to have all hardware electronics prototyped and ready to start initial tests on a real Volvo P2 sometime around January 2025. Until then, I'm looking for someone willing to donate (or sponsor) a Volvo P2 car to this project. To know more about how to donate a Volvo or sponsor one, send me an email at mtpsilva@gmail.com or a message on [Facebook](https://www.facebook.com/groups/1377365273664934) or [Discord](https://discord.gg/hw3j3RwfJf).
 
 <br>
 
