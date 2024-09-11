@@ -3,12 +3,20 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a>  <br>
-Last change 07-04-2024
+Last change 11-09-2024
 </div>
 
-# LCD Display for the Back seats
+# LCD Display for the Backseats
 ⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 <div align="justify">
+
+Prototyping of a custom LCD display for the backseat. <br>
+For more information on this, come back later.
+
+<div align="center">
+   <img height="400" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_lcd_display_backseat.jpg">
+</div>
+
 
 </div>
