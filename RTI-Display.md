@@ -24,6 +24,8 @@ Last update 29-01-2024
 <br>
 
 ### RTI Display (other projects)
+**[VOLVO Driver Distraction Display](https://github.com/vtl/volvo-ddd)** by [vtl](https://github.com/vtl) <br>
+Firmware for Arduino Due connected to car's CAN bus (both high-speed and low-speed) and a small 2.4" LCD display, which fills in an empty space on aftermarket 2DIN fascia.
 
 **[RTI: Installing a new display](https://www.youtube.com/watch?v=-PKmED54RNs) by [dvdouden](https://www.youtube.com/@dvdouden) (6.5 Inch AT065TN14 LCD Display Screen Digitizer Touch Screen)**
 
