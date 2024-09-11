@@ -20,7 +20,7 @@ For more information on this, come back later.
 </div>
 
 ### Other Makers
-#### [[volvo-rse](https://github.com/vtl/volvo-rse)](https://github.com/vtl/volvo-rse)
-VOLVO Rear Seat Entertainment display controller. Firmware for Arduino Due connected to headrest monitor CAN bus (both displays).
+#### [volvo-rse](https://github.com/vtl/volvo-rse)](https://github.com/vtl/volvo-rse) by [VTL](https://github.com/vtl)
+VOLVO Rear Seat Entertainment display controller. Firmware for Arduino Due is connected to the headrest monitor CAN bus (both displays).
 
 </div>
