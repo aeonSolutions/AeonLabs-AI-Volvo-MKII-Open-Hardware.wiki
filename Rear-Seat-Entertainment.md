@@ -1,4 +1,4 @@
-**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >> [Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >>  [Vehicle Automation](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Vehicle%20Automation)  >> [Volvo P2 Open Hardware](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki) >>  Car Media Audio >>  LCD Display for the Back seats
+**Navigation** | [AeonLabs Main Index](https://github.com/aeonSolutions/aeonSolutions/blob/main/aeonSolutions-Main-Index.md)  >> [Open Hardware Electronics](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue)  >>  [Vehicle Automation](https://github.com/aeonSolutions/PCB-Prototyping-Catalogue/tree/main/Vehicle%20Automation)  >> [Volvo P2 Open Hardware](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki) >>  Car Media Audio >>  Rear Seat Entertainment
 
 <div align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
@@ -7,7 +7,7 @@ Last update 11-09-2024
 </div>
 
 
-# LCD Display for the Backseats
+# Rear Seat Entertainment
 ⌛ **status:** not started <sup> >>  PCB Design  >>  PCB fabrication >> Component assembly >> Testing</sup> <br>
 
 <div align="justify">
@@ -19,5 +19,8 @@ For more information on this, come back later.
    <img height="400" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_lcd_display_backseat.jpg">
 </div>
 
+### Other Makers
+#### [[volvo-rse](https://github.com/vtl/volvo-rse)](https://github.com/vtl/volvo-rse)
+VOLVO Rear Seat Entertainment display controller. Firmware for Arduino Due connected to headrest monitor CAN bus (both displays).
 
 </div>
