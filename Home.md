@@ -39,7 +39,7 @@ This project currently has 9 open hardware electronics solutions ready to be ins
 
 <br>
 
-**🔥Until the end of 2024, I will be making all hardware electronics available for S60! All open hardware and open firmware.🔥** If you like this project and want to see it grow, consider supporting it with a donation or a sponsorship. Thank you 🙏
+**🔥Until the end of 2024, I will be making all hardware electronics available for S60 from the year 2000 to 2004! All open hardware and open firmware.🔥** If you like this project and want to see it grow, consider supporting it with a donation or a sponsorship. Thank you 🙏
 
 <br>
 
