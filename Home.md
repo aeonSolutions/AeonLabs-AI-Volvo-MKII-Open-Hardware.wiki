@@ -120,7 +120,7 @@ Make sure you also view my **Open Source Software Catalogue** [here](https://git
 ### Sponsors
 
 <div align="center">
-    <a href="https://www.openvolt.fun">
+    <a href="http://www.openvolt.fun">
        <img height="120" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/open_volt_logo_bw.jpg">
     </a>
 </div>
