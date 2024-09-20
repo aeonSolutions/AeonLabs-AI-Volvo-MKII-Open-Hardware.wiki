@@ -4,13 +4,19 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 30-03-2024
+Last update 20-09-2024
 </div>
 
-# Sponsors
+<div align="center">
+    <a href="https://www.openvolt.fun">
+       <img height="120" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/open_volt_logo_bw.jpg">
+    </a>
+</div>
 
-<p align="center">
-Partial Sponsorships <br>
+
+<div align="center">
+
+**Partial Sponsorships** <br> <br>
     <a href="https://www.te.com/usa-en/product-1241434-1.html">
        <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/TE_Connectivity_logo.png">
     </a>
@@ -20,6 +26,6 @@ Partial Sponsorships <br>
     <a href="https://www.analog.com/en/products/ltm4644.html">
        <img height="50" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/Analog_Devices_Logo.svg.png">
     </a>
-</p>
+</div>
 
 </div>
