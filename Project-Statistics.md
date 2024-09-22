@@ -2,7 +2,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last change 25-04-2024
+Last change 22-09-2024
 </div>
 
 <br>
@@ -11,6 +11,7 @@ Last change 25-04-2024
 [![Stargazers over time](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg?variant=adaptive)](https://starchart.cc/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware)
 
 **Page views** <br>
+includes views behind VPN services or similar <br>
 ![](https://views.whatilearened.today/views/github/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg)
 
 **Unique Visits** <br>
