@@ -8,15 +8,15 @@ Last update 26-09-2024
 </div>
 
 # Engine Sensors
-- Air intake
+### Air intake
   - ✓ 🟢 [Mass Air Flow (MAF) Sensor & Inlet Air Temperature (IAT) sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Mass-Air-Flow-(MAF)-Sensor-&-Inlet-Air-Temperature-(IAT)-sensor)
   - ✓ 🟢 [Air Charge Temperature Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Charge-Temperature-Sensor)
   - ✓ 🟢 [Manifold Absolute Pressure (MAP) Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Manifold-Absolute-Pressure-(MAP)-Sensor)
-- Exhaust
+### Exhaust
   - ✓ 🟢 2x [O<sub>2</sub> sensors (lambda sensor)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/O2-sensor-(lambda-sensor))
   - ✓ 🟢 [NOx sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/NOx-sensor)
 
-- Fuel Level Sensors
+### Fuel Level Sensors
   - ✓ 🟢 [Fuel Pressure Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Pressure-Sensor)
   - [Gasoline Tank Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Fuel-Level-Sensor)
   - [LPG Tank Level Sensor]()
@@ -31,13 +31,13 @@ Last update 26-09-2024
   - ✓ 🟢 2x [Knock Ignition Sensor (KIS)](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Knock-Ignition-Sensor-(KIS))
   - ✓ 🟡 [Accelerator Pedal Position Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Accelerator-Pedal-Position-Sensor.-Accelerator-Pedal-Control) / Accelerator Pedal Control / [Throttle Position Sensor (TPS)
 
-- Oil Level Sensors
+### Oil Level Sensors
   - ✓ 🟢 [Steering Oil Level Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Steering-Oil-Level-Sensor)
   - ✓ 🟢 [Brake Master Cylinder Reservoir](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Brake-Master-Cylinder-Reservoir)
   -  [Engine Oil Level Sensor]()
 - ✓ 🟢 [Air Conditioning HVAC Sensor](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Air-Conditioning-HVAC-Sensor)
 
-
+### Other Sensors
 - 1 wire red  w/ white stripe 
 - 1 wire green w/ red stripe / alternator
 - 1 wire light gay
