@@ -4,7 +4,7 @@
 
 <div align="right">
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a> <br>
-Last update 22-04-2024
+Last update 26-09-2024
 </div>
 
 # Engine Sensors
@@ -42,6 +42,13 @@ Last update 22-04-2024
 - 1 wire green w/ red stripe / alternator
 - 1 wire light gay
 - 1 wire radiator fan / purple 
+
+<div align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=dK4mb1yS0dY" target="_blank">
+    <img width="40%" src="http://img.youtube.com/vi/dK4mb1yS0dY/mqdefault.jpg" alt="Watch the video"  border="10" /> 
+  </a> <br>
+Video 1 - Every Single Sensor Explained by <a href="https://www.youtube.com/@d4a">Driving 4 answers</a>
+</div>
 
 
 </div>
