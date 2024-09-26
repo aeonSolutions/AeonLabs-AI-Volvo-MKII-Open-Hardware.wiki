@@ -61,12 +61,12 @@ The overall objective of this open project is to extend the life of vehicles by 
 - [The 6 Levels of Vehicle Autonomy](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/The-6-Levels-of-Vehicle-Autonomy)
 - [Milestones to Achieve for the Open Hardware Electronics](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Milestones-to-Achieve--for-the-Open-Hardware-Electronics)
 
-<p align="center">
+<div align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=DuVEikQtRic" target="_blank">
     <img width="40%" src="http://img.youtube.com/vi/DuVEikQtRic/mqdefault.jpg" alt="Watch the video"  border="10" /> 
   </a> <br>
 Video 1 - Volvo P2 Buyer’s Guide (S80, S60, V70, XC70, XC90) by <a href="https://www.youtube.com/@fcpeuro">FCP Euro</a>
-</p>
+</div>
 
 In the video above Jacob Maller from [FCP Euro](https://www.fcpeuro.com/Volvo-parts/), dives deep into the world of Volvo P2 and how to understand it. In this video, he discusses the models, engines, transmissions, and trims associated with Volvo P2. Strap in and get your notebook ready, it's a thick one. Jacob wishes he could say it was simple to explain the lineage of Volvo chassis designations. It used to be simple, but that's just not the case with these cars. 
 
