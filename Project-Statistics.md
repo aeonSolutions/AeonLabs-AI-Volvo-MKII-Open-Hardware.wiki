@@ -14,6 +14,8 @@ Last change 22-09-2024
 includes views behind VPN services or similar <br>
 ![](https://views.whatilearened.today/views/github/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware.svg)
 
+<a href="https://info.flagcounter.com/xv2o"><img src="https://s11.flagcounter.com/count/xv2o/bg_FFFFFF/txt_000000/border_FFFFFF/columns_8/maxflags_16/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
+
 **Unique Visits** <br>
 <sup> <a href="https://www.freecounterstat.com/geozoom.php?c=lpkxg8capf0t6hv9cqrl&base=counter8&type_clic=1">click here</a> to view a detailed page with statistics</sup> <br>
 <a href="https://trackgit.com"><img src="https://us-central1-trackgit-analytics.cloudfunctions.net/token/ping/lpkxg8capf0t6hv9cqrl" alt="trackgit-views" /></a> &nbsp;
