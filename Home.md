@@ -24,7 +24,7 @@
 <div align="right">
   <img height="25" src="https://github.com/aeonSolutions/aeonSolutions/blob/main/media/language-icon.png"> 
  <a href="https://github-com.translate.goog/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=en&_x_tr_pto=wapp">Change language</a><br>
-Last update 20-09-2024 
+Last update 29-09-2024 
 </div>
 
 <div align="justify">
@@ -246,7 +246,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
 
 </details>
 
-<details><summary> <strong> Communications and Localization </strong> <br>
+<details><summary> <strong> Data, Communications and Localization </strong> <br>
 <sup> next: fabrication</sup>
 </summary>
 
@@ -256,6 +256,7 @@ Figure 2 - <a href="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open
   - GPS / Baidu / Galileu
   - WIFI
   - Bluetooth
+- ⌛ [Data Logger Module](https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/wiki/Data-Logger-Module)
 
 </details>
 
