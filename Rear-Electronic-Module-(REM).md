@@ -97,6 +97,7 @@ For more information about wiring and connector pinout for this module [click he
 <br>
 
 ## Plastic Enclosure
+&nbsp;&nbsp; Repairability of the factory's original REM module is difficult, simply because removing the PCB from the enclosure requires proper disassembly equipment and tools.
 
 <p align="center">
 <img height="300px" src="https://github.com/aeonSolutions/AeonLabs-AI-Volvo-MKII-Open-Hardware/blob/main/media/volvo_p2_rem_pcb_inside_enclosure.png">
